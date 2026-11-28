@@ -1,4 +1,4 @@
-## 1.1.625 — SNES render resolution and Thor Game Tools
+## 1.1.626 — Faster SNES Smooth Motion
 
-- SNES Smooth Motion and widescreen now respect the Original render resolution. Switching enhancement presets preserves the resolution you selected.
-- On Thor, opening Game Tools keeps visible SNES gameplay running. Pausing deliberately keeps the last picture on screen. Game Tools and USB status reporting now show whether gameplay is actually paused.
+- The shared SNES Vulkan renderer does less work per pixel when drawing enhanced layers and Super FX polygons. Adreno GPUs use a faster path at Original resolution when anti-aliasing and optional material effects are off.
+- On the AYN Thor, Star Fox rose from 24.16 to 120.00 Vulkan presents per second after warm-up in the same Armada flight at 256×224. Emulation ran at 60 Hz in both tests. The measurement counts frames accepted for presentation.
