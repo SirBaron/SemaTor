@@ -1,3 +1,7 @@
+## 1.1.623
+
+- Under-the-hood fixes.
+
 ## 1.1.622 — Star Fox 2, soundtrack packs and Thor support
 
 - Wi-Fi Transfer sorts Atari ST, Amiga, Mega Drive, Master System, Game Gear, SG-1000, NES and SNES games into the receiving system’s library. Update both devices to 1.1.622 for the new destinations.
