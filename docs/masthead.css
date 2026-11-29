@@ -1,0 +1,53 @@
+.site-masthead {
+  --mast-ink: #101421;
+  --mast-cream: #edf3ff;
+  --mast-muted: #b5c1d8;
+  --mast-accent: #9de4f1;
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: clamp(.55rem, 1.5vw, 1.4rem);
+  min-height: 4.25rem;
+  padding: .55rem clamp(1rem, 3vw, 2.5rem);
+  color: var(--mast-cream);
+  background: var(--mast-ink);
+  border-bottom: 2px solid var(--mast-accent);
+  font: 500 .9rem/1.25 system-ui, sans-serif;
+}
+.site-masthead a { color: inherit; text-decoration: none; }
+.site-masthead a:hover, .site-masthead a:focus-visible { color: #fff; text-decoration: underline; text-decoration-color: var(--mast-accent); text-underline-offset: .25em; }
+.site-masthead a:focus-visible, .site-masthead summary:focus-visible { outline: 2px solid var(--mast-accent); outline-offset: 4px; }
+.site-masthead .mast-brand { display: inline-flex; align-items: center; gap: .55rem; flex: 0 0 auto; font-weight: 800; letter-spacing: .11em; }
+.site-masthead .mast-brand img { width: 2.1rem; height: 2.1rem; object-fit: contain; }
+.site-masthead nav { display: flex; align-items: center; gap: clamp(.65rem, 1.7vw, 1.5rem); margin-left: auto; }
+.site-masthead nav > a, .site-masthead .mast-menu summary { white-space: nowrap; }
+.site-masthead [aria-current="page"] { color: var(--mast-accent); }
+.site-masthead .mast-menu { position: relative; padding: 0; margin: 0; border: 0 }
+.site-masthead .mast-menu summary { cursor: pointer; list-style: none; font: inherit; }
+.site-masthead .mast-menu summary::-webkit-details-marker { display: none; }
+.site-masthead .mast-menu summary::after { content: "⌄"; margin-left: .35rem; color: var(--mast-accent); }
+.site-masthead .mast-menu[open] summary::after { content: "⌃"; }
+.site-masthead .mast-menu-panel { position: absolute; top: calc(100% + .7rem); right: 0; display: grid; gap: .15rem; min-width: 12rem; max-height: calc(100vh - 5rem); overflow-y: auto; padding: .55rem; background: var(--mast-ink); border: 1px solid #475278; border-top: 2px solid var(--mast-accent); box-shadow: 0 .5rem 1.5rem #0005; }
+.site-masthead .mast-menu-panel a { padding: .55rem .65rem; }
+.site-masthead .mast-download { padding: .65rem .9rem; color: var(--mast-ink); background: var(--mast-accent); border-radius: 2px; font-weight: 800; }
+.site-masthead .mast-download:hover, .site-masthead .mast-download:focus-visible { color: var(--mast-ink); background: #c9f5ff; }
+.site-masthead .mast-small-link { display: none }
+@media (max-width: 680px) {
+  .site-masthead { gap: .5rem; padding: .55rem 1rem }
+  .site-masthead nav { position: relative; width: auto; flex-wrap: nowrap; margin-left: auto; gap: .85rem; font-size: .85rem }
+  .site-masthead nav > a:not(.mast-download) { display: none }
+  .site-masthead .mast-small-link { display: block }
+  .site-masthead .mast-menu { position: static }
+  .site-masthead .mast-menu-panel { right: 0; top: calc(100% + .65rem); max-height: 75vh; overflow-y: auto }
+}
+@media (max-width: 380px) {
+  .site-masthead { padding-inline: .65rem }
+  .site-masthead .mast-brand { font-size: .8rem; gap: .3rem }
+  .site-masthead .mast-brand img { width: 1.7rem; height: 1.7rem }
+  .site-masthead nav { gap: .6rem; font-size: .8rem }
+  .site-masthead .mast-download { padding: .65rem }
+}
+@media (min-width: 681px) {
+  .site-masthead .mast-menu-panel { grid-template-columns: repeat(2,minmax(8rem,1fr)); min-width: 21rem }
+}

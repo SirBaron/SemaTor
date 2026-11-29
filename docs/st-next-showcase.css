@@ -1,0 +1,25 @@
+.st-page .st-spotlight,.next-page .next-spotlight {
+  display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr);
+  gap: clamp(2rem,5vw,5rem); align-items: center; padding-block: clamp(3rem,6vw,6rem)
+}
+.st-spotlight h1,.next-spotlight h1 { font-size: clamp(3rem,5.8vw,6.4rem); margin-block: .2em }
+.st-spotlight .intro,.next-spotlight .intro { font-size: clamp(1rem,1.35vw,1.22rem); line-height: 1.65 }
+.st-page { background: radial-gradient(ellipse 90% 600px at 70% 0,#302048,#101424 62%,#090d18) }
+.st-spotlight em { color: #c3afff }
+.st-player,.next-screen { margin: 0; min-width: 0; border: 1px solid #626482; border-radius: 4px; overflow: hidden; background: #101625; box-shadow: 0 1.25rem 3.5rem #0006 }
+.st-titlebar { color: #f3f0ff; background: linear-gradient(#35405a,#242a40); padding: .7rem 1rem; font: 700 .8rem var(--mono) }
+.preset-links { display: flex; gap: .3rem; padding: .45rem .65rem }
+.preset-links a { padding: .55rem .7rem; font-weight: 700; font-size: .85rem; text-decoration: none }
+.preset-links a[aria-current] { color: #e2d8ff; background: #393050; box-shadow: inset 0 -2px #b297ef }
+.st-player video { display: block; width: 100%; aspect-ratio: 2/1; object-fit: contain; background: #050710 }
+.st-player figcaption,.next-screen figcaption { margin: 0; padding: .8rem 1rem; color: #c6d2e4; font: .8rem/1.5 var(--mono) }
+.next-page { background: #101019; --cyan: #ffdc68; --gold: #76d9f1 }
+.next-spotlight em,.next-page .eyebrow { color: #ffdc68 }
+.next-screen { border-color: #626172; background: #171621; border-radius: 3px }
+.next-screen::before { display: block; content: ""; height: 6px; background: linear-gradient(110deg,#171621 55%,#eb464f 55% 64%,#f5ce43 64% 73%,#57b46a 73% 82%,#36b3c7 82% 91%,#3976cf 91%) }
+.next-screen img { display: block; width: 100%; height: auto; image-rendering: pixelated }
+@media(max-width:800px) {
+  .st-page .st-spotlight,.next-page .next-spotlight { grid-template-columns: 1fr; gap: 1.6rem }
+}
+.st-page .st-spotlight,.next-page .next-spotlight { text-align: left }
+.st-spotlight .actions,.next-spotlight .actions { justify-content: flex-start }

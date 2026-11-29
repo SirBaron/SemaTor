@@ -1,0 +1,211 @@
+/* SemaCom and SemaSuper landing pages. Each keeps its own console-era palette. */
+.console-page {
+  --page-bg: #15191e;
+  --page-ink: #f5eedc;
+  --page-muted: #bac1bd;
+  --page-accent: #e4ad56;
+  --page-accent2: #58c2b4;
+  --page-line: #454b4b;
+  --page-panel: #20272a;
+  color: var(--page-ink);
+  background: var(--page-bg);
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  line-height: 1.55;
+}
+.console-page *, .console-page *::before, .console-page *::after { box-sizing: border-box }
+.console-page a { color: inherit; text-underline-offset: .24em }
+.console-page img { display: block; max-width: 100% }
+.console-page h1, .console-page h2, .console-page h3, .console-page p, .console-page figure { margin: 0 }
+.console-page h1, .console-page h2, .console-page h3 { line-height: 1.02; text-wrap: balance }
+.console-page .skip { position: absolute; z-index: 30; left: 1rem; top: -5rem; padding: .7rem 1rem; color: #15191e; background: var(--page-accent) }
+.console-page .skip:focus { top: .6rem }
+.console-page a:focus-visible { outline: 3px solid var(--page-accent); outline-offset: 4px }
+.system-wrap { overflow: hidden }
+.system-hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(280px,.77fr) minmax(0,1.23fr); align-items: center; gap: clamp(2rem,5vw,5.4rem); min-height: 665px; padding: clamp(3.2rem,7vw,7.5rem) max(5vw,calc((100vw - 1300px)/2)); background-color: #171b20; background-image: linear-gradient(90deg,#141a20ed 0%,#141a20da 42%,#141a2070 76%,#141a2040 100%),linear-gradient(0deg,#141a2099 0%,transparent 53%),url("systems/semacom-meadow.webp"); background-size: cover; background-position: center; border-bottom: 1px solid var(--page-line) }
+.system-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .14; pointer-events: none; background-image: linear-gradient(90deg,transparent 96%,#d4bc8c 97%),linear-gradient(0deg,transparent 96%,#d4bc8c 97%); background-size: 46px 46px; mask-image: linear-gradient(90deg,black,transparent 55%) }
+.hero-copy { position: relative; z-index: 2; max-width: 570px }
+.system-eyebrow, .section-label, .system-meta, .hero-art figcaption, .profile-tag, .feature-pills, .fine-print, .cheat-note, .system-footer, .track-list, .music-copy .inline-link { font-family: "IBM Plex Mono", "DejaVu Sans Mono", monospace }
+.system-eyebrow { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin-bottom: 1.25rem; color: var(--page-muted); font-size: .72rem; font-weight: 700; letter-spacing: .13em }
+.pixel-mark { width: 15px; height: 15px; background: var(--page-accent); box-shadow: 8px 0 var(--page-accent2),0 8px var(--page-accent2),8px 8px var(--page-accent) }
+.eyebrow-divider { opacity: .45 }
+.brand-wordmark { margin: 0 0 .2rem; font-size: clamp(1.2rem,2vw,1.65rem); font-weight: 800; letter-spacing: .035em }
+.semacom-wordmark { color: #f0c878; text-shadow: 2px 2px 0 #334d4b }
+.semasuper-wordmark { color: #97c8ff; text-shadow: 2px 2px 0 #7b4b32 }
+.hero-copy h1 { font-size: clamp(3.55rem,7vw,6.7rem); letter-spacing: -.075em; line-height: .91 }
+.hero-copy h1 em { color: var(--page-accent); font-style: normal }
+.snes-page .hero-copy h1 em { color: #8fc5ff }
+.hero-lede { max-width: 35rem; margin-top: 1.4rem !important; color: var(--page-muted); font-size: clamp(1.04rem,1.3vw,1.2rem); line-height: 1.65 }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1.7rem }
+.system-button { display: inline-flex; justify-content: space-between; align-items: center; gap: 1.4rem; min-height: 48px; padding: .8rem 1rem; color: #19201d !important; background: var(--page-accent); text-decoration: none; font-weight: 800; box-shadow: 3px 3px 0 #1117 }
+.system-button:hover { filter: brightness(1.12) }
+.snes-page .system-button { color: #10172a !important; background: #a8d2ff }
+.hero-link, .inline-link { color: var(--page-accent2) !important; font-weight: 700; text-decoration: none }
+.hero-link:hover, .inline-link:hover { text-decoration: underline }
+.system-meta { margin-top: 1rem !important; color: #aab3b0; font-size: .7rem; letter-spacing: .035em }
+.hero-art { position: relative; z-index: 1; padding: .7rem; background: #13191c; border: 1px solid #77807a; box-shadow: 9px 10px 0 #0c1112,0 1.4rem 4rem #0008 }
+.hero-art img { width: 100%; height: auto; max-height: 480px; object-fit: cover }
+.nes-art img { aspect-ratio: 1.425; object-fit: cover; object-position: center }
+.hero-art figcaption { display: flex; gap: .85rem; align-items: baseline; padding: .72rem .4rem .18rem; color: #c1c8c2; font-size: .69rem }
+.hero-art figcaption span { flex: 0 0 auto; color: var(--page-accent); font-size: .62rem; font-weight: 700 }
+.snes-page .hero-art figcaption span { color: #a8d2ff }
+.hero-sparks, .hero-stars { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none }
+.hero-sparks i { position: absolute; width: 8px; height: 8px; background: var(--page-accent2); opacity: .65; box-shadow: 13px 0 var(--page-accent),26px 0 var(--page-accent2) }
+.hero-sparks i:nth-child(1) { top: 14%; right: 11% }.hero-sparks i:nth-child(2) { top: 79%; left: 4% }.hero-sparks i:nth-child(3) { top: 18%; left: 48% }.hero-sparks i:nth-child(4) { bottom: 11%; right: 37% }.hero-sparks i:nth-child(5) { top: 46%; right: 4% }
+.snes-page .system-hero { display: block; min-height: 0; background-color: #111522; background-image: linear-gradient(90deg,#111522ed 0%,#111522d6 43%,#11152280 75%,#11152245 100%),linear-gradient(0deg,#111522aa 0%,transparent 60%),url("systems/semasuper-starlight.webp"); background-size: cover; background-position: center }
+.snes-page .system-hero::before { opacity: .16; background-image: radial-gradient(circle,#d6e8ff 1px,transparent 1.6px); background-size: 67px 67px }
+.hero-stars i { position: absolute; width: 3px; height: 3px; background: #d8e7ff; box-shadow: 0 0 9px #a9caff }
+.hero-stars i:nth-child(1) { top: 12%; left: 8% }.hero-stars i:nth-child(2) { top: 20%; left: 46% }.hero-stars i:nth-child(3) { top: 75%; left: 48% }.hero-stars i:nth-child(4) { top: 15%; right: 8% }.hero-stars i:nth-child(5) { top: 64%; right: 5% }.hero-stars i:nth-child(6) { top: 88%; right: 39% }.hero-stars i:nth-child(7) { top: 34%; left: 2% }
+.section-rail { position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem 2.2rem; padding: .8rem 1rem; background: #111719f2; border-bottom: 1px solid var(--page-line); backdrop-filter: blur(12px) }
+.section-rail a { padding: .25rem; color: #d3d7cf; font-size: .81rem; font-weight: 650; text-decoration: none }
+.section-rail a:hover { color: var(--page-accent) }
+.intro-band, .cheat-showcase, .music-band, .start-band, .spotlight, .mario-feature, .profiles-section, .snes-close { padding: clamp(3.4rem,7vw,7rem) max(6vw,calc((100vw - 1240px)/2)) }
+.intro-band { display: grid; grid-template-columns: .38fr .86fr 1fr; gap: clamp(2rem,5vw,5rem); align-items: start; background: #ece5d3; color: #242a29; border-bottom: 1px solid #bcac8b }
+.section-label { display: flex; align-items: center; gap: .65rem; color: #697775; font-size: .69rem; font-weight: 700; letter-spacing: .09em; line-height: 1.5 }
+.section-label::before { content: ""; width: 1rem; height: 3px; flex: 0 0 1rem; background: var(--page-accent) }
+.section-label p { margin: 0 !important }
+.intro-band .section-label { display: flex }
+.intro-text h2, .cheat-copy h2, .music-copy h2, .spotlight h2, .mario-copy h2, .profiles-heading h2, .start-band h2, .snes-close h2 { margin: 0 0 1.15rem !important; font-size: clamp(2.7rem,5.4vw,5.2rem); letter-spacing: -.07em }
+.intro-text p, .cheat-copy p, .music-copy p, .spotlight-heading p, .mario-copy p, .profiles-heading p, .start-band>p, .snes-close>p { margin: 0 0 1rem !important; color: var(--page-muted); line-height: 1.7 }
+.intro-text p { color: #525c58 }
+.intro-text .inline-link { display: inline-block; margin-top: .55rem }
+.home-features { display: grid; gap: .65rem; padding-top: .15rem }
+.home-features article { position: relative; min-height: 104px; padding: 1rem 1rem 1rem 4.2rem; border-top: 1px solid #bdb49f }
+.feature-glyph { position: absolute; top: 1rem; left: .2rem; color: #a05d50; font-size: .7rem; font-weight: 800 }
+.home-features h3 { margin-bottom: .4rem !important; color: #292e2a; font-size: 1.12rem }
+.home-features p { color: #66706a; font-size: .91rem }
+.cheat-showcase { display: grid; grid-template-columns: 1fr .9fr; gap: clamp(2.5rem,8vw,8rem); align-items: center; background: #1c2324; border-bottom: 1px solid var(--page-line) }
+.cheat-copy h2 { margin-top: 1.7rem !important }
+.cheat-copy p strong { color: #f3d390 }
+.cheat-note { display: flex; align-items: center; gap: .9rem; margin-top: 1.8rem; padding: .85rem 1rem; color: #cbd3cb; border-left: 2px solid var(--page-accent2); background: #273133; font-size: .78rem }
+.cheat-note strong { color: var(--page-accent2); letter-spacing: .07em }
+.led, .tiny-led { width: 9px; height: 9px; border-radius: 50%; background: #7fd5b5; box-shadow: 0 0 13px #73e2bf; flex: 0 0 auto }
+ .cheat-profiles { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; align-content: center }
+.cheat-game { min-height: 150px; display: flex; flex-direction: column; align-items: flex-start; padding: 1.1rem; background: linear-gradient(145deg,#2a373b,#202c30); border: 1px solid #576568; box-shadow: 4px 5px 0 #0b1012 }
+.cheat-kicker { color: #84cfc0; font: 700 .59rem "IBM Plex Mono",monospace; letter-spacing: .08em }
+.cheat-game h3 { margin: .7rem 0 .35rem !important; color: #f1dfb5; font-size: 1.1rem }
+.cheat-game p { color: #e5e9e1; font-size: .9rem }
+.cheat-game p b { color: #e4ad56 }
+.cheat-state { margin-top: auto; padding-top: .8rem; color: #93bbb3; font: 700 .55rem "IBM Plex Mono",monospace; letter-spacing: .055em }
+.music-band { display: grid; grid-template-columns: .8fr 1.2fr; gap: 4rem; align-items: center; background: #173c3a; border-bottom: 1px solid #4e8b7e }
+.music-copy h2 { margin-top: 1.7rem !important; color: #faf0d9 }
+.music-copy p { color: #c3d5ca }
+ .track-list { position: relative; min-height: 300px; padding: 1.35rem; color: #e6eadf; background: linear-gradient(145deg,#273c48,#152933 72%); border: 1px solid #72989a; box-shadow: 8px 8px 0 #102322 }
+.track-list-head { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 1rem; color: #a9d6cb; background: #184b54; border: 1px solid #638a8e; font-size: .66rem; letter-spacing: .08em }
+.track-list-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem 1.25rem; margin-top: .8rem }
+.track-list-grid span { display: flex; gap: .7rem; padding: .36rem .25rem; border-bottom: 1px solid #54656b; color: #a9c0ba; font-size: .7rem }
+.track-list-grid span b { color: #fff0c9; font-weight: 500 }
+.track-list>p { margin-top: .7rem !important; color: #91aaa7; font-size: .64rem }
+.start-band, .snes-close { display: grid; grid-template-columns: 1fr 1fr auto; gap: 2rem; align-items: center; background: #e8dfcb; color: #252a28 }
+.start-band .section-label, .snes-close .section-label { margin-bottom: 1.1rem }
+.start-band h2, .snes-close h2 { margin: 0 !important; font-size: clamp(2.5rem,4.3vw,4rem) }
+.start-band>p, .snes-close>p { max-width: 37rem; margin: 0 !important; color: #555f5b }
+.start-band .system-button { white-space: nowrap }
+.system-footer { display: grid; grid-template-columns: auto 1fr auto; gap: 1.3rem; align-items: center; padding: 1.3rem max(5vw,calc((100vw - 1300px)/2)); color: #aab6b0; background: #111719; font-size: .7rem }
+.footer-brand { color: var(--page-ink) !important; font-weight: 800; letter-spacing: .08em; text-decoration: none }
+.footer-brand span { color: var(--page-accent2) }
+.system-footer p { max-width: 34rem }
+.system-footer nav { display: flex; gap: 1rem; flex-wrap: wrap }
+.system-footer nav a { color: var(--page-accent2); text-decoration: none }
+.system-footer nav a:hover { text-decoration: underline }
+
+/* SemaSuper feature story */
+.snes-page { --page-bg: #111522; --page-ink: #f3f3fb; --page-muted: #bbc3d6; --page-accent: #9bcaff; --page-accent2: #d6a879; --page-line: #3a4562; --page-panel: #20283c }
+.snes-page .section-rail { background: #101626f2; border-color: #3b4560 }
+.snes-page .section-rail a:hover { color: #a6d1ff }
+.spotlight { background: linear-gradient(115deg,#202842,#171d31); border-bottom: 1px solid var(--page-line) }
+.spotlight .section-label { color: #acb8ce }
+.spotlight-heading { display: grid; grid-template-columns: 1fr .85fr; align-items: end; gap: 3rem; margin-top: 1.8rem }
+.spotlight h2 { color: #f2f3fc }
+.spotlight-heading p { max-width: 37rem; margin-bottom: .55rem !important }
+.feature-pills { display: flex; gap: .65rem; flex-wrap: wrap; margin-top: 1.5rem }
+.feature-pills span { padding: .55rem .72rem; color: #dce9fc; border: 1px solid #536588; background: #293653; font-size: .68rem }
+.spotlight .fine-print { max-width: 74ch; margin: 1.1rem 0 0 !important; color: #9eabc4; font-size: .68rem }
+.starfox-spotlight { background: radial-gradient(ellipse at 100% 20%,#334269,#1c243b 55%,#171d31 100%) }
+.starfox-spotlight::after { content: ""; display: block; width: min(100%,860px); height: 1px; margin: 3.5rem auto -2rem; background: linear-gradient(90deg,transparent,#8eb9ef75,transparent) }
+.mario-feature { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem,6vw,6rem); align-items: center; background: #182337; border-bottom: 1px solid var(--page-line) }
+.profile-capture { min-width: 0; padding: .55rem; background: #0c1321; border: 1px solid #5f7194; box-shadow: 8px 8px 0 #0b101c }
+.starfox-spotlight .profile-capture { max-width: 980px; margin: 2rem auto }
+.capture-view { position: relative }
+.capture-view img { display: block; width: 100%; height: auto }
+.original-frame { position: absolute; top: 0; left: 50%; height: 100%; width: auto; aspect-ratio: 4 / 3; box-sizing: border-box; transform: translateX(-50%); border: 1px dashed white; box-shadow: inset 0 0 0 1px #0b1020a8, 0 0 0 1px #0b1020a8; pointer-events: none }
+.profile-capture figcaption { padding: .7rem .45rem .25rem; color: #c8dfff; font: .8rem/1.5 "IBM Plex Mono", monospace }
+.mario-copy .section-label { margin-bottom: 1.5rem }
+.mario-copy h2 { color: #f4f2f7 }
+.mario-copy p { color: #b9c3d7 }
+.mario-options { display: flex; gap: .45rem; flex-wrap: wrap; margin-top: 1.3rem }
+.mario-options span { padding: .48rem .6rem; color: #dbe8ff; background: #293752; border: 1px solid #485d80; font: 700 .62rem "IBM Plex Mono",monospace }
+.profiles-section { background: #e9e9f0; color: #1f2837; border-bottom: 1px solid #aeb7c7 }
+.profiles-section .section-label { color: #536177 }
+.profiles-heading { display: grid; grid-template-columns: 1fr .85fr; gap: 3rem; align-items: end; margin-top: 1.8rem }
+.profiles-heading h2 { color: #1c2a43 }
+.profiles-heading p { max-width: 37rem; margin-bottom: .6rem !important; color: #586678 }
+.profile-list { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 2rem }
+.profile-list article { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: .7rem; align-items: start; min-height: 142px; padding: 1.05rem; background: #f5f5f8; border: 1px solid #c5cbd5 }
+.profile-index { display: grid; place-items: center; width: 2rem; height: 2rem; color: #fff; background: #35476a; font: 700 .75rem "IBM Plex Mono",monospace }
+.profile-list h3 { margin: .05rem 0 .55rem !important; color: #263650; font-size: 1.15rem }
+.profile-list p { color: #5d6775; font-size: .9rem; line-height: 1.55 }
+.profile-tag { align-self: start; padding: .35rem .45rem; color: #4f6489; border: 1px solid #bac5d5; font-size: .56rem; font-weight: 700; letter-spacing: .05em; white-space: nowrap }
+.profiles-section>.fine-print { max-width: 88ch; margin: 1.25rem 0 0 !important; color: #647081; font: .69rem/1.6 "IBM Plex Mono",monospace }
+.snes-close { grid-template-columns: .9fr 1fr auto; background: #202c47; color: #f1f2fa }
+.snes-close .section-label { color: #b4c1db }
+.snes-close h2 { color: #f1f2fa }
+.snes-close>p { color: #bdc8dc }
+.close-links { display: grid; gap: .8rem; justify-items: start }
+.close-links a { color: #a9d1ff; font-weight: 700; text-decoration: none }
+.close-links a:hover { text-decoration: underline }
+.snes-page .system-footer .footer-brand span, .snes-page .system-footer nav a { color: #a9d1ff }
+
+@media (max-width: 900px) {
+  .system-hero { grid-template-columns: 1fr; gap: 2rem; min-height: unset; padding: 3.5rem 6vw 4rem }
+  .hero-copy { max-width: 720px }
+  .hero-art { width: min(100%,850px); margin-left: auto }
+  .hero-art img { max-height: 440px }
+  .intro-band { grid-template-columns: .5fr 1fr; gap: 2rem }
+  .home-features { grid-column: 2 }
+  .cheat-showcase { gap: 2.5rem }
+  .music-band { gap: 2.4rem }
+  .start-band, .snes-close { grid-template-columns: 1fr 1fr }
+  .start-band .system-button, .snes-close .close-links { grid-column: 2 }
+  .system-footer { grid-template-columns: auto 1fr }
+  .system-footer nav { grid-column: 1 / -1 }
+  .spotlight-heading, .profiles-heading { grid-template-columns: 1fr; gap: 0 }
+  .spotlight-heading p, .profiles-heading p { max-width: 58rem }
+  .profile-list article { grid-template-columns: 2.6rem 1fr }
+  .profile-tag { grid-column: 2 }
+}
+@media (max-width: 620px) {
+  .system-hero { padding: 2.8rem 5vw 3.3rem }
+  .hero-copy h1 { font-size: clamp(3.5rem,16vw,5.5rem) }
+  .hero-art { padding: .4rem }
+  .hero-art figcaption { display: grid; gap: .1rem; font-size: .62rem }
+  .section-rail { justify-content: flex-start; gap: .25rem .9rem; padding-inline: 5vw }
+  .section-rail a { font-size: .73rem }
+  .intro-band, .cheat-showcase, .music-band, .start-band, .spotlight, .mario-feature, .profiles-section, .snes-close { padding: 3.1rem 6vw }
+  .intro-band, .cheat-showcase, .music-band, .mario-feature { grid-template-columns: 1fr }
+  .intro-band { gap: 1.6rem }
+  .home-features { grid-column: auto }
+  .home-features article { min-height: 88px }
+  .cheat-copy h2, .music-copy h2 { margin-top: 1rem !important }
+  .cheat-profiles { grid-template-columns: 1fr 1fr; gap: .55rem }
+  .cheat-game { min-height: 138px; padding: .8rem }
+  .cheat-game h3 { font-size: 1rem }
+  .cheat-profiles { max-width: 530px; width: 100%; justify-self: center }
+  .track-list { min-height: 280px }
+  .start-band, .snes-close { grid-template-columns: 1fr; gap: 1.3rem }
+  .start-band .system-button, .snes-close .close-links { grid-column: auto }
+  .start-band .system-button { justify-self: start }
+  .system-footer { grid-template-columns: 1fr; padding: 1.25rem 6vw }
+  .system-footer nav { grid-column: auto }
+  .spotlight-heading { margin-top: 1.3rem }
+  .feature-pills { gap: .45rem }
+  .feature-pills span { font-size: .61rem }
+  .mario-feature { gap: 2rem }
+  .profile-list { grid-template-columns: 1fr }
+  .profile-list article { min-height: 0 }
+  .profiles-heading { margin-top: 1.3rem }
+  .profile-tag { justify-self: start }
+}
+@media (prefers-reduced-motion: reduce) {
+  .console-page *, .console-page *::before, .console-page *::after { scroll-behavior: auto !important }
+}
