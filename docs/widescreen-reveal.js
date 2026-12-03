@@ -23,7 +23,7 @@
       }
       if (entry.intersectionRatio < 0.5 || pending.has(frame)) continue;
       pending.add(frame);
-      // Keep the original 4:3 crop still briefly before the sides open.
+
       requestAnimationFrame(() => requestAnimationFrame(() => {
         if (pending.has(frame)) frame.classList.add('is-revealed');
       }));
@@ -39,7 +39,7 @@
     function measure() {
       const box = image.getBoundingClientRect();
       const sourceRatio = image.naturalWidth / image.naturalHeight;
-      // Contained thumbnails can have letterboxing. Measure the picture, not its padding.
+
       const style = getComputedStyle(image);
       const contentWidth = box.width - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
       const contentHeight = box.height - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
@@ -47,7 +47,7 @@
       frame.style.setProperty('--wide-inset', Math.max(0, (box.width - pictureHeight * 4 / 3) / 2) + 'px');
     }
     measure();
-    // Wait for the initial crop to paint before observing an already-visible hero.
+
     requestAnimationFrame(() => {
       if (reducedMotion.matches) {
         if (!allowMotion) frame.classList.add('is-revealed');
@@ -73,7 +73,7 @@
     prepare(image, true);
     const frame = image.closest('.wide-reveal');
     if (!frame) return;
-    // An explicit click opts this picture into one animation; automatic motion stays off.
+
     frame.classList.toggle('is-manual', reducedMotion.matches);
     frame.classList.remove('is-revealed');
     void frame.offsetWidth;

@@ -1,4 +1,4 @@
-/* 1.1.603 additions shared by the new pages (Amiga, Spectrum Next) and the 603 home-page band. Uses site-theme.css's tokens. */
+
 .badge-experimental{display:inline-block;margin-right:8px;padding:2px 8px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:.78em;letter-spacing:.08em;vertical-align:1px}
 .badge-new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:var(--cyan);color:var(--bg);font-size:.72em;font-weight:700;letter-spacing:.06em;vertical-align:2px}
 .experimental-note{max-width:760px;margin:22px 0 0;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;background:var(--panel);color:var(--muted);line-height:1.55}
@@ -58,7 +58,7 @@
 @media(max-width:900px){.gateways,.why-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.gateways,.why-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.gateway{transition:none}.gateway:hover{transform:none}}
-/* Make the gallery control as easy to reach by keyboard as the page links. */
+
 #backdrop-motion{font:inherit;cursor:pointer;margin-top:16px}
 #backdrop-motion:focus-visible{outline:3px solid var(--cyan);outline-offset:5px}
 #backdrop-motion:disabled{cursor:default;color:var(--muted)}

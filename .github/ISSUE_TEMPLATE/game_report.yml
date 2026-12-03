@@ -5,14 +5,14 @@ body:
   - type: textarea
     id: game
     attributes:
-      label: Game title and the disk's name
+      label: Game, system and disk or cartridge filename
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: SemaTor version and operating system
-      placeholder: "1.1.602, Linux or Windows"
+      placeholder: "1.1.631, Linux or Windows"
     validations:
       required: true
   - type: textarea

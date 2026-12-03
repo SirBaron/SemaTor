@@ -1,3 +1,24 @@
+## 1.1.631 — SemaStrad, game compatibility and rendering updates
+
+### New systems and game fixes
+
+- **Amstrad CPC 6128.** SemaStrad joins SemaOS with its own desktop and the shared F11 and F12 menus. Supported CPC disks and standard tape files can launch with built-in firmware. Some protected disks, custom tape loaders and other formats still need work.
+- **ZX Spectrum and Commodore 64.** Built-in firmware and Library Play now handle more tape, snapshot and disk editions. Switch between Fast and Authentic loading in the shared game menu where supported.
+- **Atari ST.** Parasol Stars now boots the affected Ocean edition. Starglider's depot interrogation viewer keeps its enhanced model rendering. Onslaught's layered clouds move subtly with vertical scrolling.
+- **SNES.** Star Fox reduces redundant picture work and uses a more efficient Vulkan path for supported scenes. Super Mario All-Stars keeps its widescreen scenery aligned with the native scene.
+- **PlayStation.** Native-resolution Vulkan rendering and a lighter packed-movie upload path reduce readback, including in Alien Trilogy. Alien Trilogy's Modern FPS controls use the left stick for movement, the right stick for aim and the right trigger to fire.
+
+### Display and controls
+
+- **Vulkan and OpenGL.** Vulkan remains preferred. If Vulkan cannot start or recover, OpenGL can continue displaying the original game picture. Vulkan-only enhancements show why they are unavailable.
+- **Thor.** Game Tools and the lower menus respond independently of gameplay. The Performance tab shows the CPU ceiling for the active power profile. The upper volume bar is smaller, and lower-screen touch handling is more reliable during SNES gameplay.
+- **Shared menus.** Improved scroll and picker focus, clearer save and exit confirmations, and a consistent Everything preset warning.
+
+### Known issues
+
+- An enhanced Alien Trilogy save can briefly show a garbled HUD or weapon picture when loaded after a fresh start. The picture recovered in the reproduced case.
+- Star Fox performance on Thor still depends heavily on the selected effects, resolution and antialiasing. The experimental mesh-shadow and PlayStation ARM64 JIT paths are tracked with the private Thor builds.
+
 ## 1.1.630 — Faster emulation and lighter Vulkan rendering
 
 ### Emulation and sound
@@ -152,16 +173,19 @@ A big release: work from every part of SemaTor landed at once. Everything new is
 
 Download the ZIP for Windows x64, Linux x86-64 or Linux ARM64, or install the signed Android ARM64 APK. Existing desktop installations can use the built-in updater. Supply your own games.
 
-## 1.1.627 — SemaPlay desktop preview and Atari ST fixes
+## 1.1.627 — New system homes, handheld controls and Atari ST rendering fixes
 
-- SemaPlay is available on Windows and Linux desktop builds. Add your own PlayStation discs to use the shared library, memory cards, save states and Continue. The verified US edition of Alien Trilogy supports widescreen and Modern FPS controls.
-- Linux x86-64 also offers the Alien Trilogy native camera preview. Create an in-level save in normal gameplay, then choose Play native camera in the shared Enhancements menu. The preview includes the close-range subdivision fixes for doors and nearby surfaces.
-- Atari ST fixes improve smooth turns in Total Eclipse, restore the cursor in Jimmy White’s Whirlwind Snooker, and address widescreen and gameplay transitions in RoboCop, RoboCop 3 and Starglider.
+- SemaSpec and SemaByte 64 bring ZX Spectrum and Commodore 64 games into the shared desktop library, with machine settings, save slots, Jukebox and display controls.
+- The private desktop source includes the SemaPlay disc library, memory cards, save states and Continue. The verified US edition of Alien Trilogy supports an optional widescreen camera and Modern FPS controls.
+- Total Eclipse keeps the sky and aircraft geometry together during smooth turns. Jimmy White’s Whirlwind Snooker restores the cursor and improves ball contours and table rendering at higher resolutions.
+- RoboCop keeps its wide view during the gun animation and lets the firing range finish with Infinite Time enabled. RoboCop 3 restores aiming sights and improves driving, flying and combat views. Starglider keeps docking and ship-loss transitions intact.
+- Shared Settings groups controls by section. Save slots ask for confirmation before loading or overwriting an occupied slot. On supported Thor configurations, Settings includes stick lighting, fan controls and upper-display options. The handheld Jukebox adds archive browsing and visualisers.
+- The private GPi Light source includes a 320×240 launcher, system switching, save slots and optional Wi-Fi transfer for the original GPi Case and Pi Zero W.
 
-## 1.1.626 — Faster SNES Smooth Motion
+## 1.1.626 — Faster SNES rendering on Thor
 
-- The shared SNES Vulkan renderer does less work per pixel when drawing enhanced layers and Super FX polygons. Adreno GPUs use a faster path at Original resolution when anti-aliasing and optional material effects are off.
-- On the AYN Thor, Star Fox rose from 24.16 to 120.00 Vulkan presents per second after warm-up in the same Armada flight at 256×224. Emulation ran at 60 Hz in both tests. The measurement counts frames accepted for presentation.
+- SemaSuper reduces the work needed to combine SNES picture layers and copies less Super FX scene data. On Adreno GPUs, Original resolution with anti-aliasing off uses a faster Vulkan rendering path.
+- In a warmed-up Star Fox Armada run on a physical Thor at 256×224 with anti-aliasing off, Vulkan presented 120.00 frames per second, up from 24.16. The time spent combining pixels fell from 43.25 ms to 1.415 ms. The rate counts presentations, which can include repeated game images.
 
 ## 1.1.625 — SNES render resolution and Thor Game Tools
 
@@ -382,7 +406,7 @@ Download the ZIP for your desktop or the signed arm64 APK for Android. Existing 
 
 - **Thank you, Paul C:** a big shout-out to tester Paul C, whose detailed reports on 1.1.611 led straight to many of the fixes below: Hunter on the keyboard, Elite II's widescreen and options, smooth motion in Infestation, Interphase and Armour-Geddon, Simulcra's lower edge, Virus on a gamepad, Starglider's INVERT Y AXIS, and Max all / Original for a game's enhancements. What's new has a thank-you page for him.
 - **First-start setup:** the first time a game with enhancements starts, a short animated page offers Original, Recommended or Everything, with each option explained. It can be turned off for all games and shown again from Settings.
-- **Floppy loading:** a new FLOPPY LOADING option (Normal / Instant / Instant + skip intros) cuts disk waits; the game itself is unchanged. Less host work per emulated 68000 instruction makes every game a little lighter on the CPU.
+- **Floppy loading:** the Floppy loading option (Normal / TurboLoad / TurboLoad + skip intros, using current names) cuts disk waits without changing the game. Less host work per emulated 68000 instruction makes every game a little lighter on the CPU.
 - **Max all / Original:** SemaOS Details can switch every picture, motion and sound enhancement of a game on, or all of them off, in one step. Rows that change the game are left as they are.
 - **Star Wars and The Empire Strikes Back:** arcade-look options (vector glow, depth cueing, arcade colours, beam, cockpit, line width), an optional arcade sound mix and a finer flight-stick dead zone.
 - **Lemmings 2:** GPU picture in Classic mode with whole lemmings at the screen edges. **Simulcra:** a GROUND RANGE row brings the ground out to the objects' reach. **Elite II:** widescreen and resolution options fixed. **Hunter:** keyboard controls default to SemaTor mode again and no longer glitch.

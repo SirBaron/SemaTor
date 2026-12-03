@@ -1,4 +1,4 @@
-// Playback is always chosen by the visitor, never started by scrolling.
+
 const previews = [...document.querySelectorAll('.live-grid video')];
 for (const preview of previews) {
   preview.addEventListener('play', () => {

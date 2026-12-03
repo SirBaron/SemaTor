@@ -8,15 +8,15 @@ body:
   - type: textarea
     id: game
     attributes:
-      label: Game and the disk's name
-      description: Include the disk image filename and language if known.
+      label: Game, system and disk or cartridge filename
+      description: Include the system, media filename and disk number if known.
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: SemaTor version and operating system
-      placeholder: "1.1.602, Linux or Windows"
+      placeholder: "1.1.631, Linux or Windows"
   - type: textarea
     id: context
     attributes:
