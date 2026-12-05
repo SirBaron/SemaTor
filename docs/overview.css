@@ -214,3 +214,20 @@ code { font: .9em var(--mono); overflow-wrap: anywhere; }
 .home-page-links .text-link + .text-link { margin-top: 6px; }
 .showcase-frame figcaption .text-link { display: flex; margin-top: 7px; }
 .theme-panel .theme-description { order: 2; flex-basis: 100%; color: var(--muted); line-height: 1.55; }
+
+.topbar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
+.top-discord, .discord-button { border: 1px solid #8794ff; background: #283267; color: #fff; }
+.top-discord { padding: 10px 14px; font-size: .88rem; font-weight: 700; }
+.top-discord:hover, .discord-button:hover { border-color: #b6bfff; background: #364384; }
+.community-section { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: clamp(20px,5vw,68px); align-items: start; }
+.community-section h2 { margin: 10px 0 14px; }
+.community-section p:not(.machine-label) { color: var(--muted); line-height: 1.65; }
+.community-section .discord-button, .support-card .text-link { margin-top: 16px; }
+.support-card { border: 1px solid var(--line); background: var(--panel); padding: clamp(19px,3vw,34px); }
+.support-card h3 { font-size: 1.35rem; margin-bottom: 8px; }
+@media (max-width: 760px) { .community-section { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+  .topbar-inner { column-gap: 10px; }
+  .topbar-actions { gap: 6px; }
+  .topbar-actions a { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 9px; font-size: .78rem; }
+}
