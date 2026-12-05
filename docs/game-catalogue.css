@@ -80,3 +80,11 @@ body.detail-open { overflow: hidden; }
   .catalogue-browser .system-picker { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--muted); font-size: .84rem; }
   .system-picker select { flex: 1; margin-left: .5em; }
 }
+.edition-media { margin-block: 10px 20px; padding: 11px 14px; background: #101914; border: 1px solid #536456; }
+.edition-media h3 { margin: 0 0 6px; font-size: .99rem; color: var(--lime); }
+.edition-media ul { padding-inline-start: 17px; margin: 0 0 9px; }
+.edition-media ul:last-child { margin-bottom: 0; }
+.edition-media li + li { margin-top: 7px; }
+.edition-media code { overflow-wrap: anywhere; user-select: text; }
+.edition-media summary { color: var(--muted); font-size: .84rem; cursor: pointer; }
+.edition-media details code { font-size: .75rem; color: var(--muted); }

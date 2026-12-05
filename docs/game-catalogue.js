@@ -11,7 +11,7 @@ const Catalogue = (() => {
    if(state.system&&state.system!=='all'&&(g.system||'st')!==state.system)return false;
    if(state.scope!=='all'&&!g.enhanced)return false;
    if(!state.features.every(f=>g.features.includes(f)))return false;
-   const hay=normalize([g.title,g.year,g.publisher,...g.aliases,...g.features.map(f=>labels[f]),...g.editions.flatMap(e=>[e.name,...e.options.flatMap(o=>[o.name,o.help]),...e.cheats.flatMap(o=>[o.name,o.help])])].join(' '));
+   const hay=normalize([g.title,g.year,g.publisher,...g.aliases,...g.features.map(f=>labels[f]),...g.editions.flatMap(e=>[e.name,...(e.diskNames||[]),...(e.mediaFiles||[]).map(file=>file.name),...e.options.flatMap(o=>[o.name,o.help]),...e.cheats.flatMap(o=>[o.name,o.help])])].join(' '));
    return terms.every(t=>hay.includes(t));
   }).sort((a,b)=>{const title=a.title.localeCompare(b.title,undefined,{numeric:true,sensitivity:'base'});if(state.sort==='za')return -title;if(state.sort==='new'||state.sort==='old'){const ay=Number(a.year)||0,by=Number(b.year)||0;return (state.sort==='new'?by-ay:ay-by)||title;}return title;});
   const pages=Math.max(1,Math.ceil(matches.length/state.size)),page=Math.min(Math.max(1,state.page),pages),start=(page-1)*state.size;
@@ -33,8 +33,8 @@ if(typeof document!=='undefined')(() => {
  const systems=[...document.querySelectorAll('[data-system]')];
  const dialog=$('game-detail'),results=$('catalogue-results'),features=[...document.querySelectorAll('[data-feature]')];
  function stateURL(hash=location.hash||''){const p=Catalogue.params(state,defaultSystem);return location.pathname+(p?'?'+p:'')+hash;}
- function url(push=false,hash){
-  try{history[push?'pushState':'replaceState'](null,'',stateURL(hash));}
+ function url(push=false){
+  try{history[push?'pushState':'replaceState'](null,'',stateURL());}
   catch(error){if(location.protocol!=='file:')throw error;}
  }
  function badge(f){return el('span',Catalogue.labels[f],'feature-pill '+f);}
@@ -52,7 +52,7 @@ if(typeof document!=='undefined')(() => {
   const title=el('h2',g.title);title.id='detail-title';body.append(title);
   const badges=el('div',undefined,'detail-badges');for(const f of g.features)badges.append(badge(f));body.append(badges);
   body.append(el('p',g.editions.length+' shipped '+(g.editions.length===1?'profile':'profiles')+'. Options depend on the identified game edition and may vary by game mode or level.','detail-note'));
-  if(g.guide){const a=el('a','Read the game guide ↗','guide-link');a.href='games/'+g.guide;body.append(a);}
+  if(g.guide){const a=el('a','Read the game guide ↗','guide-link');a.href=g.guide;body.append(a);}
   function optionList(items){
    const groups=new Map();
    for(const o of items){const family=o.name.match(/^(MOUSE SENSITIVITY|RENDER RESOLUTION|ANTI-ALIASING|DRAW DISTANCE|WIDESCREEN)(?:\s|$)/i);const key=family?family[1].toUpperCase():o.name;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(o);}
@@ -62,9 +62,30 @@ if(typeof document!=='undefined')(() => {
     else if(o.help){const detail=el('details');detail.append(el('summary',o.name),el('p',o.help));li.append(detail);}else li.append(el('strong',o.name));ul.append(li);
    }return ul;
   }
+  function mediaDetails(edition){
+   const section=el('section',undefined,'edition-media');
+   const files=edition.mediaFiles||[],names=edition.diskNames||[];
+   if(files.length){
+    section.append(el('h3',g.system==='st'||g.system==='amiga'?'Supported disk images':'Recorded media filenames'));
+    const list=el('ul');
+    for(const file of files){
+     const item=el('li');item.append(el('code',file.name));
+     const hash=el('details');hash.append(el('summary',file.kind),el('code',file.digest));item.append(hash);list.append(item);
+    }
+    section.append(list);
+   }
+   if(names.length){
+    section.append(el('h3','Documented disk names'));
+    const list=el('ul');for(const name of names)list.append(el('li',name));section.append(list);
+   }
+   if(!files.length&&!names.length)section.append(el('p','No media filename is recorded for this edition.'));
+   return section;
+  }
   for(const [i,edition] of g.editions.entries()){
    const section=el(g.editions.length>1?'details':'section',undefined,'edition-detail');
-   if(g.editions.length>1){section.append(el('summary',edition.name));section.open=i===0;}else section.append(el('h3','Available options'));
+   if(g.editions.length>1){section.append(el('summary',edition.name));section.open=i===0;}else section.append(el('h3',edition.name));
+   section.append(mediaDetails(edition));
+   if(edition.options.length)section.append(el('h3','Available options'));
    if(edition.options.length)section.append(optionList(edition.options));else section.append(el('p','No game-specific enhancements are listed for this edition. Shared SemaTor settings are still available.'));
    if(edition.cheats.length){const cheats=el('div',undefined,'detail-cheats');cheats.append(el('h3','Optional cheats'),optionList(edition.cheats));section.append(cheats);}
    body.append(section);
@@ -82,7 +103,7 @@ if(typeof document!=='undefined')(() => {
    const badges=el('div',undefined,'card-badges');for(const f of Object.keys(Catalogue.labels))if(g.features.includes(f))badges.append(badge(f));
    if(!g.features.length)badges.append(el('span',g.enhanced?'Game-specific options':'Original experience','feature-pill neutral'));card.append(badges);
    const foot=el('div',undefined,'card-footer');foot.append(el('span',g.editions.length+' '+(g.editions.length===1?'edition':'editions')));
-   const open=el('button','Explore upgrades ↗','card-explore');open.type='button';open.setAttribute('aria-label','Explore '+g.title+' upgrades');open.addEventListener('click',()=>openGame(g.id));foot.append(open);card.append(foot);results.append(card);
+   const open=el('button',g.system==='st'||g.system==='amiga'?'Disks & options ↗':'Editions & options ↗','card-explore');open.type='button';open.setAttribute('aria-label','View '+g.title+' editions and options');open.addEventListener('click',()=>openGame(g.id));foot.append(open);card.append(foot);results.append(card);
   }
   $('catalogue-count').textContent=r.total?`${r.start+1}–${r.start+r.rows.length} of ${r.total} games`:'0 games';
   $('catalogue-empty').hidden=!!r.total;document.querySelector('.game-table-wrap').hidden=!r.total;
@@ -109,13 +130,5 @@ if(typeof document!=='undefined')(() => {
  window.addEventListener('popstate',()=>{state=Catalogue.readState(location.search,defaultSystem);render(false);});
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!dialog.open&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();$('catalogue-search').focus();}});
  for(const b of document.querySelectorAll('[data-layout]'))b.addEventListener('click',()=>{results.classList.toggle('compact',b.dataset.layout==='compact');for(const sibling of document.querySelectorAll('[data-layout]'))sibling.setAttribute('aria-pressed',String(sibling===b));});
- for(const link of document.querySelectorAll('[data-catalogue-filter]'))link.addEventListener('click',event=>{
-  if(event.button||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
-  event.preventDefault();
-  state=Catalogue.readState(new URL(link.href).search,defaultSystem);
-  url(true,'#games');render(false);
-  $('browse-games').scrollIntoView({block:'start'});
-  $('catalogue-search').focus({preventScroll:true});
- });
  $('enhanced-total').textContent=games.filter(g=>g.enhanced).length+' enhanced games';render();
 })();

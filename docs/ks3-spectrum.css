@@ -1,0 +1,30 @@
+.ks3-page {
+  --base: #101114;
+  --panel: #1a1b20;
+  --ink: #f5f1e4;
+  --muted: #d3cbbc;
+  --line: #565456;
+  --lime: #ffdf51;
+  --spectrum: linear-gradient(90deg, #ed3038 0 25%, #f5cc36 25% 50%, #69c94f 50% 75%, #45c9ed 75%);
+  background: var(--base);
+}
+.ks3-page .topbar { background: #08090a; }
+.ks3-page .brand-mark { border: 0; background: var(--spectrum); clip-path: polygon(27% 0, 100% 0, 73% 100%, 0 100%); }
+.ks3-page .brand-mark i { display: none; }
+.ks3-front { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: #0a0b0d; }
+.ks3-front::after { position: absolute; content: ''; pointer-events: none; width: clamp(75px, 16vw, 250px); height: 110%; right: clamp(20px, 13vw, 220px); bottom: -34%; transform: skew(-29deg); background: var(--spectrum); }
+.ks3-front .ks3-lead { position: relative; z-index: 1; padding-block: clamp(53px, 9vw, 129px); }
+.ks3-front .ks3-lead h1 { max-width: 9.5em; margin-top: 16px; font-size: clamp(3.2rem, 11vw, 10.3rem); }
+.ks3-front .ks3-lead .machine-label { color: #43d5f7; }
+.ks3-front .ks3-lead .machine-label span { background: #43d5f7; }
+.ks3-page .button.primary { color: #171615; }
+.ks3-page .button.primary:hover { background: #fff0a8; }
+.ks3-page .ks3-cores { padding-block: clamp(48px, 7vw, 82px) 25px; }
+.ks3-page .ks3-cores .game-card { border-top: 4px solid #45c9ed; }
+.ks3-page .ks3-cores .game-card:nth-child(2) { border-top-color: #69c94f; }
+.ks3-page .ks3-cores .game-card:nth-child(3) { border-top-color: #ed3038; }
+.ks3-page .ks3-guide { border-bottom-color: var(--line); }
+.ks3-page .workbench article { background: #1b1b20; }
+.ks3-page kbd { border-color: #69635a; }
+@media (max-width: 820px) { .ks3-front::after { width: 120px; right: 15px; bottom: -70%; } }
+@media (max-width: 620px) { .ks3-front::after { inset: auto 0 0; width: 100%; height: 7px; transform: none; } }
