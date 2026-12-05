@@ -19,3 +19,15 @@
 .gem-page .feature-nav a:focus-visible { outline-color: #203f2e; }
 .gem-page .showcase-frame, .gem-page .compare-frame { border-top: 4px solid #9db8a6; }
 .gem-page .button.primary { background: var(--lime); color: #101f14; }
+
+.gem-page .gem-hero { position: relative; }
+.gem-page .gem-hero::before { content: ''; position: absolute; z-index: -1; inset: 5% 0 4% 29%; background: radial-gradient(ellipse at 68% 50%, #30573f, transparent 70%); }
+.gem-page .gem-hero h1 { line-height: .96; text-wrap: balance; }
+.gem-page .gem-window { box-shadow: 7px 8px #081b11, 0 22px 50px #06120d80; }
+.gem-page .feature-nav { padding-inline: clamp(11px,3vw,26px); box-shadow: 0 3px #142920; }
+.gem-page #ste { color-scheme: light; padding: clamp(25px,5vw,71px); border: 1px solid #aebcae; background: #e4e9dc; color: #1b3123; }
+.gem-page #ste .section-intro > p { color: #344c3c; }
+.gem-page #ste .machine-label { color: #2f6147; }
+.gem-page #ste .machine-label span { background: #2f6147; }
+.gem-page #ste .computer { background: #d7ddce; border: 1px solid #a1af9e; border-top: 3px solid #627e6b; }
+.gem-page #ste .computer p { color: #314a39; }
