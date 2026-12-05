@@ -51,7 +51,7 @@ if(typeof document!=='undefined')(() => {
   for(const b of systems){b.setAttribute('aria-pressed',String(state.system===b.dataset.system));const count=games.filter(g=>(b.dataset.system==='all'||g.system===b.dataset.system)&&(state.scope==='all'||g.enhanced)).length;b.querySelector('b').textContent=count||'';}
   for(const b of features){b.setAttribute('aria-pressed',String(state.features.includes(b.dataset.feature)));b.querySelector('span').textContent=games.filter(g=>(state.system==='all'||g.system===state.system)&&(state.scope==='all'||g.enhanced)&&g.features.includes(b.dataset.feature)).length;}
  }
- function showDetail(id,focus=true){
+ function showDetail(id,trigger){
   const g=games.find(g=>g.id===id);if(!g){state.game='';if(dialog.open)dialog.close();document.body.classList.remove('detail-open');return;}
   if(activeGame===id&&dialog.open)return;activeGame=id;
   const body=$('detail-body');body.replaceChildren();
@@ -98,30 +98,30 @@ if(typeof document!=='undefined')(() => {
    body.append(section);
   }
   $('detail-status').textContent='';
-  if(!dialog.open){returnFocus=document.activeElement;dialog.showModal();}document.body.classList.add('detail-open');dialog.scrollTop=0;if(focus)$('detail-close').focus();
+  if(!dialog.open){returnFocus=trigger||document.activeElement;dialog.showModal();}document.body.classList.add('detail-open');dialog.scrollTop=0;$('detail-close').focus({preventScroll:true});
  }
  function render(write=true){
   const r=Catalogue.query(games,state);state.page=r.page;sync();results.replaceChildren();
   for(const g of r.rows){
    const card=el('li',undefined,'game-card machine-'+g.system);
    const top=el('div',undefined,'card-top');top.append(el('span',machineNames[g.system].toUpperCase(),'machine-label'),el('span',g.year,'card-year'));card.append(top);
-   const heading=el('h3'),button=el('button',g.title,'game-title');button.type='button';button.addEventListener('click',()=>openGame(g.id));heading.append(button);card.append(heading);
+   const heading=el('h3'),button=el('button',g.title,'game-title');button.type='button';button.setAttribute('aria-haspopup','dialog');button.addEventListener('click',e=>openGame(g.id,e.currentTarget));heading.append(button);card.append(heading);
    card.append(el('p',g.publisher||'Explore the game','card-publisher'));
    const badges=el('div',undefined,'card-badges');for(const f of Object.keys(Catalogue.labels))if(g.features.includes(f))badges.append(badge(f));
    if(!g.features.length)badges.append(el('span',g.enhanced?'Game-specific options':'Original experience','feature-pill neutral'));card.append(badges);
    const foot=el('div',undefined,'card-footer');foot.append(el('span',g.editions.length+' '+(g.editions.length===1?'edition':'editions')));
-   const open=el('button',g.system==='st'||g.system==='amiga'?'Disks & options ↗':'Editions & options ↗','card-explore');open.type='button';open.setAttribute('aria-label','View '+g.title+' editions and options');open.addEventListener('click',()=>openGame(g.id));foot.append(open);card.append(foot);results.append(card);
+   const open=el('button',g.system==='st'||g.system==='amiga'?'Disks & options ↗':'Editions & options ↗','card-explore');open.type='button';open.setAttribute('aria-label','View '+g.title+' editions and options');open.setAttribute('aria-haspopup','dialog');open.addEventListener('click',e=>openGame(g.id,e.currentTarget));foot.append(open);card.append(foot);results.append(card);
   }
   $('catalogue-count').textContent=r.total?`${r.start+1}–${r.start+r.rows.length} of ${r.total} games`:'0 games';
   $('catalogue-empty').hidden=!!r.total;document.querySelector('.game-table-wrap').hidden=!r.total;
   $('catalogue-reset').hidden=!state.q&&!state.features.length&&state.system===defaultSystem&&state.scope==='enhanced'&&state.sort==='az';
   $('page-prev').disabled=r.page<=1;$('page-next').disabled=r.page>=r.pages;
   const picker=$('catalogue-page');picker.replaceChildren();for(let i=1;i<=r.pages;i++){const o=el('option',String(i));o.value=String(i);picker.append(o);}picker.value=String(r.page);picker.disabled=!r.total;$('page-total').textContent='of '+r.pages;
-  if(state.game)showDetail(state.game,false);else if(dialog.open){dialog.close();document.body.classList.remove('detail-open');}
+  if(state.game)showDetail(state.game);else if(dialog.open){dialog.close();document.body.classList.remove('detail-open');}
   if(write)url();
  }
- function openGame(id){state.game=id;showDetail(id);url(true);}
- function closeDetail(){document.body.classList.remove('detail-open');state.game='';activeGame='';if(dialog.open)dialog.close();url();if(returnFocus&&returnFocus.isConnected)returnFocus.focus();}
+ function openGame(id,trigger){state.game=id;showDetail(id,trigger);url(true);}
+ function closeDetail(){document.body.classList.remove('detail-open');state.game='';activeGame='';if(dialog.open)dialog.close();url();if(returnFocus&&returnFocus.isConnected)returnFocus.focus({preventScroll:true});}
  function changed(){state.page=1;state.game='';render();}
  function reset(){state={...Catalogue.readState('',defaultSystem),size:state.size};render();$('catalogue-search').focus();}
  function pageChanged(page){state.page=page;state.game='';render();document.querySelector('.result-bar').scrollIntoView({block:'start',behavior:'instant'});}
