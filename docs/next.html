@@ -9,6 +9,17 @@
   <link rel="icon" href="readme/logo.png">
   <link rel="stylesheet" href="overview.css">
   <link rel="stylesheet" href="ks3-spectrum.css">
+  <style>
+    .ks3-cores .game-grid:has(.ks3-changelog[open]) { align-items: start; }
+    .ks3-changelog { width: 100%; margin-top: 1.15rem; border-top: 1px solid var(--line); }
+    .ks3-changelog summary { padding: .8rem 0; color: var(--lime); cursor: pointer; font-weight: 650; }
+    .ks3-changelog summary:hover { text-decoration: underline; }
+    .ks3-changelog summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .ks3-changelog h4 { margin: .25rem 0 .4rem; }
+    .ks3-changelog ul { margin: 0 0 .85rem; padding-left: 1.15rem; color: var(--muted); font-size: .94rem; line-height: 1.55; }
+    .ks3-changelog li + li { margin-top: .33rem; }
+    .ks3-changelog ul:last-child { margin-bottom: 0; }
+  </style>
 </head>
 <body class="ks3-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,16 +50,49 @@
           <p class="game-feature">Atari ST</p><h3>SemaCore Light 0.17</h3>
           <p>This update improves ST and STE compatibility and adds 15 kHz RGB output. Put disks and subfolders in <code>/ATARIST/</code> or use your existing <code>/SemaTor/Games/</code> collection.</p>
           <a class="button primary" href="https://github.com/SirBaron/SemaTor/releases/download/ks3-v1.0.17/SemaCore-Light-0.17-Spectrum-Next-KS3.zip">Download 0.17 <span aria-hidden="true">↓</span></a>
+          <details class="ks3-changelog">
+            <summary aria-label="SemaCore Light changelog">Changelog</summary>
+            <h4>0.17 · Changes since 0.15</h4>
+            <ul>
+              <li>VGA works from startup. Hold <kbd>V</kbd> at launch to switch between 15 kHz RGB and 31 kHz VGA for the session.</li>
+              <li>The library reads <code>/ATARIST/</code> on the external card first and still accepts <code>/SemaTor/Games/</code>.</li>
+              <li>Numbered disk sets can combine loose images and ZIPs. Add-on disks can find their base game disks in the same folder.</li>
+              <li>Improved 68000, BLiTTER, interrupt and MFP timing compatibility, STE joypad handling, custom IKBD support, and TOS and disk handling.</li>
+              <li>Tap <kbd>Reset</kbd> during a game to return to the library. Hold it for three seconds to return to the Next core selector.</li>
+            </ul>
+          </details>
         </article>
         <article class="game-card game-copy">
-          <p class="game-feature">Mega Drive / Genesis</p><h3>SemaDrive Light 0.10</h3>
-          <p>The library retries failed SD mounts and can find games on the external card when the internal card holds the core. Put your cartridges in <code>/SemaDrive/Games</code>.</p>
-          <a class="button secondary" href="https://github.com/SirBaron/SemaTor/releases/download/ks3-v1.0.15/SemaDrive-Light-0.10-Spectrum-Next-KS3.zip">Download 0.10 <span aria-hidden="true">↓</span></a>
+          <p class="game-feature">Mega Drive / Genesis</p><h3>SemaDrive Light 0.11</h3>
+          <p>Hold <kbd>V</kbd> at launch to select 15 kHz RGB from the standard 31 kHz VGA setup. Put your cartridges in <code>/SemaDrive/Games</code>.</p>
+          <a class="button secondary" href="https://github.com/SirBaron/SemaTor/releases/download/ks3-v1.0.18/SemaDrive-Light-0.11-Spectrum-Next-KS3.zip">Download 0.11 <span aria-hidden="true">↓</span></a>
+          <details class="ks3-changelog">
+            <summary aria-label="SemaDrive Light changelog">Changelog</summary>
+            <h4>0.11</h4>
+            <ul>
+              <li>Hold <kbd>V</kbd> on the Next keyboard while launching to toggle 15 and 31 kHz for the session. The shortcut works with an analogue display alone and preserves the saved mode.</li>
+            </ul>
+            <h4>0.10</h4>
+            <ul>
+              <li>Retries failed SD mounts with a fresh card session and slower reads. The library distinguishes card read errors, invalid FAT and directory read errors.</li>
+            </ul>
+          </details>
         </article>
         <article class="game-card game-copy">
-          <p class="game-feature">Master System, Game Gear, SG-1000</p><h3>SemaGear 0.06</h3>
-          <p>Both card slots start with a slower read speed and retry after a failed mount. Your existing SemaGear library stays compatible.</p>
-          <a class="button secondary" href="https://github.com/SirBaron/SemaTor/releases/download/ks3-v1.0.15/SemaGear-0.06-Spectrum-Next-KS3.zip">Download 0.06 <span aria-hidden="true">↓</span></a>
+          <p class="game-feature">Master System, Game Gear, SG-1000</p><h3>SemaGear 0.07</h3>
+          <p>Hold <kbd>V</kbd> at launch to select 15 kHz RGB from the standard 31 kHz VGA setup. Your games stay in <code>/SemaGear/Games</code>.</p>
+          <a class="button secondary" href="https://github.com/SirBaron/SemaTor/releases/download/ks3-v1.0.18/SemaGear-0.07-Spectrum-Next-KS3.zip">Download 0.07 <span aria-hidden="true">↓</span></a>
+          <details class="ks3-changelog">
+            <summary aria-label="SemaGear changelog">Changelog</summary>
+            <h4>0.07</h4>
+            <ul>
+              <li>Hold <kbd>V</kbd> on the Next keyboard while launching to toggle 15 and 31 kHz for the session. The shortcut works with an analogue display alone and preserves the saved mode.</li>
+            </ul>
+            <h4>0.06</h4>
+            <ul>
+              <li>Reads both cards more slowly at startup. If a mount fails, resets the affected slot, clears its sector cache and retries at the slowest supported speed.</li>
+            </ul>
+          </details>
         </article>
       </div>
       <a class="text-link" href="https://github.com/SirBaron/SemaTor/releases?q=ks3">Browse KS3 release history <span aria-hidden="true">↗</span></a>
