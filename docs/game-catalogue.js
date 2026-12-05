@@ -1,9 +1,10 @@
 'use strict';
 const Catalogue = (() => {
- const labels={wide:'Widescreen',motion:'Smooth motion',sound:'Sound',view:'Sharper 3D',distance:'Draw distance',cheats:'Cheats'};
+ const labels={wide:'Widescreen',motion:'Smooth Motion',sound:'Sound',view:'Sharper 3D',distance:'Draw distance',cheats:'Cheats',controls:'Controls'};
+ const machineNames={st:'Atari ST',amiga:'Amiga',spectrum:'ZX Spectrum',c64:'Commodore 64',cpc:'Amstrad CPC',md:'Mega Drive / Genesis',sms:'Master System',gg:'Game Gear',sg:'SG-1000',nes:'NES',snes:'SNES',ps1:'PlayStation'};
  const normalize=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const number=(v,fallback)=>/^\d+$/.test(String(v))?Math.max(1,Math.min(1000000,Number(v))):fallback;
- function readState(search){const p=new URLSearchParams(search);return {system:['st','md','amiga'].includes(p.get('system'))?p.get('system'):'all',q:(p.get('q')||'').slice(0,200),features:[...new Set((p.get('features')||'').split(',').filter(x=>labels[x]))],scope:p.get('scope')==='all'?'all':'enhanced',sort:['az','za','new','old'].includes(p.get('sort'))?p.get('sort'):'az',size:[12,24,48].includes(Number(p.get('size')))?Number(p.get('size')):12,page:number(p.get('page'),1),game:p.get('game')||''};}
+ function readState(search,defaultSystem='all'){const p=new URLSearchParams(search),system=p.get('system');return {system:system==='all'||Object.hasOwn(machineNames,system)?system:defaultSystem,q:(p.get('q')||'').slice(0,200),features:[...new Set((p.get('features')||'').split(',').filter(x=>Object.hasOwn(labels,x)))],scope:p.get('scope')==='all'?'all':'enhanced',sort:['az','za','new','old'].includes(p.get('sort'))?p.get('sort'):'az',size:[12,24,48].includes(Number(p.get('size')))?Number(p.get('size')):12,page:number(p.get('page'),1),game:p.get('game')||''};}
  function query(games,state){
   const terms=normalize(state.q).split(/\s+/).filter(Boolean);
   const matches=games.filter(g=>{
@@ -16,24 +17,31 @@ const Catalogue = (() => {
   const pages=Math.max(1,Math.ceil(matches.length/state.size)),page=Math.min(Math.max(1,state.page),pages),start=(page-1)*state.size;
   return {rows:matches.slice(start,start+state.size),total:matches.length,pages,page,start};
  }
- function params(s){const p=new URLSearchParams();if(s.system&&s.system!=='all')p.set('system',s.system);if(s.q)p.set('q',s.q);if(s.features.length)p.set('features',s.features.join(','));if(s.scope==='all')p.set('scope','all');if(s.sort!=='az')p.set('sort',s.sort);if(s.size!==12)p.set('size',s.size);if(s.page>1)p.set('page',s.page);if(s.game)p.set('game',s.game);return p.toString();}
- return {labels,readState,query,params};
+ function params(s,defaultSystem='all'){const p=new URLSearchParams();if(s.system&&s.system!==defaultSystem)p.set('system',s.system);if(s.q)p.set('q',s.q);if(s.features.length)p.set('features',s.features.join(','));if(s.scope==='all')p.set('scope','all');if(s.sort!=='az')p.set('sort',s.sort);if(s.size!==12)p.set('size',s.size);if(s.page>1)p.set('page',s.page);if(s.game)p.set('game',s.game);return p.toString();}
+ return {labels,machineNames,readState,query,params};
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=Catalogue;
 if(typeof document!=='undefined')(() => {
- const games=JSON.parse(document.getElementById('catalogue-data').textContent);
+ if(!document.getElementById('catalogue-results'))return;
+ const games=SemaTorCatalogueData;
+ const defaultSystem='st';
 
- for(const game of games){const names=game.editions.flatMap(e=>e.options.map(o=>o.name.toUpperCase()));const tags=new Set(game.features);if(names.some(n=>n==='SMOOTH MOTION'))tags.add('motion');if(names.some(n=>/^RENDER RESOLUTION|^ANTI-ALIASING/.test(n)))tags.add('view');if(names.some(n=>/^DRAW DISTANCE/.test(n)))tags.add('distance');game.features=[...tags];}
+ for(const game of games){const names=game.editions.flatMap(e=>e.options.map(o=>o.name.toUpperCase()));const tags=new Set(game.features);if(names.some(n=>n==='SMOOTH MOTION'))tags.add('motion');if(names.some(n=>/^RENDER RESOLUTION|^ANTI-ALIASING/.test(n)))tags.add('view');if(names.some(n=>/^DRAW DISTANCE/.test(n)))tags.add('distance');if(names.some(n=>/^(MOUSE SENSITIVITY|INVERT Y|KEYBOARD MODE|DIRECT POINT|DIRECT PADDLE|LIGHT GUN)/.test(n)))tags.add('controls');game.features=[...tags];}
  const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
- let state=Catalogue.readState(location.search),returnFocus=null,activeGame='';
- const machineNames={st:'Atari ST',md:'Mega Drive / Genesis',amiga:'Amiga'};
+ let state=Catalogue.readState(location.search,defaultSystem),returnFocus=null,activeGame='';
+ const {machineNames}=Catalogue;
  const systems=[...document.querySelectorAll('[data-system]')];
  const dialog=$('game-detail'),results=$('catalogue-results'),features=[...document.querySelectorAll('[data-feature]')];
- function url(push=false){const p=Catalogue.params(state),next=location.pathname+(p?'?'+p:'');history[push?'pushState':'replaceState'](null,'',next);}
+ function stateURL(hash=location.hash||''){const p=Catalogue.params(state,defaultSystem);return location.pathname+(p?'?'+p:'')+hash;}
+ function url(push=false,hash){
+  try{history[push?'pushState':'replaceState'](null,'',stateURL(hash));}
+  catch(error){if(location.protocol!=='file:')throw error;}
+ }
  function badge(f){return el('span',Catalogue.labels[f],'feature-pill '+f);}
  function sync(){
+  $('catalogue-system').value=state.system;
   $('catalogue-search').value=state.q;$('catalogue-scope').value=state.scope;$('catalogue-sort').value=state.sort;$('catalogue-size').value=String(state.size);
-  for(const b of systems){b.setAttribute('aria-pressed',String(state.system===b.dataset.system));b.querySelector('b').textContent=games.filter(g=>(b.dataset.system==='all'||g.system===b.dataset.system)&&(state.scope==='all'||g.enhanced)).length;}
+  for(const b of systems){b.setAttribute('aria-pressed',String(state.system===b.dataset.system));const count=games.filter(g=>(b.dataset.system==='all'||g.system===b.dataset.system)&&(state.scope==='all'||g.enhanced)).length;b.querySelector('b').textContent=count||'';}
   for(const b of features){b.setAttribute('aria-pressed',String(state.features.includes(b.dataset.feature)));b.querySelector('span').textContent=games.filter(g=>(state.system==='all'||g.system===state.system)&&(state.scope==='all'||g.enhanced)&&g.features.includes(b.dataset.feature)).length;}
  }
  function showDetail(id,focus=true){
@@ -44,7 +52,7 @@ if(typeof document!=='undefined')(() => {
   const title=el('h2',g.title);title.id='detail-title';body.append(title);
   const badges=el('div',undefined,'detail-badges');for(const f of g.features)badges.append(badge(f));body.append(badges);
   body.append(el('p',g.editions.length+' shipped '+(g.editions.length===1?'profile':'profiles')+'. Options depend on the identified game edition and may vary by game mode or level.','detail-note'));
-  if(g.guide){const a=el('a','Read the game guide ↗','guide-link');a.href=g.guide;body.append(a);}
+  if(g.guide){const a=el('a','Read the game guide ↗','guide-link');a.href='games/'+g.guide;body.append(a);}
   function optionList(items){
    const groups=new Map();
    for(const o of items){const family=o.name.match(/^(MOUSE SENSITIVITY|RENDER RESOLUTION|ANTI-ALIASING|DRAW DISTANCE|WIDESCREEN)(?:\s|$)/i);const key=family?family[1].toUpperCase():o.name;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(o);}
@@ -78,7 +86,7 @@ if(typeof document!=='undefined')(() => {
   }
   $('catalogue-count').textContent=r.total?`${r.start+1}–${r.start+r.rows.length} of ${r.total} games`:'0 games';
   $('catalogue-empty').hidden=!!r.total;document.querySelector('.game-table-wrap').hidden=!r.total;
-  $('catalogue-reset').hidden=!state.q&&!state.features.length&&state.system==='all'&&state.scope==='enhanced'&&state.sort==='az';
+  $('catalogue-reset').hidden=!state.q&&!state.features.length&&state.system===defaultSystem&&state.scope==='enhanced'&&state.sort==='az';
   $('page-prev').disabled=r.page<=1;$('page-next').disabled=r.page>=r.pages;
   const picker=$('catalogue-page');picker.replaceChildren();for(let i=1;i<=r.pages;i++){const o=el('option',String(i));o.value=String(i);picker.append(o);}picker.value=String(r.page);picker.disabled=!r.total;$('page-total').textContent='of '+r.pages;
   if(state.game)showDetail(state.game,false);else if(dialog.open){dialog.close();document.body.classList.remove('detail-open');}
@@ -87,8 +95,9 @@ if(typeof document!=='undefined')(() => {
  function openGame(id){state.game=id;showDetail(id);url(true);}
  function closeDetail(){document.body.classList.remove('detail-open');state.game='';activeGame='';if(dialog.open)dialog.close();url();if(returnFocus&&returnFocus.isConnected)returnFocus.focus();}
  function changed(){state.page=1;state.game='';render();}
- function reset(){state={...Catalogue.readState(''),size:state.size};render();$('catalogue-search').focus();}
+ function reset(){state={...Catalogue.readState('',defaultSystem),size:state.size};render();$('catalogue-search').focus();}
  function pageChanged(page){state.page=page;state.game='';render();document.querySelector('.result-bar').scrollIntoView({block:'start',behavior:'instant'});}
+ $('catalogue-system').addEventListener('change',e=>{state.system=e.target.value;changed();});
  $('catalogue-search').addEventListener('input',e=>{state.q=e.target.value.slice(0,200);changed();});
  for(const b of systems)b.addEventListener('click',()=>{state.system=b.dataset.system;changed();});
  for(const b of features)b.addEventListener('click',()=>{const f=b.dataset.feature;state.features=state.features.includes(f)?state.features.filter(x=>x!==f):[...state.features,f];changed();});
@@ -96,10 +105,17 @@ if(typeof document!=='undefined')(() => {
  $('catalogue-reset').addEventListener('click',reset);$('empty-reset').addEventListener('click',reset);
  $('page-prev').addEventListener('click',()=>pageChanged(state.page-1));$('page-next').addEventListener('click',()=>pageChanged(state.page+1));$('catalogue-page').addEventListener('change',e=>pageChanged(Number(e.target.value)));
  $('detail-close').addEventListener('click',closeDetail);dialog.addEventListener('cancel',e=>{e.preventDefault();closeDetail();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDetail();}});
- $('detail-share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('detail-status').textContent='Link copied';}catch{$('detail-status').textContent='Copy this page’s address to share this game.';}});
- window.addEventListener('popstate',()=>{state=Catalogue.readState(location.search);render(false);});
+ $('detail-share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(new URL(stateURL('#games'),location.href).href);$('detail-status').textContent='Link copied';}catch{$('detail-status').textContent='Copy this page’s address to share this game.';}});
+ window.addEventListener('popstate',()=>{state=Catalogue.readState(location.search,defaultSystem);render(false);});
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!dialog.open&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();$('catalogue-search').focus();}});
  for(const b of document.querySelectorAll('[data-layout]'))b.addEventListener('click',()=>{results.classList.toggle('compact',b.dataset.layout==='compact');for(const sibling of document.querySelectorAll('[data-layout]'))sibling.setAttribute('aria-pressed',String(sibling===b));});
- for(const b of document.querySelectorAll('[data-discover]'))b.addEventListener('click',()=>{state={...Catalogue.readState(''),q:b.dataset.discover,system:b.dataset.machine};render();$('browse-games').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});$('catalogue-search').focus({preventScroll:true});});
+ for(const link of document.querySelectorAll('[data-catalogue-filter]'))link.addEventListener('click',event=>{
+  if(event.button||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+  event.preventDefault();
+  state=Catalogue.readState(new URL(link.href).search,defaultSystem);
+  url(true,'#games');render(false);
+  $('browse-games').scrollIntoView({block:'start'});
+  $('catalogue-search').focus({preventScroll:true});
+ });
  $('enhanced-total').textContent=games.filter(g=>g.enhanced).length+' enhanced games';render();
 })();

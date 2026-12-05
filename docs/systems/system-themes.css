@@ -1,0 +1,40 @@
+.system-page { --accent: #d3f980; --scene: #1d4737; --edge: #4a9d77; --lime: var(--accent); background: var(--base); }
+.theme-amiga { --accent: #ffd59b; --scene: #212754; --edge: #7279a5; }
+.theme-spectrum { --accent: #ffcf77; --scene: #2a293c; --edge: #b78356; }
+.theme-c64 { --accent: #c8c0ff; --scene: #28214a; --edge: #8376b6; }
+.theme-cpc { --accent: #a7f6a8; --scene: #102a1b; --edge: #5da270; }
+.theme-md { --accent: #a7f0d7; --scene: #15354a; --edge: #4faeac; }
+.theme-sms { --accent: #ffad9a; --scene: #3d2031; --edge: #a75b5d; }
+.theme-gg { --accent: #f9d99d; --scene: #332c25; --edge: #aa8462; }
+.theme-sg { --accent: #b7d4ff; --scene: #1e395b; --edge: #6589bb; }
+.theme-nes { --accent: #dcf4ac; --scene: #243f2b; --edge: #739863; }
+.theme-snes { --accent: #ddc6ff; --scene: #27214d; --edge: #9379c7; }
+.theme-ps1 { --accent: #a4eff5; --scene: #163640; --edge: #64a3b2; }
+.system-page .topbar { background: color-mix(in srgb,var(--scene) 39%,var(--base)); }
+.system-hero { padding-block: clamp(48px,8vw,117px); display: grid; grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr); align-items: center; gap: clamp(25px,6vw,86px); }
+.system-hero h1 { margin: 12px 0 18px; font-size: clamp(3.2rem,7.5vw,7.4rem); line-height: .96; letter-spacing: -.08em; overflow-wrap: anywhere; }
+.system-media { display: grid; gap: 7px; color: var(--muted); line-height: 1.5; }
+.system-media div { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 6px; }
+.system-media dt { color: var(--accent); font: 660 .75rem/1.5 var(--mono); align-self: center; }
+.system-media dd { margin: 0; }
+.system-art { --scan: repeating-linear-gradient(180deg,#00000000 0 4px,#00000020 4px 5px); min-width: 0; padding: 14px; border: 1px solid var(--edge); background: var(--scan),linear-gradient(158deg,var(--scene),#101415); box-shadow: 16px 21px 0 -12px color-mix(in srgb,var(--edge) 55%,#111); }
+.system-art-inner { min-height: clamp(210px,33vw,390px); border: 1px solid var(--edge); display: grid; place-items: center; align-content: center; gap: 18px; padding: 20px; text-align: center; background: radial-gradient(ellipse at 50% 49%,var(--scene),#10141540 83%); }
+.system-art img { width: clamp(100px,19vw,210px); object-fit: contain; filter: drop-shadow(0 13px 15px #0009); }
+.system-art strong, .system-art span { display: block; }
+.system-art strong { font-size: clamp(1.25rem,3.8vw,2.4rem); }
+.system-art span { color: var(--accent); font: .78rem/1.45 var(--mono); margin-top: 5px; }
+.system-page .screen-frame { border-color: var(--edge); background: var(--scene); box-shadow: 16px 21px 0 -12px color-mix(in srgb,var(--edge) 55%,#111); }
+.system-details { border-block: 1px solid var(--line); }
+.system-details .feature-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.system-details .computer { --card-accent: var(--accent); background: color-mix(in srgb,var(--scene) 44%,var(--base)); }
+.system-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 20px; }
+@media (max-width: 780px) { .system-hero { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .system-details .feature-grid { grid-template-columns: 1fr; } }
+.theme-md { --desktop-art: url(emerald-coast.webp); }
+.theme-nes { --desktop-art: url(pixel-meadow.webp); }
+.theme-snes { --desktop-art: url(starlight-arcade.webp); }
+.theme-md .system-art-inner, .theme-nes .system-art-inner, .theme-snes .system-art-inner {
+  background-image: linear-gradient(180deg,#0d15164d,#07110ed6),var(--desktop-art);
+  background-size: cover;
+  background-position: center;
+}

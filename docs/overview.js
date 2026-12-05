@@ -43,3 +43,22 @@ for (const gallery of document.querySelectorAll('[data-theme-gallery]')) {
   gallery.classList.add('ready');
   tablist.hidden = false;
 }
+
+for (const comparison of document.querySelectorAll('[data-comparison]')) {
+  const controls = comparison.querySelector('.compare-labels');
+  const buttons = [...controls.querySelectorAll('[data-picture]')];
+  const panels = [...comparison.querySelectorAll('[data-picture-panel]')];
+
+  function selectPicture(picture) {
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.picture === picture));
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.picturePanel !== picture;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => selectPicture(button.dataset.picture));
+  }
+  selectPicture(buttons.find(button => button.getAttribute('aria-pressed') === 'true').dataset.picture);
+  controls.hidden = false;
+}
