@@ -9,8 +9,6 @@
   background: var(--base);
 }
 .ks3-page .topbar { background: #08090a; }
-.ks3-page .brand-mark { border: 0; background: var(--spectrum); clip-path: polygon(27% 0, 100% 0, 73% 100%, 0 100%); }
-.ks3-page .brand-mark i { display: none; }
 .ks3-front { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: #0a0b0d; }
 .ks3-front::after { position: absolute; content: ''; pointer-events: none; width: clamp(75px, 16vw, 250px); height: 110%; right: clamp(20px, 13vw, 220px); bottom: -34%; transform: skew(-29deg); background: var(--spectrum); }
 .ks3-front .ks3-lead { position: relative; z-index: 1; padding-block: clamp(53px, 9vw, 129px); }
