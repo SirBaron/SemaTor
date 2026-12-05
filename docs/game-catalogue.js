@@ -29,6 +29,10 @@ if(typeof document!=='undefined')(() => {
  for(const game of games){const names=game.editions.flatMap(e=>e.options.map(o=>o.name.toUpperCase()));const tags=new Set(game.features);if(names.some(n=>n==='SMOOTH MOTION'))tags.add('motion');if(names.some(n=>/^RENDER RESOLUTION|^ANTI-ALIASING/.test(n)))tags.add('view');if(names.some(n=>/^DRAW DISTANCE/.test(n)))tags.add('distance');if(names.some(n=>/^(MOUSE SENSITIVITY|INVERT Y|KEYBOARD MODE|DIRECT POINT|DIRECT PADDLE|LIGHT GUN)/.test(n)))tags.add('controls');game.features=[...tags];}
  const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
  let state=Catalogue.readState(location.search,defaultSystem),returnFocus=null,activeGame='';
+ const filterPanel=$('catalogue-filter-panel'), narrowFilters=matchMedia('(max-width: 740px)');
+ function openFiltersForViewport(){filterPanel.open=!narrowFilters.matches||state.features.length>0||state.scope==='all';}
+ narrowFilters.addEventListener('change',openFiltersForViewport);
+ openFiltersForViewport();
  const {machineNames}=Catalogue;
  const systems=[...document.querySelectorAll('[data-system]')];
  const dialog=$('game-detail'),results=$('catalogue-results'),features=[...document.querySelectorAll('[data-feature]')];
@@ -39,6 +43,9 @@ if(typeof document!=='undefined')(() => {
  }
  function badge(f){return el('span',Catalogue.labels[f],'feature-pill '+f);}
  function sync(){
+  const selected=state.features.length, scopeChanged=state.scope==='all', activeFilters=$('catalogue-active-filters');
+  activeFilters.hidden=!selected&&!scopeChanged;
+  activeFilters.textContent=selected ? selected+' selected'+(scopeChanged?' · all profiles':'') : 'All profiles';
   $('catalogue-system').value=state.system;
   $('catalogue-search').value=state.q;$('catalogue-scope').value=state.scope;$('catalogue-sort').value=state.sort;$('catalogue-size').value=String(state.size);
   for(const b of systems){b.setAttribute('aria-pressed',String(state.system===b.dataset.system));const count=games.filter(g=>(b.dataset.system==='all'||g.system===b.dataset.system)&&(state.scope==='all'||g.enhanced)).length;b.querySelector('b').textContent=count||'';}
@@ -127,7 +134,7 @@ if(typeof document!=='undefined')(() => {
  $('page-prev').addEventListener('click',()=>pageChanged(state.page-1));$('page-next').addEventListener('click',()=>pageChanged(state.page+1));$('catalogue-page').addEventListener('change',e=>pageChanged(Number(e.target.value)));
  $('detail-close').addEventListener('click',closeDetail);dialog.addEventListener('cancel',e=>{e.preventDefault();closeDetail();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDetail();}});
  $('detail-share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(new URL(stateURL('#games'),location.href).href);$('detail-status').textContent='Link copied';}catch{$('detail-status').textContent='Copy this page’s address to share this game.';}});
- window.addEventListener('popstate',()=>{state=Catalogue.readState(location.search,defaultSystem);render(false);});
+ window.addEventListener('popstate',()=>{state=Catalogue.readState(location.search,defaultSystem);openFiltersForViewport();render(false);});
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!dialog.open&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();$('catalogue-search').focus();}});
  for(const b of document.querySelectorAll('[data-layout]'))b.addEventListener('click',()=>{results.classList.toggle('compact',b.dataset.layout==='compact');for(const sibling of document.querySelectorAll('[data-layout]'))sibling.setAttribute('aria-pressed',String(sibling===b));});
  $('enhanced-total').textContent=games.filter(g=>g.enhanced).length+' enhanced games';render();

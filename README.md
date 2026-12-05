@@ -95,9 +95,11 @@ SemaOS also has creative tools: SemaPaint, SemaSynth, Maker and a 68000 Program 
 | Platform | Release attachment | Start here |
 | --- | --- | --- |
 | Linux x86-64 | `SemaTor-1_1_633-linux-public-preview.zip` | Extract, open a terminal in that folder and run `sh install.sh`. The default installation is `~/Games/SemaTor`. |
-| Linux ARM64 | `SemaTor-1_1_633-linux-aarch64-public-preview.zip` | Extract and run `sh install.sh`; Python 3 is required. |
+| Linux ARM64 desktop | `SemaTor-1_1_633-linux-aarch64-public-preview.zip` | Extract and run `sh install.sh`; Python 3 is required. |
 | Windows x64 | `SemaTor-1_1_633-windows-public-preview.zip` | Extract the whole ZIP to a writable folder, then run `SemaTor.exe`. Keep `SDL3.dll` beside it. |
 | Android ARM64 | `SemaTor-1_1_633-android-arm64.apk` | Open the APK on your device to install the public preview. |
+
+**AYN Thor running SemaOS:** use the built-in updater for routine releases. A fresh SemaOS install requires a separate Thor OS image.
 
 SemaTor carries its own SDL3. On Linux you only need Python 3 for the installer. Put your own games in **Atari ST**, **Mega Drive**, **Amiga** and the other system folders beside SemaTor, or add folders from SemaOS. On first launch, 1.1.633 moves legacy default game folders to the new system names. Keep your **Games**, **Media**, **User** and **Add-ons** folders when updating.
 

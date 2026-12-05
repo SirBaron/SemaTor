@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101513">
+  <meta name="theme-color" content="#170d2a">
   <meta name="description" content="Search shipped SemaTor game profiles by title, media name, system and enhancement.">
   <title>SemaTor | Enhanced games catalogue</title>
   <link rel="icon" href="../readme/logo.png">
@@ -12,7 +12,7 @@
   <script src="../game-catalogue-data.js" defer></script>
   <script src="../game-catalogue.js" defer></script>
 </head>
-<body>
+<body class="catalogue-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar"><div class="page topbar-inner">
     <a class="brand" href="../index.html"><img class="brand-wordmark" src="../overview/semator-wordmark.png" width="2156" height="657" alt="SemaTor"></a>
@@ -20,26 +20,32 @@
     <div class="topbar-actions"><a class="top-discord" href="https://discord.gg/DdHfSGrdFc" aria-label="Join the SemaTor Discord">Discord</a><a class="top-kofi" href="https://ko-fi.com/sirbaron" aria-label="Support SemaTor on Ko-fi">Ko-fi</a><a class="top-download" href="../index.html#download">Download <span aria-hidden="true">↓</span></a></div>
   </div></header>
   <main id="main">
-    <section class="page interior-intro" aria-labelledby="page-title">
-      <p class="machine-label"><span></span> SemaTor game library</p><h1 id="page-title">Enhanced games</h1><p>Find the profile for your Atari ST disk or another supported system. Choose a system and combine feature filters, then open a title to see its editions, recorded media names and game options.</p>
-
+    <section class="catalogue-masthead" id="games" aria-labelledby="page-title">
+      <div class="page catalogue-lead">
+        <div><h1 id="page-title">Enhanced games</h1><p>Find the SemaTor profile for your disk or cartridge and see what it can do.</p></div>
+        <div class="search-bar">
+          <label for="catalogue-search">Search by title or media filename</label>
+          <div class="search-field"><span aria-hidden="true">⌕</span><input id="catalogue-search" type="search" placeholder="e.g. Turrican or Xenon 2" autocomplete="off" aria-controls="catalogue-results"><kbd aria-hidden="true">/</kbd></div>
+          <p id="enhanced-total"></p>
+        </div>
+      </div>
     </section>
-    <div class="theme-section" id="games">
-      <section class="section page" id="browse-games" aria-labelledby="catalogue-title">
-        <div class="section-intro"><div><p class="machine-label"><span></span> Profiles by system</p><h2 id="catalogue-title">Enhanced games.</h2></div><p>Search by game or publisher, choose a system, or combine filters for Widescreen, Smooth Motion and more. <strong id="enhanced-total"></strong></p></div>
-        <div class="catalogue-browser" aria-label="Game directory">
+    <section class="page catalogue-directory" id="browse-games" aria-label="Game directory">
+      <div class="catalogue-browser">
+        <aside class="catalogue-sidebar" aria-label="Catalogue filters">
           <div class="system-filter"><p class="filter-label">System</p><div class="system-buttons" role="group" aria-label="Game system"><button type="button" data-system="st" aria-pressed="true">Atari ST <b></b></button><button type="button" data-system="amiga" aria-pressed="false">Amiga <b></b></button><button type="button" data-system="spectrum" aria-pressed="false">ZX Spectrum <b></b></button><button type="button" data-system="c64" aria-pressed="false">Commodore 64 <b></b></button><button type="button" data-system="cpc" aria-pressed="false">Amstrad CPC <b></b></button><button type="button" data-system="md" aria-pressed="false">Mega Drive <b></b></button><button type="button" data-system="sms" aria-pressed="false">Master System <b></b></button><button type="button" data-system="gg" aria-pressed="false">Game Gear <b></b></button><button type="button" data-system="sg" aria-pressed="false">SG-1000 <b></b></button><button type="button" data-system="nes" aria-pressed="false">NES <b></b></button><button type="button" data-system="snes" aria-pressed="false">SNES <b></b></button><button type="button" data-system="ps1" aria-pressed="false">PlayStation <b></b></button><button type="button" data-system="all" aria-pressed="false">All systems <b></b></button></div><label class="system-picker" for="catalogue-system">System <select id="catalogue-system"><option value="st">Atari ST</option><option value="amiga">Amiga</option><option value="spectrum">ZX Spectrum</option><option value="c64">Commodore 64</option><option value="cpc">Amstrad CPC</option><option value="md">Mega Drive</option><option value="sms">Master System</option><option value="gg">Game Gear</option><option value="sg">SG-1000</option><option value="nes">NES</option><option value="snes">SNES</option><option value="ps1">PlayStation</option><option value="all">All systems</option></select></label></div>
-          <div class="search-bar"><label for="catalogue-search">Search the collection</label><div class="search-field"><span aria-hidden="true">⌕</span><input id="catalogue-search" type="search" placeholder="Game, publisher or feature…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div></div>
-          <div class="filter-bar"><div><span class="filter-label">Enhancements</span><div class="catalogue-filters" role="group" aria-label="Required features — matches all selected"><button type="button" data-feature="wide" aria-pressed="false">Widescreen <span></span></button><button type="button" data-feature="motion" aria-pressed="false">Smooth Motion <span></span></button><button type="button" data-feature="sound" aria-pressed="false">Sound <span></span></button><button type="button" data-feature="view" aria-pressed="false">Sharper 3D <span></span></button><button type="button" data-feature="distance" aria-pressed="false">Draw distance <span></span></button><button type="button" data-feature="cheats" aria-pressed="false">Cheats <span></span></button><button type="button" data-feature="controls" aria-pressed="false">Controls <span></span></button></div><p class="filter-hint">Choose any combination. Results match every selected feature.</p></div><label class="scope-label">Browse<select id="catalogue-scope"><option value="enhanced">Enhanced games</option><option value="all">All profiled games</option></select></label></div>
+          <details class="catalogue-filter-panel" id="catalogue-filter-panel" open><summary>Enhancements and scope <span id="catalogue-active-filters" hidden></span></summary><div class="filter-bar"><div><div class="catalogue-filters" role="group" aria-label="Required features — matches all selected"><button type="button" data-feature="wide" aria-pressed="false">Widescreen <span></span></button><button type="button" data-feature="motion" aria-pressed="false">Smooth Motion <span></span></button><button type="button" data-feature="sound" aria-pressed="false">Sound <span></span></button><button type="button" data-feature="view" aria-pressed="false">Sharper 3D <span></span></button><button type="button" data-feature="distance" aria-pressed="false">Draw distance <span></span></button><button type="button" data-feature="cheats" aria-pressed="false">Cheats <span></span></button><button type="button" data-feature="controls" aria-pressed="false">Controls <span></span></button></div><p class="filter-hint">Choose any combination. Results match every selected feature.</p></div><label class="scope-label">Browse<select id="catalogue-scope"><option value="enhanced">Enhanced games</option><option value="all">All profiled games</option></select></label></div></details>
+        </aside>
+        <div class="catalogue-list">
           <div class="result-bar"><div class="view-switch" role="group" aria-label="Results layout"><button type="button" data-layout="cards" aria-pressed="true">▦ <span>Cards</span></button><button type="button" data-layout="compact" aria-pressed="false">☰ <span>Compact</span></button></div><p id="catalogue-count" role="status" aria-live="polite"></p><button id="catalogue-reset" type="button" class="text-button">Reset filters</button><label class="sort-label">Sort<select id="catalogue-sort"><option value="az">Title A–Z</option><option value="za">Title Z–A</option><option value="new">Newest game first</option><option value="old">Oldest game first</option></select></label></div>
           <div class="game-table-wrap"><ul class="game-grid" id="catalogue-results" aria-label="Games"></ul></div>
           <div id="catalogue-empty" class="empty-state" hidden><span aria-hidden="true">⌕</span><h2>No games found</h2><p>Try a shorter name, clear a feature filter or choose another system. Some systems use shared options and have no title profiles listed here yet.</p><button type="button" id="empty-reset">Reset filters</button></div>
           <nav class="catalogue-pagination" aria-label="Catalogue pages"><label>Per page<select id="catalogue-size"><option value="12">12 games</option><option value="24">24 games</option><option value="48">48 games</option></select></label><div class="page-controls"><button type="button" id="page-prev" aria-label="Previous page">← <span>Previous</span></button><label class="page-picker">Page <select id="catalogue-page" aria-label="Page number"></select><span id="page-total"></span></label><button type="button" id="page-next" aria-label="Next page"><span>Next</span> →</button></div></nav>
           <p class="directory-note">Badges describe options in at least one listed edition. Open a title for its options and edition notes. Shared settings such as CRT and save states are available independently of title profiles.</p>
         </div>
-        <noscript><p class="catalogue-warning">Enable JavaScript to search and filter the shipped profiles. Read the <a href="profiles.html">game guides and profile notes</a> for individual titles.</p></noscript>
-      </section>
-    </div>
+      </div>
+      <noscript><p class="catalogue-warning">Enable JavaScript to search and filter the shipped profiles. Read the <a href="profiles.html">game guides and profile notes</a> for individual titles.</p></noscript>
+    </section>
 
     <section class="section page showcase" aria-labelledby="how-title"><div class="showcase-copy"><p class="machine-label"><span></span> Edition matching</p><h2 id="how-title">Find the right edition.</h2><p>Disks with the same game title can contain different program revisions. Check the names and edition notes under the individual profile, then open F12 in SemaTor to see the options available for the game you loaded.</p></div><div class="computer computer-st"><h3>Looking for a walkthrough?</h3><p>Individual guides cover controls and behaviour for selected Atari ST games.</p><a class="text-link" href="profiles.html">Browse game guides ↗</a></div></section>
   </main>
