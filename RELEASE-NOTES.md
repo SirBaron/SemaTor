@@ -1,17 +1,10 @@
-# SemaTor 1.1.634
+# SemaTor 1.1.635
 
-## Atari ST and SemaOS
+## Android Library and 4:3 fixes
 
-- **Floppy drives.** Drag a Library disk or desktop game shortcut onto **A:** or **B:**, then open the drive to browse it. Selecting or playing another game keeps the workspace disk in place. Archived disks reopen under their original filenames.
-- **Damaged copies.** The Games grid hides a damaged duplicate when a compatible playable copy is visible. The Damaged filter can still find it.
-- **Amstrad CPC Library.** SemaTor recognizes disks and binaries in the installed **Amstrad CPC** game folder, including compatible media in ZIP archives. Rescan to correct older entries classified as ZX Spectrum.
-- **Wi-Fi Transfer.** The system filter includes ZX Spectrum, Commodore 64 and Amstrad CPC.
+- **Android game folders.** Startup recreates missing folders for all 12 systems. Copied and linked games appear in the correct system Library, and the sidebar counts match the game list.
+- **PlayStation discs.** Link an SD-card folder to play discs in place, or copy supported images, playlists and their companion files into PlayStation.
+- **4:3 Library.** The Library fills the usable screen, with menu controls inside the safe area and the regular theme behind it.
+- **Android updates.** The GitHub updater finds public APKs by release version and verifies the APK's package, signing certificate and version code before installing.
 
-## Picture and AYN Thor
-
-- **Frame Generation.** The Vulkan presenter uses scheduled display slots to place generated images between completed game frames. Amstrad CPC now offers Frame Generation in the shared menu.
-- **Thor HDR brightness.** Games share the upper desktop's HDR white level when the screen is in HDR. This also applies to Sharp pixels and Simple filters with Auto HDR off.
-- **Thor controls.** The Performance tab shows load and clocks per CPU. Game Tools offers quick access to power and fan profiles.
-- **Updating Thor.** Existing SemaOS Thor installations receive this version through the normal Linux ARM64 updater.
-
-The SemaTor site has a refreshed Atari ST and STE showcase, system pages and an updated Enhanced Games catalogue.
+If you're on the GitHub APK from 1.1.634, download 1.1.635 and install it over the existing app. Subsequent public releases can be found through **App updates**.

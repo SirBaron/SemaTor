@@ -116,6 +116,8 @@ h2 { font-size: clamp(2.4rem,5vw,4.7rem); line-height: 1.03; font-weight: 770; l
 .download-grid a span, .download-meta { color: var(--muted); font-size: .79rem; }
 .download-grid i { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: var(--lime); font: 1.4rem var(--mono); }
 .download-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 22px; align-items: center; }
+.android-update-note { margin: 18px 0 0; padding: 13px 16px; border-left: 3px solid var(--lime); background: rgba(255,255,255,.035); color: var(--muted); line-height: 1.55; }
+.android-update-note strong { color: var(--text); }
 .bottom-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 30px; padding-block: 30px; }
 .bottom-bar nav { justify-content: flex-start; }
 .bottom-bar > p { color: var(--muted); font-size: .73rem; }
