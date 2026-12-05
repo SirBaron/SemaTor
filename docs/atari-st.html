@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101513">
+  <meta name="theme-color" content="#10251c">
   <meta name="description" content="Explore Atari ST and STE widescreen, Smooth Motion, 3D upgrades, CRT and profile support.">
-  <title>SemaTor | Atari ST enhancements</title>
+  <title>SemaTor | Atari ST &amp; STE enhancements</title>
   <link rel="icon" href="readme/logo.png">
   <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="atari-gem.css">
   <script src="overview.js" defer></script>
 </head>
-<body>
+<body class="gem-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar"><div class="page topbar-inner">
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SemaTor</a>
@@ -18,12 +19,19 @@
     <div class="topbar-actions"><a class="top-discord" href="https://discord.gg/DdHfSGrdFc" aria-label="Join the SemaTor Discord">Discord</a><a class="top-download" href="index.html#download">Download <span aria-hidden="true">↓</span></a></div>
   </div></header>
   <main id="main">
-    <section class="page interior-intro" id="play" aria-labelledby="page-title">
-      <p class="machine-label"><span></span> Atari ST &amp; STE</p><h1 id="page-title">See what the ST can do.</h1><p>Open your own disks in SemaTor, then choose the enhancements available for each game. Try real widescreen, smoother motion, higher-resolution geometry and CRT looks from the same Atari ST setup.</p>
-      <div class="actions"><a class="button primary" href="#wide">See widescreen <span aria-hidden="true">↓</span></a><a class="button secondary" href="games/index.html?system=st">Find your game <span aria-hidden="true">↗</span></a></div>
+    <section class="page hero gem-hero" id="play" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="machine-label"><span></span> SemaTor for Atari</p><h1 id="page-title">Atari ST &amp; STE</h1>
+        <p class="hero-description">Open your ST and STE disks in SemaTor’s GEM desktop. Try widescreen, smoother motion, sharper 3D and CRT looks in supported editions.</p>
+        <div class="actions"><a class="button primary" href="#wide">See widescreen <span aria-hidden="true">↓</span></a><a class="button secondary" href="games/index.html?system=st">Find your game <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="hero-screen">
+        <div class="screen-frame gem-window"><div class="screen-title">GEM Desktop</div><img src="overview/st-library.webp" width="1600" height="900" alt="The Atari ST and STE library in the SemaTor GEM desktop"></div>
+        <figcaption>SemaTor’s GEM desktop <a href="themes.html#theme-gem">Browse desktop looks <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
     </section>
-    <nav class="feature-nav page" aria-label="Atari ST enhancements">
-      <a href="#wide">Widescreen</a><a href="#motion">Smooth Motion</a><a href="#3d">Sharper 3D</a><a href="#engine">SemaEngine</a><a href="#extras">Controls and audio</a><a href="games/index.html?system=st">Enhanced games</a>
+    <nav class="feature-nav page" aria-label="Atari ST &amp; STE enhancements">
+      <a href="#wide">Widescreen</a><a href="#motion">Smooth Motion</a><a href="#3d">Sharper 3D</a><a href="#engine">SemaEngine</a><a href="#extras">Controls and audio</a><a href="#ste">STE support</a><a href="games/index.html?system=st">Enhanced games</a>
     </nav>
     <div class="showcase-band" id="wide">
       <section class="section page showcase" aria-labelledby="wide-title">
@@ -84,6 +92,14 @@
       </div>
     </section>
 
+    <section class="section page" id="ste" aria-labelledby="ste-title">
+      <div class="section-intro"><div><p class="machine-label"><span></span> Atari hardware</p><h2 id="ste-title">The STE is here, too.</h2></div><p>Software that uses the enhanced Atari hardware can use the STE palette, fine scrolling and stereo DMA sample playback. The desktop library brings your ST and STE disks together.</p></div>
+      <div class="feature-grid">
+        <article class="computer computer-cpc"><h3>Expanded palette</h3><p>STE software can select from 4,096 colours.</p></article>
+        <article class="computer computer-spectrum"><h3>Hardware scrolling</h3><p>The STE shifter supports fine horizontal scrolling used by games and demos.</p></article>
+        <article class="computer computer-c64"><h3>Stereo sample playback</h3><p>STE programs can play digital samples through the DMA sound hardware.</p></article>
+      </div>
+    </section>
     <section class="section page" id="desktop"><div class="section-intro"><div><p class="machine-label"><span></span> SemaOS on Atari ST</p><h2>Boot, play and build.</h2></div><p>Add your disks in the Games window. Open F11 to swap disks or resume a save, and F12 to set up the game. SemaOS also includes a disk workshop, pixel-art tools and a 68000 Program Lab.</p></div><a class="text-link" href="themes.html#theme-gem">See the GEM desktop ↗</a></section>
     <section class="page workbench" id="games"><article><h2>Check your disk edition.</h2><p>Open the Enhanced Games catalogue to see which settings and disk names are recorded for each Atari ST profile.</p><a class="text-link" href="games/index.html?system=st">Browse Atari ST profiles ↗</a></article><article><h2>Make an ST disk.</h2><p>Build and playtest your project with Maker and the built-in Creator tools.</p><a class="text-link" href="creator.html">Read the Creator guide ↗</a></article></section>
   </main>

@@ -8,6 +8,7 @@
   <title>SemaTor | Supported systems</title>
   <link rel="icon" href="../readme/logo.png">
   <link rel="stylesheet" href="../overview.css">
+  <link rel="stylesheet" href="system-themes.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -21,24 +22,56 @@
       <p class="machine-label"><span></span> SemaOS libraries</p><h1 id="page-title">Twelve systems.</h1><p>Start with Atari ST and STE, then open Amiga, ZX Spectrum, Commodore 64 or Amstrad CPC from the same launcher. Each supported system has a library page with its media formats and options.</p>
 
     </section>
-    <section class="section page" id="systems" aria-labelledby="computers-title">
-      <div class="section-intro">
-        <div><p class="machine-label"><span></span> System libraries</p><h2 id="computers-title">Every system has a home.</h2></div>
-        <p>Open the system switcher from the launcher. Each computer has its own library, with familiar controls for starting a game, changing media and continuing a saved session.</p>
-      </div>
+    <section class="page systems-directory" id="systems" aria-label="System libraries">
       <div class="systems-grid systems-page-links">
-        <a class="computer computer-st" href="atari-st.html"><span class="computer-name">SemaTor</span><h3>Atari ST &amp; STE</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-amiga" href="amiga.html"><span class="computer-name">SemaBench</span><h3>Amiga</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-spectrum" href="zx-spectrum.html"><span class="computer-name">SemaSpec</span><h3>ZX Spectrum</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-c64" href="commodore-64.html"><span class="computer-name">SemaByte 64</span><h3>Commodore 64</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-cpc" href="amstrad-cpc.html"><span class="computer-name">SemaStrad</span><h3>Amstrad CPC</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-c64" href="mega-drive.html"><span class="computer-name">SemaDrive</span><h3>Mega Drive</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-spectrum" href="master-system.html"><span class="computer-name">SemaDrive</span><h3>Master System</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-amiga" href="game-gear.html"><span class="computer-name">SemaDrive</span><h3>Game Gear</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-cpc" href="sg-1000.html"><span class="computer-name">SemaDrive</span><h3>SG-1000</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-st" href="nes.html"><span class="computer-name">SemaCom</span><h3>NES</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-c64" href="snes.html"><span class="computer-name">SemaSuper</span><h3>SNES</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
-        <a class="computer computer-cpc" href="playstation.html"><span class="computer-name">SemaPlay</span><h3>PlayStation</h3><span class="system-link-arrow" aria-hidden="true">↗</span></a>
+        <a class="computer system-tile theme-st" href="atari-st.html">
+          <div class="system-preview"><img src="../overview/st-library.webp" width="1600" height="900" alt="SemaTor GEM desktop in SemaTor" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaTor</span><h3>Atari ST &amp; STE</h3><span class="system-tile-caption">SemaTor GEM desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-amiga" href="amiga.html">
+          <div class="system-preview"><img src="../overview/amiga.webp" width="1600" height="900" alt="Moonlit Workbench desktop in SemaBench" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaBench</span><h3>Amiga</h3><span class="system-tile-caption">Moonlit Workbench desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-spectrum" href="zx-spectrum.html">
+          <div class="system-preview"><img src="../overview/zx-spectrum-desktop.webp" width="1391" height="782" alt="Rainbow Loader desktop in SemaSpec" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaSpec</span><h3>ZX Spectrum</h3><span class="system-tile-caption">Rainbow Loader desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-c64" href="commodore-64.html">
+          <div class="system-preview"><img src="../overview/commodore-64-desktop.webp" width="1391" height="782" alt="Moonlit Harbour desktop in SemaByte 64" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaByte 64</span><h3>Commodore 64</h3><span class="system-tile-caption">Moonlit Harbour desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-cpc" href="amstrad-cpc.html">
+          <div class="system-preview"><img src="../overview/amstrad-cpc-desktop.webp" width="1391" height="782" alt="Colour Stripes desktop in SemaStrad" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaStrad</span><h3>Amstrad CPC 6128</h3><span class="system-tile-caption">Colour Stripes desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-md" href="mega-drive.html">
+          <div class="system-preview"><img src="previews/mega-drive.webp" width="1600" height="900" alt="Emerald Coast desktop in SemaDrive" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaDrive</span><h3>Mega Drive / Genesis</h3><span class="system-tile-caption">Emerald Coast desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-sms" href="master-system.html">
+          <div class="system-preview"><img src="previews/master-system.webp" width="1600" height="900" alt="SemaSystem desktop in SemaSystem" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaSystem</span><h3>Master System</h3><span class="system-tile-caption">SemaSystem desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-gg" href="game-gear.html">
+          <div class="system-preview"><img src="previews/game-gear.webp" width="1600" height="900" alt="SemaGear desktop in SemaGear" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaGear</span><h3>Game Gear</h3><span class="system-tile-caption">SemaGear desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-sg" href="sg-1000.html">
+          <div class="system-preview"><img src="previews/master-system.webp" width="1600" height="900" alt="Shared Master System and SG-1000 desktop in SemaSystem" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaSystem</span><h3>SG-1000</h3><span class="system-tile-caption">Shared Master System and SG-1000 desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-nes" href="nes.html">
+          <div class="system-preview"><img src="previews/nes.webp" width="1391" height="782" alt="Pixel Meadow desktop in SemaCom" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaCom</span><h3>NES</h3><span class="system-tile-caption">Pixel Meadow desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-snes" href="snes.html">
+          <div class="system-preview"><img src="previews/snes.webp" width="960" height="720" alt="Star Fox gameplay in SemaSuper" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaSuper</span><h3>SNES</h3><span class="system-tile-caption">Star Fox gameplay</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="computer system-tile theme-ps1" href="playstation.html">
+          <div class="system-preview"><img src="previews/playstation.webp" width="1391" height="782" alt="SemaPlay desktop in SemaPlay" loading="lazy"></div>
+          <div class="system-tile-copy"><span class="computer-name">SemaPlay</span><h3>PlayStation</h3><span class="system-tile-caption">SemaPlay desktop</span><span class="system-link-arrow" aria-hidden="true">↗</span></div>
+        </a>
       </div>
     </section>
 

@@ -1,0 +1,21 @@
+.gem-page {
+  --ink: #f4f3e7;
+  --muted: #c8d3c7;
+  --line: #4a6557;
+  --lime: #c8efb9;
+  --panel: #183229;
+  background: #10251c;
+}
+.gem-page .topbar { background: #10261c; }
+.gem-page .gem-hero { padding-block: clamp(44px, 6vw, 89px); }
+.gem-page .gem-hero h1 { font-size: clamp(3rem, 5.9vw, 6.7rem); }
+.gem-page .gem-window { border: 2px solid #0a160e; box-shadow: 7px 8px #0a1a12; background: #e0e8dd; padding: 0 4px 4px; }
+.gem-page .gem-window .screen-title { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; padding: 7px 6px; color: #1a2e20; border-bottom: 1px solid #26362a; }
+.gem-page .gem-window .screen-title::before, .gem-page .gem-window .screen-title::after { content: ''; height: 9px; background: repeating-linear-gradient(#496252 0 1px, transparent 1px 3px); }
+.gem-page .showcase-band { background: #192f25; }
+.gem-page .feature-nav { background: #dbe5d8; border: 2px solid #203f2e; padding: 10px 12px; }
+.gem-page .feature-nav a { color: #1d3828; font-family: var(--mono); padding: 4px 8px; }
+.gem-page .feature-nav a:hover { background: #1d3828; color: #eef9eb; }
+.gem-page .feature-nav a:focus-visible { outline-color: #203f2e; }
+.gem-page .showcase-frame, .gem-page .compare-frame { border-top: 4px solid #9db8a6; }
+.gem-page .button.primary { background: var(--lime); color: #101f14; }

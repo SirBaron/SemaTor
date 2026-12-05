@@ -14,9 +14,22 @@
   <meta property="og:image:alt" content="The Atari ST library on the SemaOS GEM desktop">
   <link rel="icon" href="readme/logo.png">
   <link rel="stylesheet" href="overview.css">
+  <script src="tos-intro.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <dialog id="tos-intro" aria-labelledby="tos-title">
+    <div class="tos-titlebar" id="tos-title">SEMATOR.PRG</div>
+    <div class="tos-body">
+      <p>Loading SemaTor…</p>
+      <div class="tos-progress" aria-hidden="true"></div>
+      <div class="tos-actions">
+        <button type="button" data-tos-sound>Play disk sound</button>
+        <button type="button" data-tos-skip autofocus>Skip intro</button>
+      </div>
+    </div>
+    <audio preload="none" src="overview/atari-drive.wav"></audio>
+  </dialog>
   <header class="topbar">
     <div class="page topbar-inner">
       <a class="brand" href="index.html" aria-label="SemaTor overview"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SemaTor</a>
@@ -34,7 +47,7 @@
     <section class="hero page" aria-labelledby="hero-title">
       <div class="hero-copy" id="why">
         <p class="machine-label"><span></span> SemaTor for Atari ST &amp; STE</p>
-        <h1 id="hero-title">Atari ST.<span>Back on your desk.</span></h1>
+        <h1 id="hero-title">Atari ST &amp; STE<span>Back on your desk.</span></h1>
         <p class="hero-description">Boot your Atari ST and STE disks from the GEM desktop. Revisit supported games in widescreen, with smoother motion or through a CRT look. Build for the ST with the same desktop tools.</p>
         <div class="actions">
           <a class="button primary" href="#download">Download SemaTor <span aria-hidden="true">↓</span></a>
@@ -122,7 +135,7 @@
   </main>
   <footer class="page bottom-bar">
     <a class="brand" href="index.html" aria-label="SemaTor overview"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SemaTor</a>
-    <nav aria-label="More SemaTor pages"><a href="jukebox.html">Jukebox</a><a href="desktop.html">SemaOS guide</a><a href="creator.html">Creator</a><a href="changelog.html">Release notes</a><a href="privacy.html">Privacy</a><a id="nes-snes" href="changelog.html#release-1-1-620"><span id="semacom">NES and SNES</span></a><a id="semasuper" href="semadrive.html"><span id="semadrive">Sega</span></a><a href="https://github.com/SirBaron/SemaTor/issues">Support</a><a href="https://discord.gg/DdHfSGrdFc">Discord</a><a href="https://ko-fi.com/sirbaron">Support on Ko-fi</a><a href="https://github.com/SirBaron/SemaTor">GitHub</a></nav>
+    <nav aria-label="More SemaTor pages"><a href="jukebox.html">Jukebox</a><a href="desktop.html">SemaOS guide</a><a href="creator.html">Creator</a><a href="changelog.html">Release notes</a><a href="privacy.html">Privacy</a><a id="nes-snes" href="changelog.html#release-1-1-620"><span id="semacom">NES and SNES</span></a><a id="semasuper" href="systems/mega-drive.html"><span id="semadrive">Sega</span></a><a href="https://github.com/SirBaron/SemaTor/issues">Support</a><a href="https://discord.gg/DdHfSGrdFc">Discord</a><a href="https://ko-fi.com/sirbaron">Support on Ko-fi</a><a href="https://github.com/SirBaron/SemaTor">GitHub</a></nav>
     <p>Created by David Baron with AI assistance.</p>
   </footer>
 </body>

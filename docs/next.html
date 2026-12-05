@@ -28,7 +28,7 @@
       <div class="actions"><a class="button primary" href="#cores">Choose a core <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/SirBaron/SemaTor/releases/tag/ks3-v1.0.15">Core set 1.0.15 release notes <span aria-hidden="true">↗</span></a></div>
     </section>
     </div>
-    <nav class="page feature-nav" aria-label="KS3 guide"><a href="#cores">Download cores</a><a href="#install">Installation</a><a href="#recovery">Video recovery</a></nav>
+    <nav class="page feature-nav" aria-label="KS3 guide"><a href="#cores">Download cores</a><a href="#install">Installation</a><a href="#controls">Buttons &amp; controls</a><a href="#recovery">Video recovery</a></nav>
     <section class="ks3-cores page" id="cores" aria-labelledby="cores-title">
       <div class="section-intro">
         <div><p class="machine-label"><span></span> Core set 1.0.15</p><h2 id="cores-title">Download a core.</h2></div>
@@ -56,14 +56,44 @@
     <section class="section page ks3-guide" id="install" aria-labelledby="install-title">
       <div class="section-intro"><div><p class="machine-label"><span></span> Installation</p><h2 id="install-title">Set up your card.</h2></div><p>Use the <code>INSTALL.txt</code> shipped in your ZIP for the exact files and destinations. Back up your cards first and keep your own games and saves.</p></div>
       <ol class="install-list">
-        <li><strong>Open the downloaded ZIP.</strong> Follow the layout in the included <code>SD-CARD</code> folder. Copy the core and its matching files together.</li>
+        <li><strong>Open the downloaded ZIP.</strong> Follow its card layout. SemaCore and SemaGear use <code>SD-CARD</code>. SemaDrive provides <code>INTERNAL-CARD</code> and <code>EXTERNAL-CARD</code> layouts.</li>
         <li><strong>Merge the supplied folders.</strong> SemaCore needs all five firmware banks and its modules. Follow SemaDrive’s instructions for copying the menu files to both destinations.</li>
         <li><strong>Install from the Next core menu.</strong> Hold <kbd>C</kbd> at power-on and choose a free slot or the existing slot for the core you are updating. Install the supplied <code>core3.bit</code>.</li>
       </ol>
     </section>
+    <section class="section page ks3-guide" id="controls" aria-labelledby="controls-title">
+      <div class="section-intro"><div><p class="machine-label"><span></span> Buttons &amp; controls</p><h2 id="controls-title">Find your way back.</h2></div><p>Use the Spectrum Next’s physical <kbd>NMI</kbd> and <kbd>DRIVE</kbd> buttons during play. The <kbd>DRIVE</kbd> button does something different in the Atari and cartridge cores.</p></div>
+      <div class="ks3-control-grid">
+        <article class="ks3-control-card">
+          <h3>SemaCore Light</h3>
+          <dl>
+            <dt>Open the in-game menu</dt><dd>Press <kbd>NMI</kbd>.</dd>
+            <dt>Change disks</dt><dd>Press <kbd>DRIVE</kbd> for the current game’s disk group.</dd>
+            <dt>Use the Atari mouse from the keyboard</dt><dd>Hold <kbd>EXTEND</kbd> with the cursor keys to move. Press <kbd>I</kbd> to click.</dd>
+            <dt>When a game stops</dt><dd>Use <kbd>A</kbd> or <kbd>Enter</kbd> to retry. Use <kbd>B</kbd> or <kbd>Break</kbd> to return to the library.</dd>
+          </dl>
+        </article>
+        <article class="ks3-control-card">
+          <h3>SemaDrive Light</h3>
+          <dl>
+            <dt>Open or close the in-game menu</dt><dd>Press <kbd>NMI</kbd> or <kbd>Space</kbd>. On a six-button pad hold <kbd>Mode</kbd> for half a second or press <kbd>Mode</kbd> + <kbd>Start</kbd>. On a three-button pad hold <kbd>Start</kbd> for a second or press <kbd>Start</kbd> + <kbd>A</kbd>.</dd>
+            <dt>Quick save or load</dt><dd>Tap <kbd>DRIVE</kbd> to save to the last selected slot. Hold it for a second to load that slot.</dd>
+            <dt>Browse the library</dt><dd>Use Up or Down to select. <kbd>A</kbd> or <kbd>Z</kbd> launches. <kbd>Start</kbd> or <kbd>Enter</kbd> opens Library. <kbd>B</kbd> or <kbd>X</kbd> rescans or switches cards.</dd>
+          </dl>
+        </article>
+        <article class="ks3-control-card">
+          <h3>SemaGear</h3>
+          <dl>
+            <dt>Open or close the in-game menu</dt><dd>Press <kbd>NMI</kbd> or <kbd>Space</kbd>. Compatible six-button pads use hold <kbd>Mode</kbd> or <kbd>Mode</kbd> + <kbd>Start</kbd>. Three-button pads use hold <kbd>Start</kbd> or <kbd>Start</kbd> + <kbd>A</kbd>.</dd>
+            <dt>Quick save or load</dt><dd>Tap <kbd>DRIVE</kbd> to save to the last selected slot. Hold it for a second to load that slot.</dd>
+            <dt>Resume or return to the library</dt><dd>Press <kbd>NMI</kbd> again to resume, or use the in-game menu to return to the game list.</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
     <div class="workbench page">
       <article id="widescreen"><h2>Widescreen on SemaDrive.</h2><p>For supported editions, look in the Enhanced library and open the game’s widescreen options. The available widths depend on the cartridge edition.</p></article>
-      <article id="recovery"><h2>If the picture goes blank.</h2><p>Use the recovery instructions in your core’s <code>INSTALL.txt</code>. If the core asks for <kbd>Start</kbd> + <kbd>B</kbd>, press both on the same compatible Mega Drive pad.</p></article>
+      <article id="recovery"><h2>If the picture goes blank.</h2><p>For SemaCore, hold <kbd>R</kbd> at power-on to return from 15 kHz to standard video. For SemaDrive and SemaGear, hold <kbd>B</kbd> on a compatible Mega Drive pad while the core starts to use safe 480p HDMI and 31 kHz VGA for that boot.</p></article>
     </div>
   </main>
   <footer class="page bottom-bar">

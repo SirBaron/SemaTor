@@ -37,7 +37,7 @@ Super Mario World, Super Mario All-Stars, Super Mario Kart and Yoshi’s Island 
 | ![Atari ST desktop](./home-atari-st.png) | ![Mega Drive desktop](./home-mega-drive.png) | ![Amiga desktop](./home-amiga.png) |
 | The original. No TOS ROM needed. | Cartridges, with a coast or night scene. | An Amiga 500 with our own Kickstart replacement. Experimental: many games run, many do not yet. |
 
-[More about SemaDrive](https://sirbaron.github.io/SemaTor/semadrive.html) · [More about SemaBench](https://sirbaron.github.io/SemaTor/amiga.html)
+[More about SemaDrive](https://sirbaron.github.io/SemaTor/systems/mega-drive.html) · [More about SemaBench](https://sirbaron.github.io/SemaTor/systems/amiga.html)
 
 ## Enhanced games
 

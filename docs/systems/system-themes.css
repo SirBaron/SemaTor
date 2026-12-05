@@ -17,12 +17,6 @@
 .system-media div { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 6px; }
 .system-media dt { color: var(--accent); font: 660 .75rem/1.5 var(--mono); align-self: center; }
 .system-media dd { margin: 0; }
-.system-art { --scan: repeating-linear-gradient(180deg,#00000000 0 4px,#00000020 4px 5px); min-width: 0; padding: 14px; border: 1px solid var(--edge); background: var(--scan),linear-gradient(158deg,var(--scene),#101415); box-shadow: 16px 21px 0 -12px color-mix(in srgb,var(--edge) 55%,#111); }
-.system-art-inner { min-height: clamp(210px,33vw,390px); border: 1px solid var(--edge); display: grid; place-items: center; align-content: center; gap: 18px; padding: 20px; text-align: center; background: radial-gradient(ellipse at 50% 49%,var(--scene),#10141540 83%); }
-.system-art img { width: clamp(100px,19vw,210px); object-fit: contain; filter: drop-shadow(0 13px 15px #0009); }
-.system-art strong, .system-art span { display: block; }
-.system-art strong { font-size: clamp(1.25rem,3.8vw,2.4rem); }
-.system-art span { color: var(--accent); font: .78rem/1.45 var(--mono); margin-top: 5px; }
 .system-page .screen-frame { border-color: var(--edge); background: var(--scene); box-shadow: 16px 21px 0 -12px color-mix(in srgb,var(--edge) 55%,#111); }
 .system-details { border-block: 1px solid var(--line); }
 .system-details .feature-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
@@ -30,11 +24,13 @@
 .system-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 20px; }
 @media (max-width: 780px) { .system-hero { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .system-details .feature-grid { grid-template-columns: 1fr; } }
-.theme-md { --desktop-art: url(emerald-coast.webp); }
-.theme-nes { --desktop-art: url(pixel-meadow.webp); }
-.theme-snes { --desktop-art: url(starlight-arcade.webp); }
-.theme-md .system-art-inner, .theme-nes .system-art-inner, .theme-snes .system-art-inner {
-  background-image: linear-gradient(180deg,#0d15164d,#07110ed6),var(--desktop-art);
-  background-size: cover;
-  background-position: center;
-}
+.system-screen-caption { padding: 8px 2px 2px; color: var(--muted); font: .76rem/1.5 var(--mono); }
+.system-details #guide-title { margin-bottom: 22px; }
+.system-details .computer[id] { scroll-margin-top: 20px; }
+
+.system-tile { --card-accent: var(--accent,#d3f980); }
+.system-tile.theme-st { --accent: #d3f980; }
+.system-tile .system-preview { background: var(--scene,#1d4737); }
+
+.systems-directory { padding-bottom: clamp(52px,8vw,95px); }
+.system-details .live-grid { padding: 0; }

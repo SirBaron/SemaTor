@@ -231,3 +231,25 @@ code { font: .9em var(--mono); overflow-wrap: anywhere; }
   .topbar-actions { gap: 6px; }
   .topbar-actions a { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 9px; font-size: .78rem; }
 }
+
+#tos-intro { width: min(94%, 480px); max-width: none; padding: 0; overflow: hidden; color: #141d15; border: 2px solid #111915; background: #e8eee1; box-shadow: 7px 8px #081b14; }
+#tos-intro::backdrop { background: #17593f; }
+.tos-titlebar { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .6em; background: #eef4e8; border-bottom: 2px solid #252b24; padding: 9px 13px; font: 750 .96rem var(--mono); }
+.tos-titlebar::before, .tos-titlebar::after { content: ''; height: .7em; background: repeating-linear-gradient(#464d44 0 1px, transparent 1px 3px); }
+.tos-body { padding: clamp(17px, 5vw, 29px); }
+.tos-body p { font: 550 .87rem/1.5 var(--mono); }
+.tos-progress { height: 12px; margin-block: 15px 19px; border: 1px solid #202f22; background: #d3ddd0; }
+.tos-progress::after { display: block; content: ''; height: 100%; background: #2a7155; transform-origin: left; animation: tos-load 2800ms linear both; }
+@keyframes tos-load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.tos-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.tos-actions button { padding: 9px 13px; font: 700 .83rem var(--mono); color: #17241a; background: #f3f6ed; border: 1px solid #273c2c; border-radius: 0; cursor: pointer; }
+.tos-actions button:last-child { background: #173c2c; color: #f8fff4; }
+.tos-actions button:focus-visible { outline: 2px solid #365e47; outline-offset: 3px; }
+.tos-actions button:disabled { opacity: .7; }
+
+.systems-page-links .system-tile { padding: 0; overflow: hidden; }
+.system-preview { aspect-ratio: 16 / 9; overflow: hidden; background: #0e1712; }
+.system-preview img { width: 100%; height: 100%; object-fit: contain; }
+.system-tile-copy { position: relative; padding: 12px 37px 15px 15px; }
+.system-tile-copy h3 { margin: 4px 0; line-height: 1.15; }
+.system-tile-caption { display: block; color: var(--muted); font: .73rem/1.45 var(--mono); }

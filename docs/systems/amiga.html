@@ -8,6 +8,7 @@
   <link rel="icon" href="../readme/logo.png">
   <link rel="stylesheet" href="../overview.css">
   <link rel="stylesheet" href="system-themes.css">
+  <script src="../backdrop-previews.js" defer></script>
 </head>
 <body class="system-page theme-amiga">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,13 +23,13 @@
         <p class="machine-label"><span></span> SemaBench · SemaOS</p>
         <h1 id="system-title">Amiga</h1>
         <dl class="system-media">
-          <div><dt>Media</dt><dd>ADF disks and supported disk archives</dd></div>
+          <div><dt>Media</dt><dd>ADF and IPF disks, plus supported ZIP archives</dd></div>
           <div><dt>Library</dt><dd>Built-in boot routes or a compatible Kickstart ROM</dd></div>
           <div><dt>Desktop look</dt><dd>Moonlit Workbench</dd></div>
         </dl>
         <div class="actions"><a class="button primary" href="../games/index.html?system=amiga#games">Find enhanced games <span aria-hidden="true">↘</span></a><a class="button secondary" href="../index.html#download">Download SemaTor <span aria-hidden="true">↓</span></a></div>
       </div>
-      <figure class="screen-frame system-screen"><div class="screen-title"><i></i><span>SemaBench</span><span>Amiga</span></div><img src="../overview/amiga.webp" width="1600" height="900" alt="Amiga workspace in SemaOS"></figure>
+      <figure class="screen-frame system-screen"><div class="screen-title"><i></i><span>SemaBench</span><span>Amiga</span></div><img src="../overview/amiga.webp" width="1600" height="900" alt="Moonlit Workbench desktop in SemaBench"><figcaption class="system-screen-caption">Moonlit Workbench desktop</figcaption></figure>
     </section>
     <section class="section page system-details" aria-labelledby="details-title">
       <div class="section-intro"><div><p class="machine-label"><span></span> SemaBench</p><h2 id="details-title">Play on Amiga.</h2></div><p>Select Amiga from the SemaOS system chooser. In a game, open <kbd>F11</kbd> for Session or <kbd>F12</kbd> for Game options.</p></div>
@@ -37,7 +38,28 @@
         <article class="computer"><h3>Keep disk sets together</h3><p>Keep the matching files for multi-disk games in one folder. Use Session to inspect drives, insert media or resume.</p></article>
         <article class="computer"><h3>Hear the original mix</h3><p>The Amiga Jukebox can play supported game tunes. Per-game enhancements are listed with their exact editions.</p></article>
       </div>
-      <div class="system-links"><a class="text-link" href="../games/index.html?system=amiga#games">Filter the catalogue to Amiga <span aria-hidden="true">↗</span></a><a class="text-link" href="../amiga.html">Amiga guide <span aria-hidden="true">↗</span></a></div>
+      <div class="system-links"><a class="text-link" href="../games/index.html?system=amiga#games">Filter the catalogue to Amiga <span aria-hidden="true">↗</span></a><a class="text-link" href="#guide">Read the system guide <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section class="section page system-details" id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">System guide.</h2>
+      <div class="feature-grid">
+        <article class="computer" id="start"><h3>Open a disk set</h3><p>Select Amiga from the system chooser and add your ADF or IPF images in the Games drawer. Keep matching disk sides together to help the library group the set.</p></article>
+        <article class="computer" id="desktop"><h3>Use the drawers</h3><p>Keep games in Favourites and Recent, choose between icons and a list, and open Notes, Pictures and Saved games from the Amiga desktop.</p></article>
+        <article class="computer" id="live"><h3>Change the backdrop</h3><p>SemaBench Night, Blue Four, Grey Bevel, Dark Violet and Moonlit Workbench each have their own look. Use Prefs to choose backdrops such as copper bars, plasma or turning balls.</p></article>
+        <article class="computer" id="games"><h3>Check the disk details</h3><p>Open a title to see its recognized edition, disk sides and drive assignments. Fetch cover art from the game page or change a mounted disk in Session.</p></article>
+        <article class="computer" id="music"><h3>Listen to Paula</h3><p>The Amiga Jukebox plays supported modules and music found on game disks using SemaBench’s four-channel audio. Open the Amiga tab to browse your collection.</p></article>
+        <article class="computer" id="inside"><h3>Use disks with their own loaders</h3><p>The built-in boot ROM starts supported bootable disks and reads their startup sequence. SemaBench also supports track-level IPF disk data.</p></article>
+        <article class="computer" id="limits"><h3>Check the exact edition</h3><p>Compatibility depends on the selected Amiga model and disk revision. If a game stalls, share its edition and where it stops on Discord or in a GitHub issue.</p></article>
+      </div>
+    </section>
+    <section class="section page system-details" aria-labelledby="amiga-backdrops-title">
+      <div class="section-intro"><div><p class="machine-label"><span></span> SemaBench Prefs</p><h2 id="amiga-backdrops-title">A desktop in motion.</h2></div><p>Choose copper bars, plasma or vector balls for the backdrop. Enable Backdrop follows music to let the desktop respond to what the Jukebox is playing.</p></div>
+      <div class="workbench live-grid">
+        <figure class="showcase-frame"><video controls muted playsinline preload="none" width="640" height="360" poster="../amiga/backdrop-copper-rain.jpg" aria-label="Copper Rain"><source src="../amiga/backdrop-copper-rain.webm" type="video/webm"><source src="../amiga/backdrop-copper-rain.mp4" type="video/mp4"></video><figcaption>Copper Rain</figcaption></figure>
+        <figure class="showcase-frame"><video controls muted playsinline preload="none" width="640" height="360" poster="../amiga/backdrop-plasma-pool.jpg" aria-label="Plasma Pool"><source src="../amiga/backdrop-plasma-pool.webm" type="video/webm"><source src="../amiga/backdrop-plasma-pool.mp4" type="video/mp4"></video><figcaption>Plasma Pool</figcaption></figure>
+        <figure class="showcase-frame"><video controls muted playsinline preload="none" width="640" height="360" poster="../amiga/backdrop-vector-bobs.jpg" aria-label="Vector Bobs"><source src="../amiga/backdrop-vector-bobs.webm" type="video/webm"><source src="../amiga/backdrop-vector-bobs.mp4" type="video/mp4"></video><figcaption>Vector Bobs</figcaption></figure>
+        <figure class="showcase-frame"><video controls muted playsinline preload="none" width="640" height="360" poster="../amiga/backdrop-mix.jpg" aria-label="Demo Mix"><source src="../amiga/backdrop-mix.webm" type="video/webm"><source src="../amiga/backdrop-mix.mp4" type="video/mp4"></video><figcaption>Demo Mix</figcaption></figure>
+      </div>
     </section>
   </main>
   <footer class="page bottom-bar">
