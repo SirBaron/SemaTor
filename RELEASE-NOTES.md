@@ -1,10 +1,8 @@
-# SemaTor 1.1.635
+## 1.1.638 — Amiga TurboLoad and easier compatibility reports
 
-## Android Library and 4:3 fixes
+- **Amiga floppy loading.** TurboLoad is on by default and can kick in again between levels. Normal and TurboLoad + skip intros are still available in Game options, and saved choices carry over.
+- **Settings.** Atari ST firmware choices appear in the Atari ST home. Other systems show settings and help that apply to them.
+- **Atari ST compatibility.** The Library can tell the verified Dungeon Master, Chaos Strikes Back, and Oids floppies apart even though they share a loader. The original boot sequence is preserved.
+- **GitHub reports.** Drafts include the media format and Library scan result, with a content fingerprint where available. Review the draft before sending it.
 
-- **Android game folders.** Startup recreates missing folders for all 12 systems. Copied and linked games appear in the correct system Library, and the sidebar counts match the game list.
-- **PlayStation discs.** Link an SD-card folder to play discs in place, or copy supported images, playlists and their companion files into PlayStation.
-- **4:3 Library.** The Library fills the usable screen, with menu controls inside the safe area and the regular theme behind it.
-- **Android updates.** The GitHub updater finds public APKs by release version and verifies the APK's package, signing certificate and version code before installing.
-
-If you're on the GitHub APK from 1.1.634, download 1.1.635 and install it over the existing app. Subsequent public releases can be found through **App updates**.
+Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.

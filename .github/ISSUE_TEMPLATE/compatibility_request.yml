@@ -4,7 +4,7 @@ title: "[Compatibility request] "
 body:
   - type: markdown
     attributes:
-      value: "This is a compatibility request, not a confirmed bug. Do not attach game disks or ROMs."
+      value: "Open the compatibility request from Game Details in SemaTor to prefill the scan information. The draft is public once you submit it. Keep personal details, full paths and game files out of the report."
   - type: textarea
     id: game
     attributes:
@@ -16,9 +16,9 @@ body:
     id: version
     attributes:
       label: SemaTor version and operating system
-      placeholder: "1.1.632, Linux or Windows"
+      placeholder: "1.1.638, Linux or Windows"
   - type: textarea
     id: context
     attributes:
       label: Compatibility details and additional information
-      description: Explain what you would like checked. You do not need to launch the game first.
+      description: Say what you want checked. Review the prefilled media format, scan result and optional media fingerprint before submitting. You can report an edition before launching it.

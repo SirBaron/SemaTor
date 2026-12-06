@@ -12,14 +12,14 @@ body:
     id: version
     attributes:
       label: SemaTor version and operating system
-      placeholder: "1.1.632, Linux or Windows"
+      placeholder: "1.1.638, Linux or Windows"
     validations:
       required: true
   - type: textarea
     id: result
     attributes:
       label: App-supplied details (review before submitting)
-      description: Prefilled by SemaTor when available. Remove anything you do not want to share.
+      description: SemaTor can prefill media and scanner details and relevant saved options. Review the public draft and remove anything personal, including custom names or full paths.
   - type: textarea
     id: steps
     attributes:
@@ -41,4 +41,4 @@ body:
     id: comparison
     attributes:
       label: Comparison with enhancements disabled
-      description: Which options change the result? For Dungeon Master, compare Native Party Interface on and off. Attach a public support report if possible, not game data.
+      description: Which options change the result? Keep game files, raw logs, memory dumps and private paths out of the report.

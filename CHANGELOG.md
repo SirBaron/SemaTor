@@ -1,3 +1,32 @@
+## 1.1.638 — Amiga TurboLoad and easier compatibility reports
+
+- **Amiga floppy loading.** TurboLoad is on by default and can kick in again between levels. Normal and TurboLoad + skip intros are still available in Game options, and saved choices carry over.
+- **Settings.** Atari ST firmware choices appear in the Atari ST home. Other systems show settings and help that apply to them.
+- **Atari ST compatibility.** The Library can tell the verified Dungeon Master, Chaos Strikes Back, and Oids floppies apart even though they share a loader. The original boot sequence is preserved.
+- **GitHub reports.** Drafts include the media format and Library scan result, with a content fingerprint where available. Review the draft before sending it.
+
+Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.
+
+## 1.1.637 — Amstrad Plus and better touch controls
+
+- **Amstrad.** SemaStrad now plays supported Amstrad CPC Plus and GX4000 cartridges. The Library recognizes loose and zipped cartridge images and lists verified editions in Game Details.
+- **Touch controls.** Desktop and Android share the same on-screen controls. Alien Trilogy’s Modern FPS layout has separate move and aim sticks and named action buttons. Supported Mega Drive and Super Nintendo profiles show the controls used by each game.
+- **Crop to Black.** ZX Spectrum removes the hardware border while keeping the active picture and HUD. PlayStation cropping now also works on high-resolution output.
+- **Amiga and Master System.** Amiga floppy sounds use the shared drive sound set. The Master System Light Phaser follows the picture’s position and scale.
+- **Compatibility.** A compact “Early version, not all games work” button explains the built-in firmware work and links to Discord and GitHub for reports. It can be turned off in Settings.
+
+Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.
+
+## 1.1.636 — A dedicated Library for every Android system
+
+- **Android Libraries.** All 12 systems use the same Library layout, with their own game lists, live backgrounds, and colours. Mega Drive, Master System, Game Gear, SG-1000, NES, and SNES each have their own **All games** list.
+- **Touch controls.** Swipe across the system picker to browse. Tap a card to open its Library.
+- **Library header.** Battery charge, local time, the SemaTor version, and a shortcut to the SemaTor Discord are in the compact top bar.
+- **Android imports.** Cartridge archives go into the selected system's folder. Recognized loose cartridges go into the folder for their format.
+- **Dual-screen Android.** Choose **Android Library** or **SemaOS Thor** in Settings. The Android Library shortcut on the SemaOS desktop and lower launcher switches back to the Android Library.
+
+Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.
+
 ## 1.1.635 — Android Library and 4:3 fixes
 
 - **Android game folders.** Startup recreates missing folders for all 12 systems. Copied and linked games appear in the correct system Library, and the sidebar counts match the game list.
