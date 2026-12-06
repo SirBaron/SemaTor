@@ -25,10 +25,10 @@ The system picker opens libraries for Atari ST and STE, Amiga 500 and 1200, Mega
 
 | SemaCom · NES | SemaSuper · SNES |
 | --- | --- |
-| ![Super Mario Bros. tracks in the SemaCom Jukebox](./docs/gameplay/semacom-nes.webp) | ![Star Fox in widescreen on SemaSuper](./docs/gameplay/semasuper-star-fox.webp) |
-| Open an NES cartridge image or ZIP. Keep saves, use supported cheats and play individual songs from supported cartridges in the Jukebox. | Star Fox has optional widescreen, smoother motion, projected shadows and extended scenery draw distance. Star Fox 2 has lighting for both flight and Walker views. |
+| ![Super Mario Bros. tracks in the SemaCom Jukebox](./docs/gameplay/semacom-nes.webp) | ![SemaSuper desktop for SNES](./docs/systems/previews/snes.webp) |
+| Open an NES cartridge image or ZIP. Keep saves, use supported cheats and play individual songs from supported cartridges in the Jukebox. | Open an SNES cartridge image or ZIP. Supported games have their own widescreen and picture options. |
 
-Super Mario World, Super Mario All-Stars, Super Mario Kart and Yoshi’s Island also have game-specific picture options. Available effects and widths depend on the game and scene. [Explore NES and SNES](https://sirbaron.github.io/SemaTor/#nes-snes) · [Read the 1.1.620 announcement](https://github.com/SirBaron/SemaTor/releases/tag/v1.1.620)
+Super Mario World, Super Mario All-Stars, Super Mario Kart and Yoshi’s Island have game-specific picture options. Available effects and widths depend on the game and scene. [Explore NES](https://sirbaron.github.io/SemaTor/systems/nes.html) · [Explore SNES](https://sirbaron.github.io/SemaTor/systems/snes.html)
 
 ### Atari ST, Mega Drive and Amiga
 
