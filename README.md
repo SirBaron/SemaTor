@@ -12,7 +12,7 @@ Created by David Baron with AI assistance in development, research, documentatio
 
 [Download the public preview](https://github.com/SirBaron/SemaTor/releases) · [Website](https://sirbaron.github.io/SemaTor/) · [Discord](https://discord.gg/DdHfSGrdFc) · [YouTube](https://www.youtube.com/@SemaTorST) · [Report a problem](https://github.com/SirBaron/SemaTor/issues)
 
-**1.1.639 public preview: Windows x64, Linux x86-64, Linux ARM64 and Android.** This repository holds the website, public documentation and issue tracker. SemaTor's source is private. See the [release notes](./CHANGELOG.md) for what changed and the known limits. Thanks to eightiesjapan and Paul C for testing and sharing detailed reports.
+**1.1.640 public preview: Windows x64, Linux x86-64, Linux ARM64 and Android.** This repository holds the website, public documentation and issue tracker. SemaTor's source is private. See the [release notes](./CHANGELOG.md) for what changed and the known limits. Thanks to eightiesjapan and Paul C for testing and sharing detailed reports.
 
 ![SemaOS, the Atari ST desktop, with a game's Details page](./semaos-desktop.png)
 *SemaOS on the Atari ST home. Your own disks wear handwritten labels; no games are bundled.*
@@ -94,10 +94,10 @@ SemaOS also has creative tools: SemaPaint, SemaSynth, Maker and a 68000 Program 
 
 | Platform | Release attachment | Start here |
 | --- | --- | --- |
-| Linux x86-64 | `SemaTor-1_1_639-linux-public-preview.zip` | Extract, open a terminal in that folder and run `sh install.sh`. The default installation is `~/Games/SemaTor`. |
-| Linux ARM64 desktop | `SemaTor-1_1_639-linux-aarch64-public-preview.zip` | Extract and run `sh install.sh`; Python 3 is required. |
-| Windows x64 | `SemaTor-1_1_639-windows-public-preview.zip` | Extract the whole ZIP to a writable folder, then run `SemaTor.exe`. Keep `SDL3.dll` beside it. |
-| Android ARM64 | `SemaTor-1_1_639-android-arm64.apk` | If upgrading from the 1.1.634 GitHub APK, install this over the existing app once. Later updates use App updates. |
+| Linux x86-64 | `SemaTor-1_1_640-linux-public-preview.zip` | Extract, open a terminal in that folder and run `sh install.sh`. The default installation is `~/Games/SemaTor`. |
+| Linux ARM64 desktop | `SemaTor-1_1_640-linux-aarch64-public-preview.zip` | Extract and run `sh install.sh`; Python 3 is required. |
+| Windows x64 | `SemaTor-1_1_640-windows-public-preview.zip` | Extract the whole ZIP to a writable folder, then run `SemaTor.exe`. Keep `SDL3.dll` beside it. |
+| Android ARM64 | `SemaTor-1_1_640-android-arm64.apk` | If upgrading from the 1.1.634 GitHub APK, install this over the existing app once. Later updates use App updates. |
 
 **AYN Thor running SemaOS:** use the built-in updater for routine releases. A fresh SemaOS install requires a separate Thor OS image.
 
