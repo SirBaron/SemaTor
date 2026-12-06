@@ -1,7 +1,7 @@
-## 1.1.641 — Amstrad CPC controls and display
+## 1.1.642 — Atari ST mouse sensitivity and Amstrad CPC fixes
 
-- **Keyboard joystick.** In an Amstrad CPC game, choose **F12 → Controls → Keyboard mode → Joystick**. Use the arrow keys to move, Right Ctrl to fire and Right Alt for the second fire button. Native CPC remains the default.
-- **Picture framing.** Classic CPC scanout now positions games such as Manic Miner correctly. Choose **F12 → Display → Border crop → Fit active picture** to trim coloured CPC borders while keeping the picture in proportion.
-- **Loading pictures.** Brief loading pictures stay visible for two extra seconds by default. **F12 → Loading → Loading picture** offers the original timing or one to fifteen extra seconds, saved per game. Press a key or button, or tap, to continue sooner.
+- **Atari ST mouse sensitivity.** The Controls picker can switch back to any sensitivity, including Original. The fix applies to all Atari ST games.
+- **Amstrad CPC joystick keys.** Set **F12 → Controls → Keyboard mode** to **Joystick**, then open **Joystick keys** to bind all four directions and both fire buttons. Keys such as Left Ctrl can be assigned, and each game remembers its bindings. For an assigned F10, F11, F12 or Pause, hold Ctrl+Shift to use the SemaTor shortcut.
+- **Starquake.** The verified UK Amstrad CPC disk now boots through its BASIC loader and reaches gameplay from the Library.
 
 Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.
