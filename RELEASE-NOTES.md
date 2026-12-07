@@ -1,7 +1,9 @@
-## 1.1.642 — Atari ST mouse sensitivity and Amstrad CPC fixes
+## 1.1.643 — Amstrad CPC compatibility
 
-- **Atari ST mouse sensitivity.** The Controls picker can switch back to any sensitivity, including Original. The fix applies to all Atari ST games.
-- **Amstrad CPC joystick keys.** Set **F12 → Controls → Keyboard mode** to **Joystick**, then open **Joystick keys** to bind all four directions and both fire buttons. Keys such as Left Ctrl can be assigned, and each game remembers its bindings. For an assigned F10, F11, F12 or Pause, hold Ctrl+Shift to use the SemaTor shortcut.
-- **Starquake.** The verified UK Amstrad CPC disk now boots through its BASIC loader and reaches gameplay from the Library.
+- **Octoplex.** The verified UK disk now draws the first playfield correctly after Fire while preserving the original title and ready screens.
+- **Paperboy.** The verified UK disk shows its original loading artwork for the stock loading-screen duration.
+- **The Way of the Tiger.** The verified disk now responds to keyboard controls in combat when started with the built-in firmware.
+- **Teenage Mutant Hero Turtles.** The verified UK disk can pass the manual check automatically. Use **F12 → Gameplay → Copy protection** to play through the original prompt.
+- **More CPC disks boot.** The built-in firmware and BASIC cover more of the calls used by original games, including verified editions of Gauntlet, Batman, Cluedo, Monopoly and Steve Davis Snooker. This release also improves disk controller and display timing.
 
 Existing SemaOS Thor installations receive this version through the Linux ARM64 updater.
