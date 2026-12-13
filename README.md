@@ -1,129 +1,108 @@
-![SemaTor](./banner.png)
-
 # SemaTor
 
-**Atari ST, Mega Drive, Amiga, NES and SNES.**
+Play classic computer and console games on Windows, Linux and Android. SemaOS gives each system its own desktop and game library, with optional picture, motion and audio enhancements for supported editions.
 
-Play your **NES, SNES, Atari ST and Mega Drive / Genesis** games in SemaTor on Windows, Linux and Android. Amiga emulation is available through the experimental SemaBench preview. Supported games have individual settings for widescreen, Smooth Motion and enhanced graphics.
+**[Download the latest release](https://github.com/SirBaron/SemaTor/releases/latest)** · [Enhanced games](https://sirbaron.github.io/SemaTor/games/) · [Website](https://sirbaron.github.io/SemaTor/) · [Discord](https://discord.gg/DdHfSGrdFc)
 
-Bring your own games. None are included, and no Atari TOS ROM or Amiga Kickstart ROM file is needed. Feature support varies by game, edition and display hardware.
+![The Atari ST Games library and Jukebox open together on the SemaOS Neon desktop](./docs/images/releases/1.2.0/semaos-st-neon-3440x1440.png)
 
-Created by David Baron with AI assistance in development, research, documentation and this website.
+*The Atari ST home in Neon.* [View the GEM theme](./docs/images/releases/1.2.0/semaos-st-gem-3440x1440.png)
 
-[Download SemaTor 1.2.0](https://github.com/SirBaron/SemaTor/releases/tag/v1.2.0) · [Website](https://sirbaron.github.io/SemaTor/) · [Discord](https://discord.gg/DdHfSGrdFc) · [YouTube](https://www.youtube.com/@SemaTorST) · [Report a problem](https://github.com/SirBaron/SemaTor/issues)
+## Install and play
 
-**1.2.0 public preview: Windows x64, Linux x86-64, Linux ARM64 and Android.** This repository holds the website, public documentation and issue tracker. SemaTor's source is private. See the [release notes](./CHANGELOG.md) for what changed and the known limits. Thanks to eightiesjapan and Paul C for testing and sharing detailed reports.
+Choose your platform in the [release downloads](https://sirbaron.github.io/SemaTor/#download).
 
-1.2.0 adds six interface languages, region filters and library improvements, and more touch and controller controls. [What's new](./CHANGELOG.md)
-
-![SemaOS, the Atari ST desktop, with a game's Details page](./semaos-desktop.png)
-*SemaOS on the Atari ST home. Your own disks wear handwritten labels; no games are bundled.*
-
-## System homes
-
-The system picker opens libraries for Atari ST and STE, Amiga 500 and 1200, Mega Drive, Master System, Game Gear, NES, SNES, PlayStation, ZX Spectrum, Commodore 64 and Amstrad CPC 6128. NES and SNES share the SemaCom desktop. The app reopens the desktop you used last.
-
-### NES and SNES
-
-| SemaCom · NES | SemaSuper · SNES |
+| Platform | Installation |
 | --- | --- |
-| ![Super Mario Bros. tracks in the SemaCom Jukebox](./docs/gameplay/semacom-nes.webp) | ![SemaSuper desktop for SNES](./docs/systems/previews/snes.webp) |
-| Open an NES cartridge image or ZIP. Keep saves, use supported cheats and play individual songs from supported cartridges in the Jukebox. | Open an SNES cartridge image or ZIP. Supported games have their own widescreen and picture options. |
+| **Windows x64** | Extract the Windows ZIP and run `Install SemaTor.exe` for a per-user install. Open `SemaTor.exe` directly for portable use. |
+| **Linux x86-64 or ARM64** | Extract the matching ZIP and run `sh install.sh` from the extracted folder. The installer uses Python 3. |
+| **Android ARM64** | Open the APK on your phone or handheld. Install updates over the existing GitHub APK to keep your data. |
+| **AYN Thor with SemaOS** | Use the built-in updater. First-time setup uses the separate Thor SemaOS image. |
 
-Super Mario World, Super Mario All-Stars, Super Mario Kart and Yoshi’s Island have game-specific picture options. Available effects and widths depend on the game and scene. [Explore NES](https://sirbaron.github.io/SemaTor/systems/nes.html) · [Explore SNES](https://sirbaron.github.io/SemaTor/systems/snes.html)
+1. Open SemaTor and choose your language and system.
+2. Add your own game files to the **Games** library. **Game Details** shows the detected edition and profile.
+3. During play, press <kbd>F11</kbd> for **Session** and <kbd>F12</kbd> for **Game Options**. On a handheld, open those menus from the on-screen controls.
 
-### Atari ST, Mega Drive and Amiga
+Atari ST and Amiga boot with SemaTor’s built-in firmware. The desktop guide covers library setup and shortcuts. [SemaOS guide](https://sirbaron.github.io/SemaTor/desktop.html)
 
-| Atari ST (SemaOS) | Mega Drive (SemaDrive) | Amiga (SemaBench preview) |
-| --- | --- | --- |
-| ![Atari ST desktop](./home-atari-st.png) | ![Mega Drive desktop](./home-mega-drive.png) | ![Amiga desktop](./home-amiga.png) |
-| The original. No TOS ROM needed. | Cartridges, with a coast or night scene. | An Amiga 500 with our own Kickstart replacement. Experimental: many games run, many do not yet. |
+<details>
+<summary>Update an existing installation</summary>
 
-[More about SemaDrive](https://sirbaron.github.io/SemaTor/systems/mega-drive.html) · [More about SemaBench](https://sirbaron.github.io/SemaTor/systems/amiga.html)
+Download the update through **App updates** in SemaOS, then select **Install update and restart**. Keep your `Games`, `Media`, `User` and `Add-ons` folders when replacing a portable installation. [GitHub Releases](https://github.com/SirBaron/SemaTor/releases)
 
-## Enhanced games
+</details>
 
-[Browse verified games and editions](https://sirbaron.github.io/SemaTor/games/). Match your edition by disk label, compilation, region or cartridge revision. Game Details shows the profile SemaTor detected.
+## New in 1.2.0
 
-Enhancements are made game by game and checked against the original. A picture option never changes the game's logic or sound.
+- **Six interface languages.** Choose English, French, Spanish, German, Italian or Polish at setup, or change it in SemaOS Settings.
+- **A faster library.** Search, sort and filter by region. SemaOS remembers your library and window state when you switch systems or return from a game.
+- **Handheld controls and achievements.** Swipe to scroll, navigate menus with a controller, and tap confirmation buttons. Long achievement titles scroll in their popups, and locked awards can be unlocked manually.
 
-- **Widescreen:** real extra playfield, never a stretched picture. 16:9, 21:9 and up to 32:9 where the game allows it; fixed screens stay 4:3.
-- **Smooth motion:** extra pictures between the game's own updates, matched to your display's refresh rate in supported games, plus frame generation and run-ahead.
-- **Sharper 3D:** supported 3D games are redrawn on your graphics card at up to 4x resolution, with anti-aliasing and farther draw distance.
-- **CRT and HDR:** bezels, scanlines, phosphor glow, and Auto HDR on compatible Vulkan/HDR setups.
-- **Keep your place:** save states, rewind and per-game settings.
+<p align="center">
+  <img src="./docs/images/releases/1.2.0/language-picker-compact.png" width="40%" alt="The first-run language picker with English, French, Spanish, German, Italian and Polish">
+  <img src="./docs/images/readme/session-menu.webp" width="55%" alt="The in-game Session menu with save slots, quick actions and Undo last load">
+</p>
 
-| | |
+This release adds Overlander’s enhanced Atari ST profile and Magic Pockets parallax, and improves the framing of Sonic 2’s Emerald Hill boss. [Full 1.2.0 release notes](https://github.com/SirBaron/SemaTor/releases/tag/v1.2.0)
+
+## Supported systems
+
+| Family | Systems |
 | --- | --- |
-| ![Turrican II in widescreen](./enhanced-turrican-2-widescreen.png) | ![Vroom with a CRT bezel](./enhanced-vroom-crt.png) |
-| *Turrican II (ST), widescreen.* | *Vroom (ST), CRT bezel.* |
-| ![Starglider at 4x resolution](./enhanced-starglider-4x.png) | ![Sonic the Hedgehog in widescreen on Mega Drive](./enhanced-sonic-widescreen.png) |
-| *Starglider (ST), 4x resolution with anti-aliasing.* | *Sonic the Hedgehog (Mega Drive), widescreen.* |
+| **Home computers** | Atari ST and STE, Amiga, ZX Spectrum, Commodore 64, Amstrad CPC 6128 |
+| **Sega** | Mega Drive / Genesis, Master System, Game Gear, SG-1000 |
+| **Nintendo** | NES, Super NES |
+| **Sony** | PlayStation |
 
-[Browse every current game enhancement](https://sirbaron.github.io/SemaTor/games/index.html), searchable by game and feature, with cheats kept separate. Screenshots are real captures from the app; the pictures are the games' own and may be shown at a different size.
+Compatibility varies by game and edition. SemaBench is the experimental Amiga preview. [Explore all twelve systems](https://sirbaron.github.io/SemaTor/systems/)
 
-## Jukebox
+## Enhanced Profiles
 
-One music player for all three systems: Atari ST (YM/SNDH), Mega Drive cartridges and Amiga disks and modules. Browse and search, shuffle, keep favourites, watch the visualiser, or minimise it into the menu bar. Nothing is bundled: it plays music found on the disks, cartridges and files you add. [See what is supported](https://sirbaron.github.io/SemaTor/jukebox.html).
+Use **Game Options** to choose the features available for your copy of a game. Supported profiles can widen the authored playfield, add Smooth Motion between the game’s original updates, or draw 3D scenes at a higher resolution with anti-aliasing and extended draw distance. Some games also offer dedicated controls or separate music and effects levels.
 
-SemaDrive plays MD+ soundtracks for compatible Mega Drive cartridges. For `Game.md`, place `Game.cue` beside it and keep the audio files in the locations named by the cue. SemaSuper plays MSU-1 soundtracks for compatible SNES cartridges. For `Game.sfc`, use `Game.msu` and numbered tracks such as `Game-1.pcm`. Open **F12 → Sound → Soundtrack pack** to enable the pack and set its volume for that game. To preview tracks independently, open the cue or MSU file in the Jukebox. On Android, select the pack folder so the Jukebox can read its companion files.
+Hold <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd> during play to compare the original picture. On touchscreens, hold the upper-right corner. Match your disk edition or cartridge revision in the [verified games catalogue](https://sirbaron.github.io/SemaTor/games/).
 
-### Display, capture and recovery
+![Overlander in 21:9 with its complete cockpit and extended roadside view](./docs/images/releases/1.2.0/overlander-21x9.png)
 
-- In **Display & motion**, enable **Black frame insertion** on a synchronized fixed-refresh display that runs at least twice the game's field rate. **Gameplay presentation** shows how many native source pictures changed per second, how many lit pictures were presented (including repeats), how many total presents included black frames, and the display refresh in Hz. The BFI row explains when the display or settings prevent insertion. **Save display profile** remembers aspect, picture mode, CRT settings, preferred rate and black frame insertion for that display.
-- Hold **Ctrl+Shift+O** during play to see the machine's original picture. On a touchscreen, hold the upper-right corner for about a third of a second. Release the keys or lift your finger anywhere to return to the enhanced view. Gameplay continues throughout the comparison.
-- Enable **Buffer gameplay clips** in diagnostics, then choose **Save last 20 seconds**. The keyboard shortcuts are **Ctrl+Shift+R** to arm or disarm and **Ctrl+Shift+S** to save. The `clips` folder under user data receives a 320×180, 15 fps AVI with stereo audio and a companion text file with inputs and current profile settings. Saving early exports the available gameplay. Choose **Capture 720p MP4** before playing to retain the displayed picture at 1280×720 and export H.264 video with AAC stereo. Desktop encoding uses FFmpeg on the system path. Android uses its media codecs and offers **Share gameplay clip** for saved MP4s, including comparison pairs. Changing format clears the current buffer.
-- Open **F11 → Saved games → Undo last load** to return to the recovery point made before the last successful manual load.
-- **Controls → Controller layout** shows live button presses, raw stick and trigger values, and shared bindings. The CRT Studio test picture includes small score text and a moving diagonal landscape for judging sharpness and motion.
+*Overlander on Atari ST in 21:9.*
 
-![The Jukebox on the Mega Drive desktop](./jukebox.png)
-*The Jukebox on the Mega Drive desktop, with the example library from the screenshots.*
+<p align="center">
+  <img src="./docs/images/releases/1.2.0/magic-pockets-lake.png" width="48%" alt="Magic Pockets on Atari ST in a lakeside platforming scene">
+  <img src="./docs/images/releases/1.2.0/sonic-2-widescreen.png" width="48%" alt="Sonic the Hedgehog 2 on Mega Drive in widescreen">
+</p>
 
-## Wi-Fi transfer
+*Magic Pockets on Atari ST and Sonic the Hedgehog 2 on Mega Drive.*
 
-Send games and their saves from one desktop to another over your own network. Android phones join in with the same app. Pair by comparing six digits on both screens, pick games with filters (or all enhanced games), and choose what happens to saves that already exist. On the desktop it is a normal movable window, so the rest of SemaOS stays usable. Transfers are verified and resumable, but they are not encrypted: use a trusted network.
+## SemaOS tools
 
-![Wi-Fi Transfer window in SemaOS](./wifi-transfer.png)
-*Wi-Fi Transfer as a SemaOS window, looking for a nearby device.*
+- **Saves and library.** Use save states, rewind, favourites, recent games and play history. **F11 → Saved games → Undo last load** returns to the point before the last manual load.
+- **Jukebox.** Browse music from supported disks, cartridges and files. SemaDrive supports MD+ soundtracks and SemaSuper supports MSU-1 packs for compatible games. [Jukebox guide](https://sirbaron.github.io/SemaTor/jukebox.html)
+- **Creative tools and transfer.** Draw in SemaPaint, write music in SemaSynth, build a native ST disk in Maker, or transfer games and saves between paired devices on your local network. [Creator tools](https://sirbaron.github.io/SemaTor/creator.html) · [SemaOS guide](https://sirbaron.github.io/SemaTor/desktop.html)
+- **Display settings.** Set up CRT bezels, scanlines and phosphor glow, or use Auto HDR on compatible Vulkan and HDR setups. [Atari ST and display guide](https://sirbaron.github.io/SemaTor/atari-st.html)
 
-## SemaOS
+<details>
+<summary>Display tuning and gameplay clips</summary>
 
-SemaTor starts in **SemaOS**, a desktop of its own with Games, Enhanced, Favourites, Recent, Continue, Drives, Jukebox, Pictures, Notes and more. Use the mouse, the keyboard or a gamepad. Details shows play time, saves with pictures, notes, the profile and its enhancements and music for each game.
+- In **Display & motion**, enable **Black frame insertion** on a synchronized fixed-refresh display that runs at least twice the game’s field rate. **Gameplay presentation** separates source picture changes, lit frames, total presents and display refresh. **Save display profile** remembers settings for that display.
+- In diagnostics, enable **Buffer gameplay clips**, then choose **Save last 20 seconds**. Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> to arm or disarm the buffer, and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> to save. Choose **Capture 720p MP4** before playing for a higher-resolution clip. Desktop MP4 encoding uses FFmpeg. Android can share saved MP4s using the system share sheet.
 
-SemaOS also has creative tools: SemaPaint, SemaSynth, Maker and a 68000 Program Lab. [Explore the Creator tools](https://sirbaron.github.io/SemaTor/creator.html) to see how to build a native ST/STE game disk.
+</details>
 
-## Install the desktop preview
+<details>
+<summary>Optional game add-ons</summary>
 
-| Platform | Release attachment | Start here |
-| --- | --- | --- |
-| Linux x86-64 | `SemaTor-1_2_0-linux-public-preview.zip` | Extract, open a terminal in that folder and run `sh install.sh`. The default installation is `~/Games/SemaTor`. |
-| Linux ARM64 desktop | `SemaTor-1_2_0-linux-aarch64-public-preview.zip` | Extract and run `sh install.sh`; Python 3 is required. |
-| Windows x64 | `SemaTor-1_2_0-windows-public-preview.zip` | Extract the ZIP and run `Install SemaTor.exe` to install for your account. Run `SemaTor.exe` from the extracted folder for portable use. |
-| Android ARM64 | `SemaTor-1_2_0-android-arm64.apk` | Open the APK to install it. For an update from 1.1.644, install it over the existing app or check **App updates**. |
+Place `xorg.semapack` for **Arkanoid II: Xorg Unbound** or `dungeon-master.semapack` for **Dungeon Master** artwork in `Add-ons` and restart SemaTor. Both packs use your own game disks. [Game catalogue](https://sirbaron.github.io/SemaTor/games/)
 
-**AYN Thor running SemaOS:** use the built-in updater for routine releases. A fresh SemaOS install requires a separate Thor OS image.
+</details>
 
-SemaTor carries its own SDL3. On Linux you only need Python 3 for the installer. Put your own games in **Atari ST**, **Mega Drive**, **Amiga** and the other system folders beside SemaTor, or add folders from SemaOS. On first launch, 1.1.633 moves legacy default game folders to the new system names. Keep your **Games**, **Media**, **User** and **Add-ons** folders when updating.
+## ZX Spectrum Next KS3
 
-**Updating:** the button at the top right of the SemaOS menu bar shows **Up to date** or **Update available**. Select it to download, then **Install update and restart**. Signed updates keep your games, saves, settings and custom artwork. GitHub downloads stay available. If an older Windows interface is unreadable, extract the new ZIP over your installation, keeping Games, Media, User and Add-ons.
+The separate FPGA downloads include **SemaCore Light 0.17** for Atari ST and STE, **SemaDrive Light 0.12** for Mega Drive, and **SemaGear 0.08** for Master System and Game Gear. [KS3 downloads and setup](https://sirbaron.github.io/SemaTor/next.html)
 
-**Bring your own games.** Atari ST disk images (ST, IMG, MSA, DIM, STX, or inside ZIPs), Mega Drive cartridge images and Amiga ADF/IPF disks. Most ST disks run; if one does not, please report it. This is a preview series: Linux has had hands-on testing; Windows has been built and checked automatically but still needs broader real-machine testing. SemaBench (Amiga) is experimental and its compatibility varies by game.
+## Support and credits
 
-**Optional game add-ons:** To play the Xorg Unbound expansion for Arkanoid II, place `xorg.semapack` in the library’s `Add-ons` folder. For Dungeon Master’s replacement artwork, use `dungeon-master.semapack` in the same folder. Restart SemaTor after installing or removing a pack. Supply your own game disks. Original gameplay is available without either pack.
+Open **Report a problem** from a game’s Details page or file an issue with your SemaTor version, platform, game edition and steps to reproduce it. The app opens a draft for you to review. Screenshots, GPU details and display settings help with picture issues. [GitHub Issues](https://github.com/SirBaron/SemaTor/issues) · [Discord](https://discord.gg/DdHfSGrdFc) · [YouTube](https://www.youtube.com/@SemaTorST)
 
-## Phones and handhelds
+Created by **David Baron**, with AI assistance in development, research and documentation. Thanks to eightiesjapan and Paul C for testing and detailed reports.
 
-The **Android APK** (arm64) is attached to each [GitHub release](https://github.com/SirBaron/SemaTor/releases) beside the desktop downloads. Download the `.apk` file and install it on your phone or handheld (Android asks you to allow installs from your browser or file manager). It is a public preview: performance depends on the device, and it is not on Google Play yet. Talk about Android on [Discord](https://discord.gg/DdHfSGrdFc).
-
-![Phone interface in development: Atari ST and Mega Drive libraries](./phone-ui.png)
-*Phone interface, development preview, with example library entries.*
-
-## Help improve compatibility
-
-In SemaOS, right-click a game (or open its Details) and choose **Report a problem**. It opens a prefilled GitHub draft that you review and submit with your own GitHub account; no disks or logs are uploaded automatically.
-
-Open a [bug or game report](https://github.com/SirBaron/SemaTor/issues). Include the SemaTor version, OS, GPU and driver, the game and the disk's name, steps to reproduce, relevant CRT, smooth-motion and sound settings, and the last version that worked if you know it. Screenshots help. An optional local report is under **F12 → Support & diagnostics**; review it before attaching. Please do not upload game disks or ROMs.
-
-## Credits and licence
-
-SemaTor © 2026 David Baron. All rights reserved; see [LICENSE](./LICENSE). Third-party notices are included under `Media/licenses` in the public builds. Atari, Atari ST, Sega, Mega Drive, Genesis and Amiga are trademarks of their respective owners. SemaTor is not affiliated with or endorsed by them.
+This repository contains the public builds, website, documentation and issue tracker. The application source is private. SemaTor © 2026 David Baron. [Licence and third-party notices](./LICENSE)
