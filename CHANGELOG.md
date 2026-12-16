@@ -1,3 +1,29 @@
+## 1.2.2 — Console updates, Desktop Play and Immersive Mode
+
+### Desktop and Console Mode
+
+- Fixed a Desktop launch issue where library artwork could cover the Play dialog after you chose a disk. The smaller dialog stays over the active Games window.
+- Console Mode shows **Update available** beside the clock when it finds a compatible release. Press **L3** or **F9**, or tap the badge, to read the changelog. Choose **Update now** or **Later**. The badge stays available if you decide to wait.
+- Scroll with the D-pad, mouse wheel or a swipe. Use the shoulder buttons or Page Up and Page Down to move a page at a time. The update buttons stay in place as you read.
+- Open **Settings → Immersive Mode** in either interface to choose how Atari ST games start, change desk detail and resolution, set a frame rate or turn off camera hints. **Match display** follows the screen refresh rate.
+
+### Atari ST and STE
+
+- The disk animation and the seated view now share a live 3D scene. The intro uses the selected game’s artwork on the disk label and keeps the room moving through the handover. Removing the prerecorded desk sequences reduces the download size.
+- **Buggy Boy** now draws the whole start banner at close range. Smooth Motion keeps the road stripe visible beneath the car shadow.
+- Zoom without changing the camera lens. Ultrawide monitors allow a closer view, and the CRT casts a soft reflection into the recess beside the glass.
+- Hold the middle mouse button to look around. Release to keep the angle and click again to centre. Scroll to zoom. Camera hints wait until the disk is in and you’re seated. They fade on input and return after 30 seconds of inactivity.
+- **Scroll Lock** lets you fly around the desk with the mouse and WASD. Hold Shift to speed up or Ctrl to slow down. Esc returns you to the chair. Flyby controls stay separate from the emulated keyboard and mouse.
+- On Medium and High, use **X** in flyby to lift the case and explore the computer layer by layer. **Shift + X** reverses one step. Low keeps the case closed. High adds detailed surfaces, lettering, circuit traces and shadows.
+- Look inside for sockets, spring clips, memory modules, the floppy drive, ribbon cables, shielding and a populated circuit board. The vented lower shell, recessed ports and case seams have also been remodelled.
+- The modelled mouse stays on its pad as its cable follows your movements. The light on the drive follows emulated floppy activity, drive sounds follow the camera, and the metal shutter opens as the disk slides in.
+- The desk has a wood finish, a frame and legs. The flyby watermark includes the emulator name.
+
+### Installation and updates
+
+- Windows and Linux accept signed update downloads up to 1 GiB. The Android installer also accepts larger APK updates and still checks the package, version and signing certificate.
+- The direct Android APK uses the same Console update badge with touch and controller controls. Android asks for permission to install the downloaded app when required.
+
 ## 1.2.1 — Console Mode, Immersive Mode and Atari ST studios
 
 ### SemaOS

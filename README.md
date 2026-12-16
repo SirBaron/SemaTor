@@ -16,7 +16,7 @@ Choose your platform in the [release downloads](https://sirbaron.github.io/SemaT
 | --- | --- |
 | **Windows x64** | Extract the Windows ZIP and run `Install SemaTor.exe` for a per-user install. Open `SemaTor.exe` directly for portable use. |
 | **Linux x86-64 or ARM64** | Extract the matching ZIP and run `sh install.sh` from the extracted folder. The installer uses Python 3. |
-| **Android ARM64** | From 1.2.0, use the built-in updater or install the APK over the existing app. Already on 1.2.1? Install the smaller APK manually to reclaim space. Keep the app installed to preserve your data. |
+| **Android ARM64** | Use the built-in updater or install the APK over the existing app. Keep the app installed to preserve your data. |
 | **AYN Thor with SemaOS** | Use the built-in updater. First-time setup uses the separate Thor SemaOS image. |
 
 1. Open SemaTor and choose your language and system.
@@ -32,7 +32,11 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.1
+## New in 1.2.2
+
+The Desktop Play dialog stays visible above game covers. In Console Mode, select **Update available** with L3, F9 or a tap to read the changelog and choose when to update. Open **Settings → Immersive Mode** in Desktop or Console Mode to set desk graphics, frame rate, resolution and camera hints. While seated, press **Scroll Lock** for flyby. On Medium or High, press **X** to explore the ST interior. **Esc** returns you to the chair.
+
+## Added in 1.2.1
 
 - **Console Mode** lets you browse games by cover or list, switch systems and launch with a controller. You can choose Desktop or Console Mode at startup and remember your choice.
 - **Immersive Mode** brings supported Atari ST games to a live CRT on a virtual desk. Zoom with the wheel or right stick. Hold the middle mouse button or R3 to look around.
