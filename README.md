@@ -16,7 +16,7 @@ Choose your platform in the [release downloads](https://sirbaron.github.io/SemaT
 | --- | --- |
 | **Windows x64** | Extract the Windows ZIP and run `Install SemaTor.exe` for a per-user install. Open `SemaTor.exe` directly for portable use. |
 | **Linux x86-64 or ARM64** | Extract the matching ZIP and run `sh install.sh` from the extracted folder. The installer uses Python 3. |
-| **Android ARM64** | Open the APK on your phone or handheld. Install updates over the existing GitHub APK to keep your data. |
+| **Android ARM64** | Upgrading from 1.2.0? Download the APK directly and install it over the existing app to keep your data. The previous updater cannot handle this larger download. |
 | **AYN Thor with SemaOS** | Use the built-in updater. First-time setup uses the separate Thor SemaOS image. |
 
 1. Open SemaTor and choose your language and system.
@@ -32,29 +32,29 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.0
+## New in 1.2.1
 
-- **Six interface languages.** Choose English, French, Spanish, German, Italian or Polish at setup, or change it in SemaOS Settings.
-- **A faster library.** Search, sort and filter by region. SemaOS remembers your library and window state when you switch systems or return from a game.
-- **Handheld controls and achievements.** Swipe to scroll, navigate menus with a controller, and tap confirmation buttons. Long achievement titles scroll in their popups, and locked awards can be unlocked manually.
+- **Console Mode** lets you browse games by cover or list, switch systems and launch with a controller. You can choose Desktop or Console Mode at startup and remember your choice.
+- **Immersive Mode** brings supported Atari ST games to a live CRT on a virtual desk. Zoom with the wheel or right stick. Hold the middle mouse button or R3 to look around.
 
 <p align="center">
-  <img src="./docs/images/releases/1.2.0/language-picker-compact.png" width="40%" alt="The first-run language picker with English, French, Spanish, German, Italian and Polish">
-  <img src="./docs/images/readme/session-menu.webp" width="55%" alt="The in-game Session menu with save slots, quick actions and Undo last load">
+  <img src="./docs/overview/console-mode.webp" width="48%" alt="SemaTor Console Mode game library">
+  <img src="./docs/overview/immersive-mode.webp" width="48%" alt="Black Lamp playing at the Atari ST desk in Immersive Mode">
 </p>
 
-This release adds Overlander’s enhanced Atari ST profile and Magic Pockets parallax, and improves the framing of Sonic 2’s Emerald Hill boss. [Full 1.2.0 release notes](https://github.com/SirBaron/SemaTor/releases/tag/v1.2.0)
+The Atari 2600, 5200 and 7800 join the system picker. Explore the new SemaPaint and SemaSynth studios, game-specific graphics presets and [full platform changelog](https://sirbaron.github.io/SemaTor/changelog.html).
 
 ## Supported systems
 
 | Family | Systems |
 | --- | --- |
 | **Home computers** | Atari ST and STE, Amiga, ZX Spectrum, Commodore 64, Amstrad CPC 6128 |
+| **Atari consoles** | 2600, 5200, 7800 |
 | **Sega** | Mega Drive / Genesis, Master System, Game Gear, SG-1000 |
 | **Nintendo** | NES, Super NES |
 | **Sony** | PlayStation |
 
-Compatibility varies by game and edition. SemaBench is the experimental Amiga preview. [Explore all twelve systems](https://sirbaron.github.io/SemaTor/systems/)
+Compatibility varies by game and edition. SemaBench is the experimental Amiga preview. [Explore systems](https://sirbaron.github.io/SemaTor/systems/)
 
 ## Enhanced Profiles
 

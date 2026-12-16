@@ -154,3 +154,17 @@
   .monitor-controls { gap: 6px; justify-content: flex-start; }
   .monitor-controls > span { flex-basis: 100%; }
 }
+
+.home-play-modes .section-intro h2 { margin-top: 0; }
+.play-mode-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.5vw, 36px); }
+.play-mode-card { min-width: 0; border: 1px solid #68458d; border-top: 3px solid #8af3ff; background: linear-gradient(118deg, #2c163c, #3a1c56); }
+.play-mode-card:nth-child(2) { border-top-color: #fc89d7; }
+.play-mode-card figure { background: #160e24; }
+.play-mode-card img { display: block; width: 100%; height: auto; }
+.play-mode-card figcaption { padding: 8px 14px; color: #ecd9f7; font: 600 .73rem/1.4 var(--mono); }
+.play-mode-copy { padding: clamp(18px, 2.8vw, 38px); }
+.play-mode-copy h3 { margin: 0 0 .45em; font-size: clamp(1.7rem, 3vw, 3rem); line-height: 1.08; letter-spacing: -.05em; }
+.play-mode-copy p { margin-bottom: 1em; color: var(--muted); line-height: 1.64; }
+@media (max-width: 680px) { .play-mode-grid { grid-template-columns: 1fr; } }
+
+.android-update-note { max-width: 72ch; margin: 1.25rem 0; color: var(--muted); line-height: 1.5; }

@@ -1,3 +1,181 @@
+## 1.2.1 — Console Mode, Immersive Mode and Atari ST studios
+
+### SemaOS
+
+### Desktop and Console Mode
+
+- **Choose how to start.** Desktop and Console Mode have previews of the actual interfaces. Pick a mode each time or tick **Don't ask me again**. The top face button toggles the checkbox on a controller. You can restore the prompt in Settings or open Console Mode from the desktop or Start menu.
+- **Browse with a controller.** Console Mode keeps your shelf as you swipe between systems. Switch between lists and covers, jump by letter, and open a compact game menu for Play, Details, achievements, favourites, sources and artwork. Library management stays separate from the main play actions.
+- **Read without losing your place.** Use the shoulder buttons for Details tabs and the right stick to scroll long descriptions. The title and play controls stay put. Smaller fallback art leaves more space for text. Local descriptions and offline credits stay readable over bright wallpapers.
+- **Find settings faster.** Settings opens with a usable selection. Shoulder navigation, focus when returning to a page, touch arrows and centred action labels are more consistent. Prompts follow the selected controller layout.
+- **Desktop polish.** The system switcher makes better use of wide screens. Window controls, shortcuts, notifications, Notes, Hardware Check, artwork and game details have clearer spacing and focus. The new Atari homes have their own branding. Sega retro backgrounds, controls and preview caches follow the selected system.
+- **Library tools.** Open achievement details directly, check library coverage in Statistics, and use Details to report a problem or draft a request for an enhanced profile. Recover evicted Atari ST archive members in the background through Documents.
+
+### First play and game options
+
+- Pick a **view** independently of **graphics quality**. Supported games expose their available combinations of original framing, 16:9, 21:9, 32:9 and Fit. Changing quality keeps the selected aspect ratio.
+- The revised setup offers **Original, Low, Medium, High and Ultra** on supported profiles. Review individual picture, motion, audio, loading and game-specific options before choosing Play. Full Screen and HUD controls appear where supported. Cheats remain separate.
+- **More** moves focus to the next visible setting. Directional input and pointer clicks cycle through widths in the same order, including 32:9 before Fit in Powermonger. Use **F12 → Game options** to revisit the full set.
+- **F11** opens session controls. Saved picture preferences take priority over a system default where supported.
+
+### Jukebox, artwork and performance
+
+- Browse composers, game soundtracks, series and SNDH subtunes from Console Mode. Playback controls remain available with full-screen visualisers. The Atari ST tour shows a live spectrum while the Jukebox plays and stays quiet when idle.
+- Cover changes invalidate stale artwork. Scaling, clipping and transparency fixes improve selected tiles and moving shelves. Achievements avoids scanning unrelated disks and creating cover folders just to display a page.
+- Live backgrounds can use Vulkan while SemaOS reuses unchanged desktop layers. Shared text and overlay drawing, cached shelf artwork, fewer repeated library lookups and less idle work reduce redraw costs.
+- In two 1080p tests with a 63,868-entry catalogue, the Console Games page took **12.5% less time to redraw** on average after the shelf changes. Other pages varied. These measurements exclude initial loading and display presentation.
+
+### Android
+
+- The Android app starts in **Console Mode** for a fresh library and honours an existing Desktop preference. The default list shows titles with one selected preview.
+- Both activities use landscape orientation, including after resize or resume. Rotate the device between the two landscape directions.
+- Touch and controller navigation share the same pages. Tap the system arrows, swipe between systems or use the centred footer actions for Play, Details, Artwork and Back.
+- Layout and input checks used simulation. Physical phone, tablet and controller coverage remains open.
+
+### Atari ST and STE
+
+### Immersive Mode and loading
+
+- Choose **Play** or **Play in Immersive Mode** from Desktop or Console Mode and optionally remember the choice. The animated ST loading sequence is enabled by default for new settings. The seated intro slows down at the desk and hands the picture to the live CRT.
+- The game runs on curved glass inside a lit bezel. A narrow dark margin protects the corners. Light from the picture reaches the surround, keycaps respond to typing, and the lamp, its cable and shadows move with the wider cabinet. Supported Vulkan HDR output retains the bright CRT signal.
+- **Zoom** with the mouse wheel or move the right stick up and down. **Look around** by holding the middle mouse button or R3 while moving the mouse or stick. Release to recentre. Zooming out keeps the camera at the height of the screen.
+- The cabinet follows the selected F12 aspect setting. Electrical arcs and sound accompany the change. It stays wide when a room or title screen returns to 4:3. Fit uses the 32:9 cabinet. Supported portrait modes also offer 9:16 and 9:21.
+- The six themed desk environments also appear in the live ST screensaver. The tour adjusts to the viewport, reuses geometry across resizes and ignores incidental controller motion when checking for wake input.
+- The intro now prepares gameplay presentation before the film starts, reuses the display surface and keeps the fade moving during fast disk loading. In one Zynaps comparison at 3440×1440 on an RTX 4090, the measured gap between submissions fell from **486 to 35 ms** in normal play and **357 to 41 ms** at the desk. These results cover the handoff only. The separate resizing animation preloads its electrical sound when Immersive Mode starts. Keeping the fixed keyboard shadow when only the lamp moves reduced shadow-map draws from 100 to 51 in a 32:9 Zynaps test. All 85 frames matched the prior picture.
+
+### Disks and game setup
+
+- Atari ST disks start without the generic confirmation prompt. Built-in TOS can resume supported idle monochrome saves. The launcher recognises more verified game editions and disk combinations.
+- **Turrican II on Atari ST** keeps its existing Amiga imports in **F12 → Game options**. Place your supported Amiga ZIP or IPF in the Amiga folder or drop it onto the game window. Choose Amiga music, effects, pickup voices, positional sound and experimental art individually. First-start presets omit these media-dependent options, including on Ultra. Unmapped graphics and effects keep their ST originals.
+
+### Games and enhanced profiles
+
+- **Midwinter and Midwinter II** — Water follows the island and camera height, distant objects stay visible behind ridge joins, and the renderer prepares the selected anti-aliasing path earlier. Midwinter II retains 2× terrain during turns and discards stale startup views.
+- **Xenon II** — Fixed shots passing through enemies in the extra rows of Vertical Mode.
+
+- **Midwinter and Midwinter II** — Improved distant terrain, shoreline joins, motion and overlays. Optional Retro Waves animates the sea. Midwinter II can extend the sea to meet the beach in supported views.
+- **Interphase** — Objects near the right edge stay visible through wide turns.
+- **Turrican II** — Smooth Motion keeps the last valid artwork during late updates and anchors the HUD as the camera moves.
+- **Xenon** — Portrait mode fills the extended floor with matching deck tiles, removing repeated turret bases. Turrets and hatches now stay intact as they cross the top and bottom of the portrait view.
+
+- **Black Lamp** — Outdoor widescreen offers 16:9, 21:9 and Fit. Road enemies enter relative to the wider view. Smooth Motion follows sampled input, and Vulkan Full Screen moves the player, score, lives and health onto the playfield.
+- **Batman The Movie** — Steadier traffic, corrected ladder animation and a better anchored HUD. Infinite Lives covers supported stages. The vehicle profile gains Extended Gameplay.
+- **Mercenary III - The Dion Crisis** — Add 32:9, extend draw distance to 16× or 32× and open the cockpit sides. Optional STE-style shading, haze, moving skies, stars, ground textures, building windows, shuttle lights, shadows and spaceport markings change the look of Metis. Transitions into orbit and turns near walls keep more scenery continuous.
+- **Powermonger** — Compact HUD puts the captains over a square minimap and arranges 20 commands in two columns. The edge layout uses full-size captains. Changing layouts clears held presses. Grass colours and command artwork are more stable.
+- **Interphase** — Match Display, 25 and 50 fps choices track the requested rate more closely. Patterned faces, lighting changes, impacts and ellipses at the viewport edge hold together better.
+- **Elite and Frontier** — Updated help explains anti-aliasing with Vulkan, render resolution and display-rate Smooth Motion.
+- **Super Cars II** — Improved centring on long and narrow circuits and corrected car shading in mid-air.
+- **Buggy Boy** — More stable roads and objects at tunnel seams and after resolution, motion or width changes. Fit retains the last row on ultrawide displays.
+- **Stunt Car Racer and Armour-Geddon** — Fixed gaps in nearby road surfaces and camera height between track updates in Stunt Car Racer. Armour-Geddon places its horizon at the selected scenery range before camera rotation.
+- **Starglider and Starglider II** — Isolated mouse throttle input in the first game and improved orbital point motion in the sequel.
+- **Wizball and Turrican II** — Preserved Wizball sprite colours and improved Turrican II actor motion in the extended view.
+- **Carrier Command, Lords of Doom, Flood and Knights of the Sky** — Optional skips for supported manual, poster or insignia checks. The original prompts remain available.
+- **SkyChase** — Play the verified ST edition with two independent flight views, a central radar and pad controls for both pilots. Analog sticks follow the original pitch and roll ramps. Optional wider views, Smooth Motion, higher 3D resolutions, anti-aliasing, heavier wireframes and shaded jets with throttle-linked exhaust leave the instruments readable. Free Flight Fuel applies to the left pilot. Eleven achievements track native human matches.
+- **Xenon and Xenon 2** — Vertical Mode offers Original and Full player areas. Full extends movement into the extra visible rows. Formation activation, collisions, shots and ground objects follow the playable area. Xenon 2 supports both verified disk layouts, with corrected checkpoint gating, rear-shot clipping, ground-hit flashes, star ordering and multipart boss animation. Death shadows and respawn behavior retain their native timing. Indexed Vulkan rendering and Smooth Motion are available for the supported playfields.
+- **Fire and Ice** — Optional 16:9, 21:9 and Fit Window reveal more of the level. Wide Gameplay separately allows actors to activate and remain active across the wider view. Smooth Motion follows the camera and ordered actors, including jumps and animation changes. The original picture remains available for unverified frames. Steady Speed preserves the game's own timing. Verified idle waits can be batched without changing guest timing. Audio playback checks also cover tracks without a known duration.
+- **Entombed** — Widescreen, Fit Window and Smooth Motion extend the tomb view while keeping the bottom status strip in place. Wider views activate objects earlier. Independent cheats offer infinite lives, ammunition, reusable keys, extra hourglass time and starting supplies. Fourteen achievements cover the tombs and their exits.
+- **Lotus Turbo Challenge II** — Widescreen and Smooth Motion extend and animate roads, scenery, traffic and weather. Single-player Background Parallax separates cloud decks, skyline and weather across all eight courses, including the Night skyline and Marsh ridge and mist. Faster Race Drawing, Infinite Time and Always Advance are optional. The tyre manual check can be restored by turning off Skip Manual Check and restarting.
+- **Wings of Death** — Smooth Motion follows matched actors and terrain, including multi-part wings and animation changes. Auto Fire, Infinite Energy, Infinite Lives and Stage Select are separate options. Use the original two-disk STX set and swap when requested. The original play corridor remains intact.
+- **Knights of the Sky** — Adjustable mouse sensitivity and analog joystick steering use the game's native flight inputs. Wide cockpit and chase cameras, up to 8× draw distance, optional higher-resolution 3D, anti-aliasing and Smooth Motion follow the cockpit camera, including the horizon and chase-view aircraft. Menus and instruments retain their native presentation.
+- **Falcon and its Counterstrike and Firefight mission disks** — Widescreen and up to 8× draw distance extend the flight view. Updated cockpit rendering offers Smooth Motion, higher render resolutions and anti-aliasing, with mouse sensitivity choices. Falcon also offers separate ammunition, missile/bomb and fuel cheats.
+- **Darius +** — Keep the logo’s Space-key polling intact while sampled audio is active. The native input path no longer consumes the key before the logo can read it.
+- **Nigel Mansell's World Championship** and **Gunship** — Optional startup manual-check skipping leaves the original questions available when disabled.
+
+### Startup, disks and system compatibility
+
+- **BASIC** — Corrected built-in TOS printer/save defaults, mouse operands and Line-A forms for startup.
+- **Avalon** — Corrected STOS STE ROM detection and the desktop VBL handoff. **Droid** — Joystick fire no longer enters the demo direction lookup.
+- **Impact / Impact Menu 78** — Corrected console NUL handling for the music driver and preserved the interrupted scroller pointer. **Tracker** — TOS 1.00 ACIA continuations now reach keyboard packet dispatch. **Leader Board Tournament** — Joystick-plug responses are scoped to the matching handler.
+- **Pulsion 146 and Safari 1** — Corrected stack alignment after menu audio. **Fuzion 143** — Recover the damaged menu music order from the intact repeated phrase. **Pang (Vectronix 035)** — Corrected the loader directory scan and low BPB mirror for direct DMA.
+- **Hudson Hawk on Elite 21** — Retry the missing menu entry on the matching disk editions. **Football Director** — Launch the application instead of the screen-copy routine. **Ranx** — Start the verified executable before its helper overwrites its return site.
+- **Advanced Fruit Machine Simulator** — Avoid a stale OS timer request while TOS variables are overlaid. **The Immortal** — Resolve the play disk on a read/write GEMDOS open. **Mad Flunky** — Supply the expected synthetic ROM font. **Iron Lord** — Restore its native bootstrap with built-in TOS.
+- **Flood** — Offer the original start path without the poster check. **Blue War III** and **Total Eclipse** — Correct program placement around the supervisor stack and native boot Pexec respectively. **Championship Run** — Use the native desktop load base. **Starball** — Correct desktop load placement.
+- **Nibe** — Select the verified ST executable. **Star Trek** — Correct Line-A bounds and start the game program. **Ancient Art of War in the Skies** — Start SKIES.TOS from the verified first disk while retaining installer selection.
+- **Mickey Mouse** — Keep the bootstrap and live VBL clear of the unpack destination. **Jupiter** — Defer the exact stale ACIA callback during loader overwrite. **Special Forces** — Guard against torn floppy DMA address samples. **D-Bug 020** — Preserve the unpack jump across VBL interrupts.
+- **Megahawk UMS** — Launch UMS.PRG instead of FORMAT. Support sequential resources and validated icons. **Fuzion 157 Trex Warrior** — Start the verified menu program directly.
+- **Chariots of Wrath**, **Quadrel**, **ST Karate** and **Flying Shark** — Correct guarded VBL pointer handling, premature music toggles, the specific full-length STX read completion and program placement respectively.
+- **Gauntlet** — Pair the correct second disk. **Sokoban** — Select the real SCREEN.01. **Dal'X** — Support bounded packed files in memory. **Batman** — Recover the verified three-bit loader read. **The Shoe People** — Recover loader/menu and verified Trampy activity on the matching damaged disk. Later activity remains unverified.
+- **Adrenalin UK CD 07** — Keep one OS tick pending across the verified self-erasing loader jump. **Fantastic World and Star Command** — Correct the startup and disk-swap paths. Star Command reaches its interactive new-game prompt. **Masque** — Respect seek verification when choosing duplicate STX sector IDs. **High Roller** — Read DEMO.DAT on Disk 2. **Crime Does Not Pay** — Preserve the DMA prefix of oversized STX records.
+
+### Core and media improvements
+
+- Keyboard polling remains available when a game masks its interrupt. Vector probes leave the live CPU counters untouched. The original boot and gameplay input paths are retained for other games.
+- Built-in TOS now handles more accurate GEMDOS console reads, partial lines and seek position, file modes, free-block alignment, process return and resident allocation ownership. Supervisor calls preserve the proper return frame and callback registers. Trap frames respect the 24-bit address bus.
+- BIOS/XBIOS and hardware improvements cover keyboard and joystick packet dispatch, mouse operands, Line-A pattern planes and cursor state, VDI justified text, writable font chains, Shifter register readback, independently unchanged screen addresses, PSG port selection and bus timing.
+- STX reads respect recorded ID marks, address-only records, one-sided head stride and unformatted track revolutions. STT sector records are supported. Disk directory handling improves secondary-table recovery, missing-cylinder stride, blank entries, root length and literal wildcard names. Ambiguous protected writes are guarded.
+- Boot handling respects the SemaOS memory limit and supports explicitly labelled monochrome disks. Selected exact editions can use 1 MiB. Reset headers, keyboard tables, BIOS vectors and open-bus reads more closely match the built-in TOS paths. Archive members can be restored without altering the user's media.
+- Enhanced rendering uses supported Vulkan paths with original-picture fallback where a frame cannot be validated. Options vary by game and edition. Some wider playfields change when enemies become active. Smooth Motion and picture-only settings preserve game logic and sound.
+
+### More game and disk fixes
+
+- **Wipe Out and Bonanza Bros** benefit from corrected floppy interrupt and missing-sector status handling. **The Power, Yolanda and Fire Mission** get fixes for timers or sample playback.
+- **Circus Games** selects the correct AUTO program when names repeat. **Transworld, I.S.S., Titan, MicroLeague and Outzone** get directory, title matching, program placement or resource alignment fixes. **Arcade Trivia Quiz, Trivial Pursuit and Explora II** get input, selection or sample-read corrections.
+- **Steve Davis and Tournament Golf** get past an AUTO startup fault. **Bubbles** reaches its menu, though leaving it idle can still produce a blank display. **Dragon’s Lair III** starts the game on the recognised disk instead of its check utility.
+- **Maddog Williams** can use a locally supplied matching CHAPTER.3 file to recover a damaged room. **Touring Car Racer** can use matching local data for its Toyota preview. These files are not included.
+- **MIDI Maze II, Mummies Playtime, Meurtre and Snooker** have fixes for specific disk variants. Compilation and demo fixes also improve STOS mouse dispatch, compressed track recovery and launch paths for **Artura and Poker Dice**.
+- Matching damaged disks can receive corrections in guest memory. The original disk is preserved. Use `--original-disk` to bypass the compatibility registry.
+
+### SemaPaint Studio
+
+- Eight desktop tabs in Dark and GEM organise drawing, stencils, sheets, transformations, sprites, maps and tiles. Preview ST and STE palettes, save colour cycles in SPT v4 and edit PI2, PI3 and SPU artwork.
+- Arrange up to 64 frames on four film tracks. Save SPF projects, export GIF or uncompressed full-screen SEQ, preview linked Maker work and follow SemaSynth rows. Touch keeps the combined view.
+
+### SemaSynth Studio
+
+- **Write for three or six voices.** The standard ST uses one YM chip. Super ST adds a second virtual YM. All six lanes support tracker editing, noise, two effects columns, automation, mute, solo, MIDI and per-position transpose.
+- **Arrange by ear or by grid.** Drag named sections and individual voice clips, select nonadjacent clips with Shift, preview destinations and undo a group move in one step. Repeat or remove ranges, insert space and cue by row. Region tools work across patterns.
+- **Compose in the piano roll.** Add chords, arpeggios, retriggers, rhythmic fills, step levels, tempo-preserving swing, echoes and canons. Store named phrases and add harmony in released gaps. The scale guide, Events, Master timeline and printable Score offer different views of the piece.
+- **Design sounds.** A wider patch browser shows envelopes, channel use and instrument details. Chip Lab adds starter sounds, timed register pairs, noise sequences, draft recovery and checks for competing uses of a chip. Jump from a warning to the affected voice on either bank.
+- **Record and edit.** Use pre-roll, a click, punch ranges, multiple takes, STE sample capture, MIDI expression, custom banks and program libraries. Fixes cover overlapping notes, pedal releases, port changes, event insertion, hidden rows, interpolation and undo.
+- **Mix and share.** The stereo Mix workspace supports six lanes, linked stems, takes, comping, fades and bounce. Collect referenced WAVs in a portable folder or relink missing files. Save and backup failures are handled before switching projects.
+- **Export and check.** Export audio, MIDI and WAV stems. Checked stock ST SNDH export compares emulated replay across subtunes and repeats. A six-voice piece requires two chips. Archive imports can sound different from their source even when register snapshots agree.
+- Dark and GEM themes gain framed graphs, clearer labels, native icons, animated tab and drag feedback, reduced motion and safer cancellation when focus changes.
+
+### Atari consoles
+
+The three cartridge systems each have a native core, branded home, large printed titles when cover artwork is missing and a five-second launch sequence. The cartridge seats with a click and the workbench CRT becomes the game display. Saved CRT optics, narrow reflective trim and light-gun aiming bounds follow the picture.
+
+### Atari 2600 - SemaGrain
+
+- Joystick and paddle support, cartridge hardware compatibility and illustrated paper inserts. Checks cover 14 cartridge editions, including Adventure, Breakout, Kaboom!, Pitfall II, River Raid and Warlords.
+
+### Atari 5200 - SemaKey
+
+- Use the keypad during play. The display crop recognises stable borders while protecting sparse score rows. Ten checked editions include Centipede, Defender, Pac-Man and Super Breakout.
+
+### Atari 7800 - SemaSprite
+
+- Controller and light-gun support with aiming tied to the active CRT. Twelve checked editions include Ballblazer, Barnyard Blaster, Crossbow, Food Fight, Galaga and Ninja Golf.
+
+### Other systems
+
+### PlayStation - SemaPlay
+
+- First-start setup and Game options now use the same picture and sound presets. Low, Medium, High and Ultra step through supported resolution, geometry and anti-aliasing options. In Alien Trilogy, Original uses Original PS1 and the other presets use SemaTor 3D. Aspect ratio remains an independent choice.
+- Alien Trilogy setup exposes its supported widescreen and motion options alongside the game’s enhancement settings. Wider views remain experimental at 21:9 and 32:9, with the inventory at its original proportions.
+
+### Mega Drive / Genesis - SemaDrive
+
+- First-start setup follows the selected cartridge’s available options and visible choices. Altered Beast’s separate music and effects setting is linked correctly in setup.
+- Sonic widescreen and Road Rash Smooth Motion choices are saved and restored per game.
+
+### Master System, Game Gear and other Sema8 systems
+
+- A game without its own picture mode follows the shared CRT and bezel preference. Choosing a picture mode for that game preserves its override.
+- Game Gear likewise keeps a game’s own LCD or picture selection when one is set.
+
+### Amiga - SemaBench and SemaSynth
+
+- A confirmation prompt returns for unverified Amiga games.
+
+- Amiga music opens in the separate SemaBench workspace. Open a module as a song or collect its instruments, with Amiga sample editing kept separate from the Atari YM studio.
+- Importing a replacement song protects the previous draft. Adding samples keeps the current arrangement, and a failed or cancelled import leaves it intact.
+
+
+### Achievement changes
+
+- 90 new Atari ST achievements across Batman The Movie, Black Lamp, Entombed, Knights of the Sky, Lotus Turbo Challenge II, Mercenary III, SkyChase and Wings of Death.
+
 ## 1.2.0 — Languages, library and handheld controls
 
 - **Languages.** First-time setup offers English, French, Spanish, German, Italian and Polish. The setting also applies to Session, Game Options, achievement descriptions and per-game help. Change it later in SemaOS Settings.
