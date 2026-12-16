@@ -16,7 +16,7 @@ Choose your platform in the [release downloads](https://sirbaron.github.io/SemaT
 | --- | --- |
 | **Windows x64** | Extract the Windows ZIP and run `Install SemaTor.exe` for a per-user install. Open `SemaTor.exe` directly for portable use. |
 | **Linux x86-64 or ARM64** | Extract the matching ZIP and run `sh install.sh` from the extracted folder. The installer uses Python 3. |
-| **Android ARM64** | Upgrading from 1.2.0? Download the APK directly and install it over the existing app to keep your data. The previous updater cannot handle this larger download. |
+| **Android ARM64** | From 1.2.0, use the built-in updater or install the APK over the existing app. Already on 1.2.1? Install the smaller APK manually to reclaim space. Keep the app installed to preserve your data. |
 | **AYN Thor with SemaOS** | Use the built-in updater. First-time setup uses the separate Thor SemaOS image. |
 
 1. Open SemaTor and choose your language and system.
