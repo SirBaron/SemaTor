@@ -32,7 +32,11 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.4
+## New in 1.2.5
+
+Immersive Mode keeps the monitor moving smoothly through launch and restores the recessed mouse and joystick ports on the SemaTor 68X. **Black Lamp** has steadier character movement with Smooth Motion, and **Console Mode** lets you switch systems while the library is still scanning.
+
+## Added in 1.2.4
 
 - **Five Atari ST games** get Smooth Motion and 51 achievements. Super Hang-On and James Pond II – Codename RoboCod also support widescreen up to 32:9 and Fit.
 - **Immersive Mode** adds the SemaTor 68X badge, a more detailed case and recessed power and floppy lights that glow on the surrounding plastic.

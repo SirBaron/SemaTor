@@ -1,3 +1,19 @@
+## 1.2.5 — Smoother launches, Black Lamp and Console Mode
+
+### Immersive Mode
+
+- The monitor keeps moving at your selected frame rate until it finishes changing shape, even when the launch fade ends or Instant floppy loading is active.
+- The disk intro and seated view skip more hidden geometry. On High, the renderer waits until the keyboard is visible to refresh its shadows.
+- The mouse cable now runs through a moulded recess under the SemaTor 68X. Both nine-pin sockets have clear openings, and the rubber foot stays on the lower shell when you lift the keyboard.
+
+### Atari ST games
+
+- **Black Lamp** has less sideways jitter on the player and enemies with Smooth Motion enabled. Movement now follows the character as the animation changes pose.
+
+### Console Mode
+
+- You can switch systems with **LB/RB** or the on-screen arrows as soon as the library scan finds games for another system. You can keep browsing while the scan finishes.
+
 ## 1.2.4 — Five enhanced Atari ST games and the SemaTor 68X
 
 ### Atari ST games
