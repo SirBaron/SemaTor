@@ -32,7 +32,13 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.2
+## New in 1.2.3
+
+On Android, swipe left or right to switch systems or tap the larger arrows. Console Mode has sharper text, and the 3D floppy intro now starts at Low detail and 50% resolution on new installations. You can change both under **Settings → Immersive Mode**.
+
+Take a closer look at the SemaTor ST in Immersive Mode. The case now has a recessed floppy slot, a separate eject button and a vented underside. The keyboard, mouse and side ports have also been refined.
+
+## Added in 1.2.2
 
 The Desktop Play dialog stays visible above game covers. In Console Mode, select **Update available** with L3, F9 or a tap to read the changelog and choose when to update. Open **Settings → Immersive Mode** in Desktop or Console Mode to set desk graphics, frame rate, resolution and camera hints. While seated, press **Scroll Lock** for flyby. On Medium or High, press **X** to explore the ST interior. **Esc** returns you to the chair.
 

@@ -1,3 +1,18 @@
+## 1.2.3 — Android Console Mode and Atari ST desk details
+
+### Android
+
+- Console Mode draws menus at the phone’s pixel resolution on typical landscape displays at default zoom. Small labels use sharper lettering.
+- The system arrows are larger and easier to tap. Swipe left for the next system or right for the previous one on Home, in a game library or in Settings. The home tile row still scrolls through shortcuts.
+- The Atari ST disk intro now uses the selected graphics detail. Android defaults to **Low** and **50%** resolution for the 3D scene, cutting its pixel count by about three quarters. Existing choices are preserved. Change them under **Settings → Immersive Mode**. Menus and standard gameplay keep their own resolution.
+
+### Atari ST and STE
+
+- The SemaTor desk model has a recessed floppy slot, a separate eject button, moulded disk symbols and a disk that sits deeper in the drive.
+- The keyboard has clearer legends. The mouse has a slimmer shell, and the MIDI sockets and cartridge slot have new surrounds and markings.
+- The case has reshaped vents, a vented underside, rubber feet, screw seats, a SemaTor identification plate and controller symbols beside the recessed sockets.
+- A new **50%** desk resolution option halves the width and height of the live 3D scene. Desktop keeps its original graphics defaults.
+
 ## 1.2.2 — Console updates, Desktop Play and Immersive Mode
 
 ### Desktop and Console Mode
