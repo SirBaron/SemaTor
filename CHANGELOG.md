@@ -1,3 +1,18 @@
+## 1.2.4 — Five enhanced Atari ST games and the SemaTor 68X
+
+### Atari ST games
+
+- **Super Hang-On**, **James Pond II – Codename RoboCod**, **Silkworm**, **Paradroid ’90** and **Cadaver** now have GPU Smooth Motion on supported Vulkan setups. Together they add 34 optional settings and 51 achievements. The enhancements start switched off.
+- **Super Hang-On** and **RoboCod** support 16:9, 21:9, 32:9 and Fit. Races open up beyond the original road view. RoboCod follows the available map and keeps fixed boss arenas at their original width.
+- RoboCod’s moving platforms stay together as they change direction. Large bosses and mirrored characters move more smoothly. Silkworm keeps its attack timing and native screen edges through all eleven waves.
+- **Super Hang-On**, **Silkworm**, **Paradroid ’90** and **Cadaver** have separate music and sound effects controls.
+- **Cadaver** can now load the Great Tower and display its walls correctly on the affected M3 levels disk. Disk Compatibility also restores Level 3 colours. Recovering the damaged status panel requires a matching local Amiga copy. Load a save from before entering the affected level. The original disks stay unchanged.
+
+### Immersive Mode
+
+- The desk computer has a brushed silver **SemaTor 68X** badge, reshaped rear vents, clearer key legends and finer detail on the drive and mouse. The lower shell now closes around the front corners and recessed controller ports.
+- The green power and amber disk lights shine through recessed lenses and cast a soft glow on the case at every detail level. The amber glow follows floppy activity and fades away at idle.
+
 ## 1.2.3 — Android Console Mode and Atari ST desk details
 
 ### Android

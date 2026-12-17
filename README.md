@@ -32,7 +32,12 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.3
+## New in 1.2.4
+
+- **Five Atari ST games** get Smooth Motion and 51 achievements. Super Hang-On and James Pond II – Codename RoboCod also support widescreen up to 32:9 and Fit.
+- **Immersive Mode** adds the SemaTor 68X badge, a more detailed case and recessed power and floppy lights that glow on the surrounding plastic.
+
+## Added in 1.2.3
 
 On Android, swipe left or right to switch systems or tap the larger arrows. Console Mode has sharper text, and the 3D floppy intro now starts at Low detail and 50% resolution on new installations. You can change both under **Settings → Immersive Mode**.
 
