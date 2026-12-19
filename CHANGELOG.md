@@ -1,3 +1,23 @@
+## 1.2.6 — Easier system switching, clearer scanning and library fixes
+
+### Library and first-time setup
+
+- First-time users see a dismissible **Click here to change systems** callout anchored to the system switcher until they switch systems or dismiss it.
+- While a library scan runs, a non-blocking panel on the desktop background (under open windows, with only **Stop** clickable) shows live totals per system and stays briefly as a summary with one-click switches when done. Console Mode and phone show matching progress and summaries.
+- Every home's Games window shows an **Also in your library** strip when other systems have games. When a home is empty but other systems have games, it lists direct buttons to open those systems.
+- The **Atari Consoles** card in Choose your library now shows the SemaGrain, SemaKey and SemaSprite logos, like every other system card.
+- Desktop **Add a folder…** now opens your system's native folder picker and falls back to SemaOS Explorer when needed.
+- The guided tour now explains that each system has its own desktop, adding folders once scans every supported system, and how to switch systems.
+
+### Windows and library pathing
+
+- Explorer, the in-app file picker and Settings **Browse** now let you step up from a drive root to a **Drives** view on Windows to switch between drives (for example `C:` to `D:`).
+- A library folder stays available when one of its subfolders can't be opened, such as System Volume Information on a drive root, a very deep folder or a name outside your Windows language. That subfolder is skipped and the scan reports skipped files instead of marking the whole folder Offline.
+- Moving a portable SemaTor folder no longer walks `Media/` onto itself on startup, and skipping or closing during boot keeps the window responsive if a saved folder is on a disconnected network drive.
+- OneDrive Files-On-Demand folders and saves are now handled properly, and external Atari 2600/5200/7800 `.rom` files, mixed-folder Amstrad CPC `.dsk` images and external PlayStation folders are detected accurately.
+- Faster startup and folder browsing on offline network shares and large folders, support for ZIP archives over 2 GiB on Windows, and responsive waiting when stopping a Jukebox import.
+- On Windows, SemaTor shows its own name in Task Manager and Windows messages instead of POSIX WinThreads for Windows, and Windows 10/11 can open games in very deep folders when long paths are enabled.
+
 ## 1.2.5 — Smoother launches, Black Lamp and Console Mode
 
 ### Immersive Mode

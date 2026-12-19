@@ -32,7 +32,11 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.5
+## New in 1.2.6
+
+Easier system switching with a dismissible first-run callout and cross-system Games strip, a non-blocking desktop scan panel with live per-system counts, Windows Drives navigation, OneDrive and long-path fixes, and SemaTor.exe naming.
+
+## Added in 1.2.5
 
 Immersive Mode keeps the monitor moving smoothly through launch and restores the recessed mouse and joystick ports on the SemaTor 68X. **Black Lamp** has steadier character movement with Smooth Motion, and **Console Mode** lets you switch systems while the library is still scanning.
 
