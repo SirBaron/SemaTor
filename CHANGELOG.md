@@ -1,3 +1,8 @@
+## 1.3.1 — Lotus III horizon fix
+
+- Fixed a flashing pale line between the skyline and the grass in Lotus III on Atari ST. Smooth Motion now changes the colours at the horizon in step with the scenery. The fix works with Background Parallax on or off.
+- You can keep your current F12 settings. Race timing, controls and saved games are unchanged.
+
 ## 1.3.0 — 77 game profiles, 833 achievements and expanded system compatibility
 
 
