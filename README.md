@@ -32,7 +32,11 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.2.6
+## New in 1.3.0
+
+Open F12 in a supported game to try the new options. This release adds 49 Atari ST and STE profiles, enhancements for 28 Amstrad CPC games and 833 achievements across both platforms. It also improves compatibility for the CPC, ZX Spectrum and Commodore 64. [See the full list of games and their options](https://github.com/SirBaron/SemaTor/releases/tag/v1.3.0).
+
+## Added in 1.2.6
 
 Easier system switching with a dismissible first-run callout and cross-system Games strip, a non-blocking desktop scan panel with live per-system counts, Windows Drives navigation, OneDrive and long-path fixes, and SemaTor.exe naming.
 

@@ -1,3 +1,124 @@
+## 1.3.0 — 77 game profiles, 833 achievements and expanded system compatibility
+
+
+- Changes since 1.2.6 include **49 new Atari ST and STE game profiles**, **28 Amstrad CPC games with enhancements** and **833 achievements** across those games. Open F12 while playing a supported edition to see its options. Each entry lists the game’s achievement count and available options.
+
+### Gameplay and graphics
+
+- Smooth Motion uses the GPU to draw intermediate positions for supported moving objects. It keeps the original game timing and falls back to native pictures when it cannot predict a scene reliably. Coverage varies by game, scene and hardware.
+- Ghouls ’n Ghosts keeps the wide camera inside the level at both ends. Marble Madness keeps Full Course visible when the timer changes. Obsession can show the full pinball table and score. Dragon Breed can show the taller playfield. Legends of Valour adds a wider view and dashboard field of view controls. During turns, the enhanced view uses a complete scene when the original display contains parts of two frames.
+- RBI Baseball 2 expands the fielding view and keeps batting at its original width. Lotus III supports up to 21:9. Fixed arenas and puzzle boards retain their authored boundaries. Star Raiders extends the forward view for targets and effects. The cockpit and flying dust stay in the original central area, so the sides can be empty in open space.
+- Added game-specific music and effects controls, restored interrupted music voices in supported games and improved audio state after loading saves. Added touch layouts and more precise mouse controls for selected games.
+- Bob Winner now predicts the opponent separately from the player and checks the next pose before drawing it. It keeps a valid prediction available while the next one is being calculated and clears old predictions when loading a save. Warhawk starts predicting movement earlier and keeps the first refresh aligned with the game’s original frame. Pang keeps the bubble intact when a rising harpoon changes the sprite layout. Defenders of the Earth keeps scrolling smoothly behind the side borders in 4:3. Improved rival positioning in Lotus III, scaling in Hard Drivin’ II and the timing of movement in Operation Wolf, Dive Bomber and European Football Champ. CPC games including Dizzy now draw moving sprites with finer positioning and smoother edges. Achievement popups use more consistent text sampling and colour blending across Vulkan drivers.
+
+### Menus, library and saves
+
+- Redesigned Settings across the system desktops with grouped navigation, clearer icons, theme-aware colours, two-column controls and inline display settings. Refined GEM, SemaBench and Atari 2600 styling, text fitting, backup controls and first-start hints.
+- Expanded the profile catalogue to handle up to 65,536 entries. Fixed missing F12 options and corrected default mouse sensitivity descriptions. GPU-dependent controls reflect renderer availability.
+- Added exact disk matching for supported CPC achievements, including archived games. Offline CPC cheats are session settings. Prevented demo unlocks in Everyone’s a Wally and tied the Dynamite Dan II energy award to a pickup.
+- Improved recognition of alternate ST releases including RoboCod, Silkworm, Oids and Super Hang-On. Distinguished Shufflepuck Cafe from North & South and improved companion-disk handling for Dive Bomber. SunDog now checks actual takeoffs and landings for achievements and can find older disk-based saves when the name index is missing.
+
+### Existing games and reliability
+
+- MicroProse Golf remains playable with its original settings while its ST enhancements and achievements are on hold. Fixed Super Cars II cars drawing over bridge railings during interpolated movement. Fixed stale game data during background rendering in Dungeon Master and OutRun, and kept Buggy Boy’s 60 Hz setting consistent across resets.
+- Reduced startup memory pressure in the combined desktop build and isolated background prediction from live sound and profile state. Fixed inaccurate lengths in recorded WAV files when a picture test exits early.
+- Added checks for disk contents when identifying alternate and protected media. Keep your original game disks and use the supported disk pairs for multi-disk games.
+
+### Compatibility
+
+- **Atari ST and STE** — Fixed open-border display and video counter behaviour, interrupt handling, timer stalls affecting music, sound command timing, joystick polling and held Fire after restore. Improved mouse callbacks, floppy handling, desktop graphics and disk loading. Fixes include Doodle Bug loading, The Last Ninja combat, Operation Wolf disk changes, Space Harrier side panels and SunDog window redraws.
+- **Amstrad CPC** — Improved BASIC program loading, quoted text, self-modifying programs, error handling, file and directory commands, disk file lengths, firmware calls and timed events. Improved banked memory handling for cheats and motion. In 1942, terrain now scrolls in smaller steps between frames, including where new scenery enters at the top.
+- **ZX Spectrum** — Expanded built-in 48K and 128K firmware support for BASIC execution, expression stacks, variables, text and graphics output, keyboard input, channel handling and error recovery.
+- **Commodore 64** — Improved BASIC strings, arrays, loops, DATA, INPUT, line handling, memory sharing with machine code and KERNAL calls. Improved serial loading and disk filename handling.
+- **PlayStation** — Improved BIOS calls, interrupt and controller handling, timers, thread switching, disc directories, boot settings and GPU and CD synchronization.
+
+### Atari ST and STE
+
+- The list groups related F12 options and combines supported editions. The available widths and settings depend on the edition and scene.
+
+- **Alpha Waves** (12 achievements) — Skip manual check, Smooth Motion, Render resolution, Anti-aliasing, Widescreen, Unlimited time, Extra flight points.
+- **Backlash** (10 achievements) — Infinite lives, Rapid fire, Separate music and effects, Smooth Motion, Widescreen.
+- **Bob Winner** (10 achievements) — Infinite lives, Infinite energy, Separate music and effects, Survive fatal hits, Smooth Motion.
+- **Bomb Jack** (10 achievements) — Infinite lives, Invincibility, Quick power coin, Longer power, Smooth Motion, Separate music and effects, Round select.
+- **Continental Circus** (13 achievements) — Infinite time, No collisions, Unlimited continues, Always qualify, Auto accelerate, Separate music and effects, Smooth Motion, Widescreen.
+- **Defenders of the Earth** (10 achievements) — Infinite lives, Infinite energy, Hold to fire, Power blaster, Smooth Motion, Separate music and effects, Widescreen.
+- **Dive Bomber** (11 achievements) — Separate music and effects, Infinite ammo, No damage, Infinite time, Skip intro, Open sight, Smooth Motion.
+- **Doodle Bug** (14 achievements) — Smooth Motion, Widescreen, Separate music and effects, Infinite energy, Infinite lives, Infinite continues.
+- **Dragon Breed** (12 achievements) — Separate music and effects, Infinite lives, Unlimited time, Rider shield, Smooth Motion, Full playfield.
+- **Dragon Scape** (10 achievements) — Free flight, Free fire, Collision shield, Separate music and effects, Smooth Motion, Widescreen.
+- **Dyna Blaster** (12 achievements) — Infinite lives, Invincible, Infinite time, Separate music and effects, Widescreen, Smooth Motion, Full arena.
+- **European Football Champ** (10 achievements) — Infinite time, Short matches, Widescreen, Smooth Motion, Separate music and effects.
+- **Flight of the Intruder** (12 achievements) — Smooth Motion, Render resolution, Anti-aliasing, Widescreen, Draw distance, Systems armour.
+- **Gauntlet** (10 achievements) — No health drain, Invincibility, Keys are not used up, Potions are not used up, Widescreen, Smooth Motion, Separate music and effects.
+- **Ghouls 'n' Ghosts** (12 achievements) — Infinite lives, Invincible, Infinite time, Level skip, Separate music and effects, Widescreen, Smooth Motion.
+- **Hard Drivin' II** (12 achievements) — Separate music and effects, Smooth Motion, Render resolution, Anti-aliasing, Widescreen, Draw distance, Mouse sensitivity, Infinite time.
+- **Head Over Heels** (17 achievements) — Separate music and effects, Smooth Motion, Infinite lives, Invincibility, High jump.
+- **Indy Heat** (12 achievements) — Separate music and effects, Smooth Motion, Infinite turbos, Infinite fuel, Infinite credits.
+- **Klax** (10 achievements) — No drop penalty, Wider catch, Practice speed, Unlimited continues, Smooth Motion, Separate music and effects.
+- **Leander** (11 achievements) — Infinite lives, Infinite armour, Level skip, Separate music and effects, Widescreen, Smooth Motion.
+- **Legends of Valour** (12 achievements) — Separate music and effects, Mouse sensitivity, No hunger, No thirst, Safe sleep, Wider field of view, Widescreen.
+- **Lethal Xcess** (15 achievements) — Infinite lives, Invincible, Rapid fire, Separate music and effects, Smooth Motion, Full playfield.
+- **Lotus III - The Ultimate Challenge** (10 achievements) — Skip manual check, Stronger brakes, Infinite time, Infinite fuel, Widescreen, Separate music and effects, Smooth Motion, Background parallax, Faster race drawing, Always advance.
+- **Marble Madness** (13 achievements) — Infinite time, Separate music and effects, Full course, Smooth Motion, Skip a course.
+- **Metal Mutant** (15 achievements) — Separate music and effects, Smooth Motion, Infinite energy.
+- **Midnight Resistance** (10 achievements) — Infinite lives, Invincibility, Infinite ammo, Infinite backpack, Widescreen, Smooth Motion, Separate music and effects.
+- **Millennium 2.2** (12 achievements) — Separate music and effects, Backup power, Double mining, Fast research, Fast production, Infinite shields, Render resolution, Anti-aliasing, Widescreen, Smooth Motion, Smooth 3D 50 fps, Smooth 3D 25 fps.
+- **Obsession** (10 achievements) — Infinite balls, No tilt, Quick plunger, Separate music and effects, Full table, Smooth Motion.
+- **Operation Stealth** (12 achievements) — Separate music and effects, Smooth Motion.
+- **Operation Wolf** (15 achievements) — Smooth Motion, Widescreen, Unlimited bullets, Unlimited grenades, Quick grenades, Unlimited health, Camp crash fix, Mouse sensitivity.
+- **Ork** (14 achievements) — Infinite lives, Infinite energy, Infinite ammo, Cheat keys, Separate music and effects, Smooth Motion, Widescreen.
+- **Pang** (15 achievements) — Infinite lives, Infinite time, Separate music and effects, Bubble shield, Smooth Motion, All destinations.
+- **Pit-Fighter** (14 achievements) — Infinite credits, Cheat keys, Separate music and effects, Smooth Motion, Widescreen.
+- **Premier Manager 2** (14 achievements) — Free ground work, Fast construction, Direct pointer, Separate music and effects.
+- **RBI Baseball 2** (10 achievements) — Three ball walks, Two strike baseball, Two out innings, Separate music and effects, Smooth Motion, Widescreen.
+- **Rod-Land** (11 achievements) — Infinite lives, Contact shield, Separate music and effects, Smooth Motion.
+- **Shufflepuck Cafe** (12 achievements) — Smooth Motion, Steadier paddle, Slower returns, First to five, Practice defence, Mouse sensitivity.
+- **Son Shu Shi** (14 achievements) — Infinite lives, Unlimited time, Full energy, Smooth Motion, Full playfield, Separate music and effects.
+- **Space Harrier** (12 achievements) — Infinite lives, Invincible, Infinite continues, Separate music and effects, Widescreen, Smooth Motion.
+- **Star Raiders** (11 achievements) — Infinite energy, Widescreen, Smooth Motion, Draw distance.
+- **SunDog: Frozen Legacy** (10 achievements) — Direct pointer, Flight fuel reserve.
+- **The Adventures of Robin Hood** (14 achievements) — Skip manual check, Separate music and effects, Smooth Motion, Free gifts, No bow penalty.
+- **The Bard's Tale** (12 achievements) — No spell cost, Long light, Quiet houses, Direct pointer, Separate music and effects.
+- **The Last Ninja** (12 achievements) — Smooth Motion, No combat damage, Infinite lives.
+- **The Sentinel** (12 achievements) — Shield, Free construction, Smooth Motion, Render resolution, Anti-aliasing, Widescreen, Mouse sensitivity.
+- **Treasure Island Dizzy** (12 achievements) — Invincible, High jump, Air control, Separate music and effects, Smooth Motion.
+- **Warhawk** (17 achievements) — Separate music and effects, Smooth Motion, Infinite energy, Auto fire.
+- **Warlock the Avenger** (15 achievements) — Contact protection, Safe river, Unlimited spells, Separate music and effects, Smooth Motion, Widescreen.
+- **Wizkid - The Story of Wizball II** (12 achievements) — Infinite lives, Infinite energy, Smooth Motion, Separate music and effects, Round select.
+
+### Amstrad CPC
+
+- All 28 titles have Smooth Motion controls. The list shows offline assists for supported disks. Cauldron 2 uses the UK alternate disk for the cheats. Both supported UK disks have achievements.
+
+- **1942** (12 achievements) — Infinite lives, Infinite rolls.
+- **1943** (6 achievements) — Infinite energy (P1), Infinite loops (P1).
+- **ATV Simulator** (11 achievements) — Unlimited time.
+- **Barbarian 1** (12 achievements) — Infinite health (Mode 1).
+- **Bruce Lee** (10 achievements) — Infinite lives, Infinite energy.
+- **Bubble Dizzy** (5 achievements) — Infinite lives.
+- **Cauldron** (16 achievements) — Infinite lives.
+- **Cauldron 2** (20 achievements) — Infinite lives, Infinite magic.
+- **Chuckie Egg** (14 achievements) — Infinite lives.
+- **Defend or Die** (5 achievements) — Infinite lives, Infinite smart bombs.
+- **Dizzy - Prince of the Yolkfolk** (5 achievements) — Infinite lives, Infinite energy.
+- **Dizzy - The Ultimate Cartoon Adventure** (15 achievements) — Infinite lives.
+- **Dynamite Dan** (5 achievements) — Infinite lives.
+- **Dynamite Dan 2** (5 achievements) — Infinite energy.
+- **Elidon** (5 achievements) — Infinite lives.
+- **Everyone's a Wally** (5 achievements) — Infinite lives, Infinite endurance.
+- **Fantasy World Dizzy** (5 achievements) — Infinite lives.
+- **Fast Food Dizzy** (5 achievements) — Infinite lives.
+- **Gryzor** (5 achievements) — Infinite lives.
+- **Island of Dr. Destructo** (5 achievements) — Infinite lives, Unlimited days.
+- **Jack and the Beanstalk** (5 achievements) — Infinite lives.
+- **Jack the Nipper** (5 achievements) — Infinite lives, Prevent nappy rash.
+- **Jack the Nipper in Coconut Capers** (5 achievements) — Infinite lives.
+- **Jet Set Willy** (14 achievements) — Infinite lives.
+- **Magicland Dizzy** (5 achievements) — Infinite lives, Infinite energy.
+- **Manic Miner** (21 achievements) — Infinite lives, Full air while collecting.
+- **Spellbound Dizzy** (5 achievements) — Infinite lives, Infinite energy, No fall damage.
+- **Treasure Island Dizzy** (5 achievements) — Invincible.
+
 ## 1.2.6 — Easier system switching, clearer scanning and library fixes
 
 ### Library and first-time setup
