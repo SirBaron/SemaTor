@@ -15,7 +15,7 @@ Choose your platform in the [release downloads](https://sirbaron.github.io/SemaT
 | Platform | Installation |
 | --- | --- |
 | **Windows x64** | Extract the Windows ZIP and run `Install SemaTor.exe` for a per-user install. Open `SemaTor.exe` directly for portable use. |
-| **Windows ARM64 (experimental)** | Extract to a new folder and run `SemaTor.exe` directly. The installer can replace an existing x64 installation. |
+| **Windows ARM64** | Extract to a new folder and run `SemaTor.exe` directly. The installer can replace an existing x64 installation. |
 | **Linux x86-64 or ARM64** | Extract the matching ZIP and run `sh install.sh` from the extracted folder. The installer uses Python 3. |
 | **Android ARM64** | Use the built-in updater or install the APK over the existing app. Keep the app installed to preserve your data. |
 | **AYN Thor with SemaOS** | Use the built-in updater. First-time setup uses the separate Thor SemaOS image. |
@@ -33,7 +33,13 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.2
+## New in 1.3.3
+
+Onslaught now has Smooth Motion in boss battles, wider enemy and item entry points, and fixes for fortress parallax, the skyline and Infinite Energy. Starglider II keeps its enhanced view when you enter planetary tunnels.
+
+Windows ARM64 now ships with the other downloads and has a signed in-app update. Snapdragon gameplay and display timing still need hardware testing.
+
+## Added in 1.3.2
 
 Windows now detects adaptive refresh support on the game monitor and includes saved display and pacing settings in Alt+F12 diagnostics. There is also an experimental native Windows ARM64 download for testers.
 

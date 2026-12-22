@@ -1,3 +1,12 @@
+## 1.3.3 — Onslaught and Starglider II on Atari ST
+
+- Onslaught now uses Smooth Motion in temple boss battles, including the boss’s moving arms, the player and projectiles. The arena keeps its original size.
+- Onslaught enemies and falling items now enter across the wider playfield instead of appearing at the old 4:3 edges.
+- Fixed fortress cloud parallax and a floating skyline that could remain after switching Background Style back to Classic.
+- Onslaught’s Infinite Energy now protects the player during temple battles too.
+- Starglider II now keeps enhanced rendering, widescreen and Smooth Motion active when you fly into planetary tunnels.
+- Windows ARM64 is included alongside Windows x64, Linux x64, Linux ARM64 and Android ARM64. Snapdragon gameplay and display timing still need hardware testing.
+
 ## 1.3.2 — Windows display detection and diagnostics
 
 - Windows now checks the game monitor for adaptive refresh support when Variable refresh screen is set to Auto. Choose Yes manually if your monitor supports VRR but detection misses it.

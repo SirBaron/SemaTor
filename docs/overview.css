@@ -97,7 +97,8 @@ h2 { font-size: clamp(2.4rem,5vw,4.7rem); line-height: 1.03; font-weight: 770; l
 .theme-panel > a { display: block; }
 .theme-panel figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; padding: 11px 15px; }
 .theme-panel figcaption span { font: .71rem/1.5 var(--mono); color: var(--muted); align-self: center; }
-.systems-grid, .download-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.systems-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.download-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,210px),1fr)); }
 .computer { position: relative; border: 1px solid var(--line); border-top: 3px solid var(--card-accent); padding: clamp(17px,2.3vw,27px); background: var(--panel); }
 .computer .computer-name { color: var(--card-accent); }
 .computer-amiga { --card-accent: #ffd59b; }
