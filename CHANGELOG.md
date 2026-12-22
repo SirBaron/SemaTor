@@ -1,3 +1,10 @@
+## 1.3.2 — Windows display detection and diagnostics
+
+- Windows now checks the game monitor for adaptive refresh support when Variable refresh screen is set to Auto. Choose Yes manually if your monitor supports VRR but detection misses it.
+- Windows Alt+F12 diagnostic ZIPs now include saved display and frame pacing settings. The settings snapshot excludes paths, account details and unrelated files.
+- Windows on ARM users can try the experimental native ARM64 preview. Extract it into a fresh folder and run SemaTor.exe directly. The installer can replace an existing x64 installation. Snapdragon gameplay and display timing still need hardware testing.
+- Linux x64, Linux ARM64 and Android receive the same release history. There are no gameplay changes in this update.
+
 ## 1.3.1 — Lotus III horizon fix
 
 - Fixed a flashing pale line between the skyline and the grass in Lotus III on Atari ST. Smooth Motion now changes the colours at the horizon in step with the scenery. The fix works with Background Parallax on or off.
