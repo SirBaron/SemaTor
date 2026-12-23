@@ -33,7 +33,20 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.3
+## New in 1.3.4
+
+This update fixes several Atari ST games and makes the heavier enhancements much lighter to run.
+
+- **Starglider II** shows its planets, moons and sun in widescreen and Smooth Motion, and tunnel walls stay whole.
+- **Batman The Movie** can be finished in widescreen.
+- **Onslaught** scrolls its boss battle background smoothly and has layered clouds in the fortress levels.
+- **Turrican II** keeps the player steady while you hold the fire beam and no longer flashes the original picture.
+- **Virus**, **Virus Remastered** and **Immersive Mode** need much less graphics power for the same picture.
+- **Atari ST game menus** keep the same options in the same place, with clearer names and help.
+
+[Full release notes](https://sirbaron.github.io/SemaTor/changelog.html#release-1-3-4)
+
+## Added in 1.3.3
 
 Onslaught now has Smooth Motion in boss battles, wider enemy and item entry points, and fixes for fortress parallax, the skyline and Infinite Energy. Starglider II keeps its enhanced view when you enter planetary tunnels.
 

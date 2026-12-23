@@ -1,3 +1,15 @@
+## 1.3.4 — Atari ST fixes and lighter enhancements
+
+- Starglider II now shows its planets, moons and sun in widescreen and Smooth Motion, with smooth round edges at higher resolutions. Hyperspace streaks stay visible, and tunnel walls no longer drop out beside the ship.
+- Batman The Movie can now be finished in widescreen. The Joker no longer escapes before you reach the ladder, and a long batrope no longer wraps round to the other side of the screen.
+- Onslaught boss battles now scroll their background smoothly along with the fighters. The small clouds in the fortress levels have joined the layered parallax.
+- Turrican II no longer moves the player about while you hold the fire beam with Smooth Motion on, and the original picture no longer flashes through the enhanced or Amiga artwork. Reduce slowdown does more to keep the game at a steady speed.
+- Virus and Virus Remastered enhancements need much less graphics power for the same picture, roughly half in Remastered with everything on.
+- Immersive Mode and its loading scene are also much lighter to run, and a brief freeze in the loading scene is fixed.
+- Atari ST game menus (F12) now keep the same options in the same place with the same names and clearer help. Options that depend on another one say what they need and remember your choice, and Max all now includes every Draw distance.
+- Powermonger’s Show lords option now starts switched off. Your saved choice is kept.
+- Console Mode’s Wi-Fi Transfer page now fits large screens, and its Receive button works.
+
 ## 1.3.3 — Onslaught and Starglider II on Atari ST
 
 - Onslaught now uses Smooth Motion in temple boss battles, including the boss’s moving arms, the player and projectiles. The arena keeps its original size.
