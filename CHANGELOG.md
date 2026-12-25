@@ -1,3 +1,11 @@
+## 1.3.5 — Wi-Fi Transfer fixes and Desktop redesign
+
+- Fixed a Console Mode prompt issue on large handheld screens where confirming the six-digit pairing code or incoming files could accidentally decline the transfer. Decline and Accept now sit clearly side by side.
+- Improved Wi-Fi Transfer reliability for large signed add-on packs on slower handheld storage by giving verification and installation more time before timing out.
+- Wi-Fi Transfer now shows clear, specific error details (connection refused, firewall or port timeout, pairing declined, or rejected code) along with quick troubleshooting checks when a transfer stops.
+- Redesigned the Desktop Wi-Fi Transfer window to match SemaOS’s theme system across dark themes, GEM, and SemaBench Amiga skins, with segmented tabs, framed input fields, six-digit pairing tiles, cleaner device discovery, and sharper button contrast.
+- Removed a visual border glitch around rounded Wi-Fi Transfer buttons on hover, and improved local network address ordering on Linux systems with virtual or VPN interfaces.
+
 ## 1.3.4 — Atari ST fixes and lighter enhancements
 
 - Starglider II now shows its planets, moons and sun in widescreen and Smooth Motion, with smooth round edges at higher resolutions. Hyperspace streaks stay visible, and tunnel walls no longer drop out beside the ship.
@@ -172,7 +180,6 @@
 - OneDrive Files-On-Demand folders and saves are now handled properly, and external Atari 2600/5200/7800 `.rom` files, mixed-folder Amstrad CPC `.dsk` images and external PlayStation folders are detected accurately.
 - Faster startup and folder browsing on offline network shares and large folders, support for ZIP archives over 2 GiB on Windows, and responsive waiting when stopping a Jukebox import.
 - On Windows, SemaTor shows its own name in Task Manager and Windows messages instead of POSIX WinThreads for Windows, and Windows 10/11 can open games in very deep folders when long paths are enabled.
-
 ## 1.2.5 — Smoother launches, Black Lamp and Console Mode
 
 ### Immersive Mode

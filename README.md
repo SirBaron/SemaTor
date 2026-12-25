@@ -33,7 +33,19 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.4
+## New in 1.3.5
+
+This update fixes Wi-Fi Transfer reliability and Console Mode prompts, and redesigns the Desktop Wi-Fi Transfer window.
+
+- **Console Mode prompts** on large handheld screens now show Decline and Accept clearly side by side when confirming pairing codes or incoming files.
+- **Large add-on packs** get more time for verification and installation over Wi-Fi Transfer on slower handheld storage.
+- **Transfer errors** now show specific causes (connection refused, firewall or port timeout, pairing declined, or rejected code) with quick troubleshooting checks.
+- **Desktop Wi-Fi Transfer** has been redesigned to match SemaOS’s dark, GEM, and Amiga SemaBench themes, with segmented tabs, framed inputs, six-digit pairing tiles, and sharper button contrast.
+- **Hover borders and LAN discovery** are cleaned up on rounded buttons and on Linux systems with virtual or VPN interfaces.
+
+[Full release notes](https://sirbaron.github.io/SemaTor/changelog.html#release-1-3-5)
+
+## Added in 1.3.4
 
 This update fixes several Atari ST games and makes the heavier enhancements much lighter to run.
 
