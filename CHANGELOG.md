@@ -1,3 +1,23 @@
+## 1.3.6 — Twelve new enhanced Atari ST games, blank ST disk creation, in-window PlayStation, and fixes
+
+### New Enhanced Atari ST Games
+- Added 12 enhanced Atari ST profiles with GPU Smooth Motion, widescreen, audio separation, cheats, and achievements where supported: **Enduro Racer**, **Technocop**, **The Seven Gates of Jambala**, **Conqueror**, **Harlequin**, **Potsworth & Co**, **Special Forces**, **Alien World**, **Narco Police**, **War in Middle Earth**, **Deep Space**, and **Gauntlet III: The Final Quest** (including automatic manual-check entry on Gauntlet III).
+
+### Atari ST Floppy Formatting & Blank Disk Creation
+- Added **Create blank disk...** to the in-game Session and Disks menus (desktop, Console Mode, and mobile) so you can create and insert formatted 720 KB double-sided or 360 KB single-sided `.st` save and character disks with a custom name.
+- Hardened Atari ST floppy formatting (`Flopfmt` and WD1772 track writes) so games that format character or save disks work reliably.
+
+### Atari ST Game Fixes
+- **Armour-Geddon**: fixed road jitter at certain viewing angles in enhanced 3D mode.
+- **Onslaught**: added Smooth Motion to the second boss-battle parallax layer, fixed music and sound-effect separation after loading a save state or audio resync, and clamped widescreen scrolling at room borders so the 4:3 edge no longer scrolls into view.
+- **Batman: The Movie**: fixed the ending cathedral ladder in 4:3 mode, fixed the Joker's ending fall and roof-edge catch in widescreen, restored the late enemy spawn behind you in widescreen, removed the static death flash during fade-out, and made platform and vehicle fade-ins/fade-outs stay in widescreen.
+- **Buggy Boy**: smoothed water bridges, tunnels, and 3D walls in enhanced mode.
+
+### Console Mode, Wi-Fi Transfer & PlayStation
+- **PlayStation (SemaPlay)**: games now run inside SemaTor's single shared window on Linux and Windows instead of spawning a separate window, preventing Steam Big Picture and handheld game modes from stealing focus.
+- **Console Mode Wi-Fi Transfer**: full UI overhaul with cleaner cards and emblems, add-on filtering, sorting, search, bulk actions, improved row layout, and default focus on **Numbers match** during 6-digit pairing.
+- **Console Mode Settings**: fixed D-pad scrolling on the System settings page jumping back to the parent category menu at the Video settings row.
+
 ## 1.3.5 — Wi-Fi Transfer fixes and Desktop redesign
 
 - Fixed a Console Mode prompt issue on large handheld screens where confirming the six-digit pairing code or incoming files could accidentally decline the transfer. Decline and Accept now sit clearly side by side.

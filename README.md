@@ -33,7 +33,19 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.5
+## New in 1.3.6
+
+This update adds 12 new enhanced Atari ST games, blank ST disk creation, in-window PlayStation playback, and several Atari ST and Console Mode fixes.
+
+- **12 new enhanced Atari ST games**: **Enduro Racer**, **Technocop**, **The Seven Gates of Jambala**, **Conqueror**, **Harlequin**, **Potsworth & Co**, **Special Forces**, **Alien World**, **Narco Police**, **War in Middle Earth**, **Deep Space**, and **Gauntlet III: The Final Quest** — with GPU Smooth Motion, widescreen, audio separation, cheats, and achievements where supported.
+- **Create blank ST disk**: add and insert formatted 720 KB double-sided or 360 KB single-sided `.st` save/character disks directly from the in-game Session and Disks menus, backed by hardened floppy formatting (`Flopfmt` and WD1772 track writes).
+- **Atari ST fixes**: **Armour-Geddon** road jitter, **Onslaught** second boss parallax Smooth Motion / split audio resync / widescreen room-edge clamp, **Batman: The Movie** 4:3 ladder / Joker ending / widescreen enemy spawn / death and scene fades, and **Buggy Boy** water bridges, tunnels, and 3D walls.
+- **In-window PlayStation (SemaPlay)**: PlayStation games now run inside SemaTor's single shared window on Linux and Windows instead of spawning a separate window.
+- **Console Mode**: full Wi-Fi Transfer UI overhaul with add-on filters, search, sorting, bulk actions, and default focus on **Numbers match** during pairing; fixed Settings System D-pad scrolling jumping back at Video settings.
+
+[Full release notes](https://sirbaron.github.io/SemaTor/changelog.html#release-1-3-6)
+
+## Added in 1.3.5
 
 This update fixes Wi-Fi Transfer reliability and Console Mode prompts, and redesigns the Desktop Wi-Fi Transfer window.
 
