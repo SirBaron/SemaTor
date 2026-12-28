@@ -33,7 +33,17 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.6
+## New in 1.3.7
+
+This update polishes **Enduro Racer**, **Technocop**, and **Deep Space** on Atari ST across Smooth Motion, widescreen, and Draw Distance.
+
+- **Enduro Racer**: stable world-key tracking with ground-contact and perspective scale interpolation, forward per-scanline kerb warping, horizon hill interpolation, fixed wing rebasing, and HUD-only diffing (no bottom-left kerb notch or stationary start-line jitter).
+- **Technocop**: 1-rect-per-scanline Driving road warp (`<= 256` Vulkan rects) with 16.16 fixed-point road/dash stepping and 1:1 sprite scale interpolation; 5-row On-Foot building bounds scan so doorways and elevators never black out widescreen wings; seamless 240 px mirrored outdoor mountains; and foreground tile occlusion on rebased widescreen sprites.
+- **Deep Space**: full H/V-flip and 2-way/4-way quadrant mirroring for round suns and planets, read-only offscreen and Draw Distance sprite resolver (real scaled sprites in widescreen wings instead of square dots), tight 3 px beveled bulkhead end-caps, uniform 1,400-star spherical wing shell, tightened alert/score HUD occlusion boxes, and crisp top-right curved cockpit cable.
+
+[Full release notes](https://sirbaron.github.io/SemaTor/changelog.html#release-1-3-7)
+
+## Added in 1.3.6
 
 This update adds 12 new enhanced Atari ST games, blank ST disk creation, in-window PlayStation playback, and several Atari ST and Console Mode fixes.
 

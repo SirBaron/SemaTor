@@ -1,3 +1,10 @@
+## 1.3.7 — Atari ST Enduro Racer, Technocop, and Deep Space polish
+
+### Atari ST Game Fixes
+- **Enduro Racer**: replaced nearest-neighbour object matching with stable world-key tracking (roadside objects, rivals, and player bike) with ground-contact and perspective scale interpolation, added forward per-scanline road kerb warping and horizon hill interpolation, fixed `orig_x & 15` wing rebasing, and pinned HUD diffing strictly to HUD zones to eliminate the bottom-left kerb notch and stationary start-line jitter.
+- **Technocop**: switched Driving road warping to a 1-rect-per-scanline span warp (`<= 256` Vulkan rects) with exact 16.16 fixed-point road/dash stepping and 1:1 sprite scale interpolation to eliminate 4:3 fallback flickers; expanded On-Foot building bounds scanning to all 5 visible rows so doorways and elevators never black out widescreen wings; extended the outdoor car-entrance left wing with a seamless 240 px mirrored mountain range; and applied foreground tile occlusion masks (`$257be`) to rebased widescreen sprites.
+- **Deep Space**: added full sprite opcode (`0x41`–`0x48`, `0x57`–`0x59`) H/V-flip and 2-way/4-way quadrant mirroring so giant suns and planets render round instead of clipped quarter-discs; implemented the read-only offscreen and Draw Distance sprite resolver so distant and peripheral 3D objects render real scaled sprites across widescreen wings instead of square dots; replaced synthetic grey side slabs with tight 3 px beveled bulkhead end-caps; balanced the widescreen starfield with a 1,400-star spherical wing shell; tightened hanging alert/score HUD occlusion boxes; and preserved the top-right curved cockpit cable cleanly in front of passing suns and sprites.
+
 ## 1.3.6 — Twelve new enhanced Atari ST games, blank ST disk creation, in-window PlayStation, and fixes
 
 ### New Enhanced Atari ST Games
