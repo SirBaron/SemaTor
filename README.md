@@ -33,7 +33,13 @@ Download the update through **App updates** in SemaOS, then select **Install upd
 
 </details>
 
-## New in 1.3.7
+## New in 1.3.8
+
+Six Atari ST games now keep the widescreen camera inside the map, including **The Seven Gates of Jambala**, **Potsworth & Co.** and **Alien World**. **Technocop** and **Enduro Racer** have smoother roadside movement. **Narco Police** adds an optional setting to reduce firing flashes.
+
+[Full release notes](https://sirbaron.github.io/SemaTor/changelog.html#release-1-3-8)
+
+## Added in 1.3.7
 
 This update polishes **Enduro Racer**, **Technocop**, and **Deep Space** on Atari ST across Smooth Motion, widescreen, and Draw Distance.
 

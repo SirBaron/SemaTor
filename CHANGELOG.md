@@ -1,3 +1,15 @@
+## 1.3.8 — Atari ST widescreen and motion fixes
+
+### Atari ST
+- **Widescreen cameras** — The Seven Gates of Jambala, Potsworth & Co., Alien World, Harlequin, Gauntlet III and Special Forces now keep the camera within the map. Sprites move with the playfield while the HUD stays centred.
+- **The Seven Gates of Jambala** — Jumping no longer interrupts enhancements.
+- **Technocop** — Driving keeps a steadier widescreen view as the game swaps display buffers. The road and horizon scroll more smoothly, and passing trees on the first stage change size and leave the screen without the sudden jump.
+- **Enduro Racer** — Roadside objects track more smoothly as they change size and pass the camera.
+- **War in Middle Earth** — The centre of the map and its widescreen edges now pan together while the original display catches up.
+- **Deep Space** — The cockpit keeps its widescreen framing during busy firing sequences.
+- **Conqueror** — Improved terrain coverage, motion between frames and the alignment of particles and shadows. Updated the anti-aliasing help.
+- **Narco Police** — The new Reduce firing flashes option softens the flashes while keeping the muzzle effect. It is off by default and does not remove all flashing.
+
 ## 1.3.7 — Atari ST Enduro Racer, Technocop, and Deep Space polish
 
 ### Atari ST Game Fixes
